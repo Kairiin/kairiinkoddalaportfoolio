@@ -15,10 +15,6 @@ const links = [
     <nav class="site-nav" id="siteNav" aria-label="Main">
       {links.map((l) => <a href={l.href}>{l.label}</a>)}
     </nav>
-    <div class="site-meta">
-      <span>Tallinn</span>
-      <span id="localTime" aria-hidden="true">--:--</span>
-    </div>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
   </div>
 </header>

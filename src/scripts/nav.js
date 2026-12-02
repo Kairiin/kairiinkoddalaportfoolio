@@ -27,19 +27,20 @@ if (header && toggle) {
   });
 }
 
-// Local time in the header — a small studio signal.
-const clock = document.getElementById('localTime');
-
-if (clock) {
+// Local Tallinn time.
+document.querySelectorAll('[data-clock]').forEach((clock) => {
   const tick = () => {
-    clock.textContent = new Intl.DateTimeFormat('en-GB', {
+    const parts = new Intl.DateTimeFormat('en-GB', {
       timeZone: 'Europe/Tallinn',
       hour: '2-digit',
       minute: '2-digit',
       hour12: false,
-    }).format(new Date());
+      timeZoneName: 'shortOffset',
+    }).formatToParts(new Date());
+    const get = (t) => parts.find((p) => p.type === t)?.value;
+    clock.textContent = `${get('hour')}:${get('minute')} ${get('timeZoneName')}`;
   };
 
   tick();
   setInterval(tick, 30000);
-}
+});
