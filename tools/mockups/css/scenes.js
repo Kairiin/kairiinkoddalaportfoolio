@@ -16,10 +16,14 @@ const SCENES = {
     { type: 'laptop', img: S + 'olly-home-d.jpg', x: -40, y: -60, s: 1.3, t: 'rotateY(-10deg) rotateX(3deg)' },
     { type: 'tablet', img: S + 'olly-tooted-d.jpg', ar: 1.6, x: -640, y: 250, s: 1.0, t: 'rotateY(14deg) translateZ(80px)' },
     { type: 'phone', img: S + 'olly-home-m.jpg', x: 690, y: 170, s: 1.1, t: 'rotateY(-14deg) translateZ(100px)' }] },
-  'sheldcube': { color: '#c9dcc0', tint: 0.3, layout: 'plane', plane: 'translateY(-10px) rotateX(55deg) rotateZ(-34deg) scale(.9)', devices: [
-    { type: 'laptop', img: R + 'sc/cards-after.jpg', x: -250, y: -230, s: 1.25 },
-    { type: 'tablet', img: R + 'sc/price-sheets.jpg', ar: 0.7, x: 600, y: -120, s: 1.15, portrait: true },
-    { type: 'tablet', img: R + 'sc/cards-before.jpg', ar: 1.3, x: -80, y: 400, s: 1.2 }] },
+  'sheldcube': { color: '#c9dcc0', tint: 0.3, layout: 'stack', devices: [
+    { type: 'tablet', img: S + 'sc-products-d.jpg', ar: 1.6, x: -640, y: 250, s: 1.0, t: 'rotateY(14deg) translateZ(80px)' },
+    { type: 'laptop', img: S + 'sc-home-d.jpg', x: -10, y: -60, s: 1.3, t: 'rotateY(-10deg) rotateX(3deg)' },
+    { type: 'phone', img: S + 'sc-home-m.jpg', x: 690, y: 170, s: 1.1, t: 'rotateY(-14deg) translateZ(100px)' }] },
+  // social media posts as flat tiles on an isometric plane
+  'sheldcube-social': { color: '#c9dcc0', tint: 0.3, layout: 'plane', plane: 'translateY(0px) rotateX(60deg) rotateZ(-36deg) scale(1.4)', devices: [
+    { type: 'tile', img: S + 'sp-1.jpg', x: -380, y: -190, w: 32 }, { type: 'tile', img: S + 'sp-2.jpg', x: 0, y: -190, w: 32 }, { type: 'tile', img: S + 'sp-3.jpg', x: 380, y: -190, w: 32 },
+    { type: 'tile', img: S + 'sp-4.jpg', x: -380, y: 190, w: 32 }, { type: 'tile', img: S + 'sp-5.jpg', x: 0, y: 190, w: 32 }, { type: 'tile', img: S + 'sp-6.jpg', x: 380, y: 190, w: 32 }] },
   'mta': { color: '#0b2540', tint: 0.72, layout: 'stack', devices: [
     { type: 'laptop', img: R + 'cs/mta-home.jpg', x: -170, y: -30, s: 1.28, t: 'rotateY(14deg) rotateX(3deg)' },
     { type: 'tablet', img: R + 'cs/mta-tree.jpg', ar: 1.7, x: 540, y: 200, s: 1.05, t: 'rotateY(-12deg) translateZ(80px)' }] },
