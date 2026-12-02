@@ -13,7 +13,7 @@ const rest = project.sections.slice(project.slug === 'more' ? 0 : 1);
 ---
 
 <Base title={`${project.name} — KUIA`} description={project.desc}>
-  <main id="main" class="case" style={`--case:${project.color || '#e8e3dd'};--case-ink:${project.ink || '#141414'}`}>
+  <main id="main" class="case" style={`--case:${project.color || 'var(--paper)'};--case-ink:${project.ink || 'var(--ink)'}`}>
     <header class="case-hero">
       <div class="wrap">
         <h1 class="case-title">{project.name}</h1>

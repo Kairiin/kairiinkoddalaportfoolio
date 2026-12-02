@@ -4,7 +4,7 @@ import * as THREE from 'three';
 
 // A calm sphere with slow surface waves. It breathes once every six seconds
 // and leans toward the pointer.
-function Ball({ still }) {
+function Ball({ still, color }) {
   const mesh = useRef();
   const pointer = useRef({ x: 0, y: 0 });
 
@@ -49,19 +49,22 @@ function Ball({ still }) {
 
   return (
     <mesh ref={mesh} geometry={geo}>
-      <meshStandardMaterial color="#3b2cff" roughness={0.38} metalness={0.05} />
+      <meshStandardMaterial color={color} roughness={0.38} metalness={0.05} />
     </mesh>
   );
 }
 
 export default function Breath() {
   const [live, setLive] = useState(false);
+  const [tone, setTone] = useState(null); // colours come from the CSS tokens, never hard-coded here
   const [still, setStill] = useState(false);
   const [visible, setVisible] = useState(true);
   const box = useRef();
 
   useEffect(() => {
     setStill(matchMedia('(prefers-reduced-motion: reduce)').matches);
+    const accent = new THREE.Color(getComputedStyle(document.documentElement).getPropertyValue('--accent').trim());
+    setTone({ accent, bounce: accent.clone().lerp(new THREE.Color('#ffffff'), 0.22) });
     const io = new IntersectionObserver(([e]) => setVisible(e.isIntersecting));
     io.observe(box.current);
     return () => io.disconnect();
@@ -70,6 +73,7 @@ export default function Breath() {
   return (
     <div className={`breath${live ? ' is-live' : ''}`} ref={box} aria-hidden="true">
       <div className="breath-fallback" />
+      {tone && (
       <Canvas
         className="breath-canvas"
         camera={{ fov: 32, position: [0, 0, 6] }}
@@ -78,10 +82,11 @@ export default function Breath() {
         gl={{ alpha: true, antialias: true }}
         onCreated={() => setLive(true)}
       >
-        <hemisphereLight args={['#ffffff', '#6a5cff', 1.1]} />
+        <hemisphereLight args={['#ffffff', tone.bounce, 1.1]} />
         <directionalLight position={[2.5, 3, 4]} intensity={2.2} />
-        <Ball still={still} />
+        <Ball still={still} color={tone.accent} />
       </Canvas>
+      )}
     </div>
   );
 }

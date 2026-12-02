@@ -25,6 +25,26 @@ Live on GitHub Pages: https://kairiin.github.io/kairiinkoddalaportfoolio/
       lib/url.ts             prefixes paths with the site base (GitHub Pages)
     public/                  static files: favicon, robots.txt, img/
 
+## Design tokens
+
+All live in `:root` in `src/styles/global.css`. Use them, never raw values.
+
+| Group | Tokens |
+|---|---|
+| Colour | `--paper` `--paper-alt` `--ink` `--ink-soft` `--muted` `--accent` `--lilac` |
+| Type | `--fs-display` `--fs-heading` `--fs-statement` `--fs-lead` `--fs-body`, plus roles `--fs-xl` `--fs-name` `--fs-title` `--fs-stat` |
+| Space | `--gutter` `--gap` `--section-y` `--tile-pad` |
+| Shape | `--radius-pill` `--radius-s` |
+| Motion | `--ease` `--dur-fast` `--dur-base` `--dur-slow` `--dur-xl` |
+| Focus | `--focus` (accent; lilac on dark sections) |
+
+Breakpoints: 900px (tablet), 760px (mobile). One typeface (Inter Tight).
+Every `:hover` effect on a link or button has a matching `:focus-visible`.
+
+Class naming: components have no page prefix (`btn`, `work-card`, `spec-card`);
+page sections do (`intro-`, `hero-`, `case-`). The 3D sphere reads its colours
+from the tokens, so changing `--accent` recolours it too.
+
 ## Adding a project
 
 Add an entry to `src/data/projects.json`, put its images in `public/img/`, and

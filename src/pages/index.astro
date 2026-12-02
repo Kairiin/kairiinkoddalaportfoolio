@@ -55,7 +55,7 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
         </div>
         <Breath client:idle />
       </div>
-      <a class="hero-pic" href={hero.href} aria-label={`${hero.name}: ${hero.meta}`}>
+      <a class="home-banner" href={hero.href} aria-label={`${hero.name}: ${hero.meta}`}>
         <img src={hero.img} alt={`${hero.name}, ${hero.meta}`} />
       </a>
     </section>
@@ -72,28 +72,28 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
       </div>
     </section>
 
-    <section id="work" class="section" data-view="slider">
+    <section id="work" class="section" data-view="grid">
       <div class="wrap">
         <div class="section-head">
           <h2 class="reveal">Work</h2>
           <div class="view-toggle reveal" style="--d:80ms" role="group" aria-label="Work view">
-            <button type="button" data-set="slider" aria-pressed="true">Grid</button>
+            <button type="button" data-set="grid" aria-pressed="true">Grid</button>
             <button type="button" data-set="list" aria-pressed="false">List</button>
           </div>
         </div>
       </div>
 
-      <div class="slider" id="slider">
+      <div class="work-grid">
         {projects.map((p, i) => (
-          <a class="card reveal" style={`--d:${(i % 2) * 90}ms`} href={p.href} draggable="false">
+          <a class="work-card reveal" style={`--d:${(i % 2) * 90}ms`} href={p.href} draggable="false">
             <div class="media">
               {p.video
                 ? <video src={p.video} poster={p.img} autoplay muted loop playsinline></video>
                 : <img src={p.img} alt={p.name} loading="lazy" />}
             </div>
-            <div class="card-info">
-              <span class="card-name">{p.name}</span>
-              <span class="card-meta">{p.meta}</span>
+            <div class="work-info">
+              <span class="work-name">{p.name}</span>
+              <span class="work-meta">{p.meta}</span>
             </div>
           </a>
         ))}
