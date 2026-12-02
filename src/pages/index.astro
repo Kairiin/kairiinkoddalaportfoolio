@@ -1,7 +1,7 @@
 ---
 import { url } from '../lib/url';
 import Base from '../layouts/Base.astro';
-import Breath from '../components/Breath.jsx';
+import Layers from '../components/Layers.astro';
 import projectData from '../data/projects.json';
 import '../styles/home.css';
 
@@ -53,7 +53,7 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
           <p class="lead hero-sub">I’m Kairiin, a UX/UI designer in Tallinn. I find out what people need, test it with them and build the interaction myself.</p>
           <a class="btn" href="#work">See my work</a>
         </div>
-        <Breath client:idle />
+        <Layers />
       </div>
       <a class="home-banner" href={hero.href} aria-label={`${hero.name}: ${hero.meta}`}>
         <img src={hero.img} alt={`${hero.name}, ${hero.meta}`} />
@@ -72,12 +72,13 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
       </div>
     </section>
 
-    <section id="work" class="section" data-view="grid">
+    <section id="work" class="section" data-view="carousel">
       <div class="wrap">
         <div class="section-head">
           <h2 class="reveal">Work</h2>
           <div class="view-toggle reveal" style="--d:80ms" role="group" aria-label="Work view">
-            <button type="button" data-set="grid" aria-pressed="true">Grid</button>
+            <button type="button" data-set="carousel" aria-pressed="true">Carousel</button>
+            <button type="button" data-set="grid" aria-pressed="false">Grid</button>
             <button type="button" data-set="list" aria-pressed="false">List</button>
           </div>
         </div>
@@ -97,6 +98,14 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
             </div>
           </a>
         ))}
+      </div>
+
+      <div class="carousel-ui">
+        <div class="carousel-bar"><i id="carouselProg"></i></div>
+        <div class="carousel-arrows">
+          <button type="button" id="carouselPrev" aria-label="Previous project">←</button>
+          <button type="button" id="carouselNext" aria-label="Next project">→</button>
+        </div>
       </div>
 
       <div class="index-list">
@@ -148,3 +157,7 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
     </section>
   </main>
 </Base>
+
+<script>
+  import '../scripts/layers.js';
+</script>
