@@ -12,6 +12,7 @@ const {
   meta,
   intro,
   mediaNote,
+  video,
   next,
 } = Astro.props;
 ---
@@ -19,9 +20,9 @@ const {
 <Base title={title} description={description}>
   <main id="main">
     <section class="wrap case-head">
-      <a class="case-back" href="/#work">← Index</a>
+      <a class="case-back" href="/#work">← Work</a>
 
-      <p class="label" style="margin-top: 28px;">{index} — Case study</p>
+      <p class="label" style="margin-top: 28px;">{index}</p>
       <h1 class="display case-title">{name}</h1>
 
       <div class="case-subhead-row">
@@ -32,7 +33,7 @@ const {
 
     <section class="wrap">
       <div class="media" role="img" aria-label={`Placeholder image for ${name}`}>
-        <span class="media-note">{mediaNote}</span>
+        {video ? <video src={video} autoplay muted loop playsinline></video> : <span class="media-note">{mediaNote}</span>}
       </div>
     </section>
 
