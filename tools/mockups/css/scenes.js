@@ -3,20 +3,19 @@
 const R = '../../../public/img/', S = '../screens/';
 const SCENES = {
   // isometric flat-lay: devices tiled on a tilted plane (like reference 1)
-  'ole-valmis': { color: '#f2b2a4', tint: 0.5, layout: 'plane', plane: 'translateY(-30px) rotateX(60deg) rotateZ(-36deg) scale(1.0)', devices: [
-    { type: 'phone', img: S + 'ov-welcome.png', x: -390, y: -340, s: 1.05, notch: false },
-    { type: 'phone', img: S + 'ov-start.png', x: 0, y: -340, s: 1.05, notch: false },
-    { type: 'phone', img: S + 'ov-progress.png', x: 390, y: -340, s: 1.05, notch: false },
-    { type: 'phone', img: S + 'ov-trashbag.png', x: -390, y: 340, s: 1.05, notch: false },
-    { type: 'phone', img: S + 'ov-welcome.png', x: 0, y: 340, s: 1.05, notch: false },
-    { type: 'phone', img: S + 'ov-start.png', x: 390, y: 340, s: 1.05, notch: false }] },
+  'ole-valmis': { color: '#f2b2a4', tint: 0.5, layout: 'plane', plane: 'translateY(0px) rotateX(60deg) rotateZ(-36deg) scale(1.18)', devices: [
+    { type: 'phone', img: S + 'ov-home.jpg', x: -255, y: -375, s: 1.15, notch: true },
+    { type: 'phone', img: S + 'ov-alt.jpg', x: 255, y: -375, s: 1.15 },
+    { type: 'phone', img: S + 'ov-info.jpg', x: -255, y: 375, s: 1.15 },
+    { type: 'phone', img: S + 'ov-stocks.jpg', x: 255, y: 375, s: 1.15 }] },
   // laptop + tablet stack with perspective
   'transparent': { color: '#2f5d63', tint: 0.62, layout: 'stack', devices: [
-    { type: 'laptop', img: R + 'tr/land.jpg', x: -170, y: -30, s: 1.28, t: 'rotateY(14deg) rotateX(3deg)' },
-    { type: 'tablet', img: R + 'tr/tool.jpg', ar: 1.6, x: 540, y: 200, s: 1.05, t: 'rotateY(-12deg) translateZ(80px)' }] },
+    { type: 'laptop', img: S + 'tr-landing.jpg', x: -170, y: -30, s: 1.28, t: 'rotateY(14deg) rotateX(3deg)' },
+    { type: 'tablet', img: S + 'tr-tool.jpg', ar: 1.6, x: 540, y: 200, s: 1.05, t: 'rotateY(-12deg) translateZ(80px)' }] },
   'olly': { color: '#f2c14e', tint: 0.5, layout: 'stack', devices: [
-    { type: 'laptop', img: R + 'olly/after-home.jpg', x: 120, y: -50, s: 1.4, t: 'rotateY(-12deg) rotateX(3deg)' },
-    { type: 'tablet', img: R + 'olly/after-compare.jpg', ar: 1.58, x: -560, y: 230, s: 1.1, t: 'rotateY(14deg) translateZ(80px)' }] },
+    { type: 'laptop', img: S + 'olly-home-d.jpg', x: -40, y: -60, s: 1.3, t: 'rotateY(-10deg) rotateX(3deg)' },
+    { type: 'tablet', img: S + 'olly-tooted-d.jpg', ar: 1.6, x: -640, y: 250, s: 1.0, t: 'rotateY(14deg) translateZ(80px)' },
+    { type: 'phone', img: S + 'olly-home-m.jpg', x: 690, y: 170, s: 1.1, t: 'rotateY(-14deg) translateZ(100px)' }] },
   'sheldcube': { color: '#c9dcc0', tint: 0.3, layout: 'plane', plane: 'translateY(-10px) rotateX(55deg) rotateZ(-34deg) scale(.9)', devices: [
     { type: 'laptop', img: R + 'sc/cards-after.jpg', x: -250, y: -230, s: 1.25 },
     { type: 'tablet', img: R + 'sc/price-sheets.jpg', ar: 0.7, x: 600, y: -120, s: 1.15, portrait: true },
@@ -35,5 +34,6 @@ const SCENES = {
     { type: 'phone', img: R + 'filter-poster.jpg', x: 0, y: 0, s: 1.35, t: 'translateZ(90px)' },
     { type: 'phone', img: S + 'filter-1.png', x: 420, y: 40, s: 1.2, t: 'rotateY(-26deg)' }] },
   'more': { color: '#d9d4ca', tint: 0.2, layout: 'stack', devices: [
-    { type: 'print', img: R + 'poster.jpg', x: 0, y: 0, s: 1.9, t: 'rotateY(-8deg) rotateX(2deg)' }] },
+    { type: 'laptop', img: S + 'heritage.jpg', x: 130, y: -20, s: 1.35, t: 'rotateY(-10deg) rotateX(3deg)' },
+    { type: 'print', img: R + 'poster.jpg', x: -640, y: 130, s: 1.1, t: 'rotateY(14deg) translateZ(80px)' }] },
 };
