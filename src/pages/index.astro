@@ -4,9 +4,9 @@ import '../styles/home.css';
 
 // Drop video files in /public/media/ (e.g. /media/olly.mp4) and set `video` below.
 const projects = [
-  { href: '/olly', name: 'Olly', meta: 'Brand & web', status: 'Ongoing', video: '' },
-  { href: '/botik', name: 'Botik', meta: 'Web & social, automated', status: 'Ongoing', video: '' },
-  { href: '/sheldcube', name: 'sheldCUBE', meta: 'UX audit & design system', status: 'Delivered', video: '' },
+  { href: '/olly', name: 'Olly', meta: 'Brand & web', status: 'Ongoing', video: '', img: '/img/olly/after-home.jpg' },
+  { href: '/botik', name: 'Botik', meta: 'Web & social, automated', status: 'Ongoing', video: '', img: '/img/botik.jpg' },
+  { href: '/sheldcube', name: 'sheldCUBE', meta: 'UX audit & design system', status: 'Delivered', video: '', img: '/img/sc/cover.jpg' },
 ];
 
 const specialties = [
@@ -66,7 +66,7 @@ const specialties = [
             <div class="media">
               {p.video
                 ? <video src={p.video} autoplay muted loop playsinline></video>
-                : <><div class="px-art"></div><span class="media-note">Video / image — {p.name}</span></>}
+                : <img src={p.img} alt={p.name} loading="lazy" />}
             </div>
             <div class="card-info">
               <span class="card-name">{p.name}</span>
@@ -134,10 +134,9 @@ const specialties = [
 
     <section id="me" class="wrap section rule-ink">
       <div class="me-grid">
-        <!-- Put your photo/GIF at public/kairiin.gif (or change the src) -->
+        <!-- Photo: public/img/kairiin.jpg. Swap for a GIF by changing the src. -->
         <div class="me-photo">
-          <span class="media-note">Add public/kairiin.gif</span>
-          <img src="/kairiin.gif" alt="Kairiin" onerror="this.remove()" />
+          <img src="/img/kairiin.jpg" alt="Kairiin with a glass of water in front of her face" />
         </div>
         <div class="reveal">
           <p class="label" style="margin-bottom:20px">About me</p>
