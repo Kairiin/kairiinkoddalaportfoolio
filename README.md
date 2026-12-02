@@ -1,6 +1,9 @@
-# KUIA — portfolio
+# KUIA: portfolio
 
-Portfolio of Kairiin Koddala (KUIA), UX/UI designer in Tallinn. Built with [Astro](https://astro.build). Project content lives in `src/data/projects.json`.
+Portfolio of Kairiin Koddala (KUIA), UX/UI designer in Tallinn.
+Built with [Astro](https://astro.build). The hero sphere is a small React island
+using [react-three-fiber](https://github.com/pmndrs/react-three-fiber).
+Live on GitHub Pages: https://kairiin.github.io/kairiinkoddalaportfoolio/
 
 ## Run it
 
@@ -12,31 +15,23 @@ Portfolio of Kairiin Koddala (KUIA), UX/UI designer in Tallinn. Built with [Astr
 ## Structure
 
     src/
+      pages/index.astro      home: hero, work grid, specialties, about
+      pages/[slug].astro     one case study per project in projects.json
+      data/projects.json     all project content (text, images, colours)
+      components/            Nav, SiteFooter, Breath.jsx (3D sphere)
       layouts/Base.astro     shared <head>, nav, footer
-      components/            Nav, SiteFooter
-      pages/                 index, botik, sheldcube, olly
       styles/                global.css, home.css, case.css
-      scripts/               nav.js, decks.js
-    public/                  static files served as-is (favicon, robots.txt, images)
+      scripts/               nav.js, home.js, transition.js
+      lib/url.ts             prefixes paths with the site base (GitHub Pages)
+    public/                  static files: favicon, robots.txt, img/
 
-## Adding real images
+## Adding a project
 
-Drop files in `src/images/` and use Astro's `<Image />` component so they get
-resized and converted to WebP automatically:
+Add an entry to `src/data/projects.json`, put its images in `public/img/`, and
+add its card picture to the `media` map in `src/pages/index.astro`. Use `url()`
+for image paths in code. Paths in the JSON HTML are rebased automatically.
 
-    ---
-    import { Image } from 'astro:assets';
-    import botikPhoto from '../images/botik-venue.jpg';
-    ---
-    <Image src={botikPhoto} alt="Botik venue" widths={[480, 800, 1200]} />
+## Deploy
 
-Files in `public/` are served untouched — use that only for things that must
-keep their exact filename (favicon, robots.txt, a CV PDF).
-
-## Before launch
-
-- [ ] Replace the placeholder gradient blocks with real project images
-- [ ] Replace hello@kairiin.design with the real email address
-- [ ] Set the real URL in `astro.config.mjs` (`site`)
-- [ ] Add a proper favicon
-- [ ] Add OG preview images (`public/og/*.png`, 1200x630)
+Every push to `main` builds and deploys through `.github/workflows/pages.yml`.
+`netlify.toml` is kept for deploying on Netlify instead.

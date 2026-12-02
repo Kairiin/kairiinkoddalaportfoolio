@@ -1,6 +1,7 @@
 ---
 import { url } from '../lib/url';
 import Base from '../layouts/Base.astro';
+import Breath from '../components/Breath.jsx';
 import projectData from '../data/projects.json';
 import '../styles/home.css';
 
@@ -34,8 +35,11 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
     <section class="wrap hero" id="top">
       <h1 class="hero-title">Can a screen calm a hard moment?</h1>
       <div class="hero-foot">
-        <p class="lead hero-sub">I’m Kairiin, a UX/UI designer in Tallinn. I find out what people need, test it with them and build the interaction myself.</p>
-        <a class="btn" href="#work">See my work</a>
+        <div class="hero-copy">
+          <p class="lead hero-sub">I’m Kairiin, a UX/UI designer in Tallinn. I find out what people need, test it with them and build the interaction myself.</p>
+          <a class="btn" href="#work">See my work</a>
+        </div>
+        <Breath client:idle />
       </div>
       <a class="hero-pic" href={hero.href} aria-label={`${hero.name}: ${hero.meta}`}>
         <img src={hero.img} alt={`${hero.name}, ${hero.meta}`} />

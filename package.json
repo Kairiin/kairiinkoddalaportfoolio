@@ -10,7 +10,12 @@
     "check": "astro check"
   },
   "dependencies": {
+    "@astrojs/react": "^4.4.2",
+    "@astrojs/sitemap": "^3.3.0",
+    "@react-three/fiber": "^9.8.2",
     "astro": "^5.6.1",
-    "@astrojs/sitemap": "^3.3.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
   }
 }
