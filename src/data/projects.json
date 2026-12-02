@@ -67,7 +67,7 @@
   "kind": "Service design · 2025",
   "desc": "Six months of research on the pay gap, turned into a service for employers and parents.",
   "color": "#2f5d63",
-  "ink": "#f5f3ef",
+  "ink": "#f4f4f2",
   "sections": [
    {
     "label": "Overview",
@@ -205,7 +205,7 @@
   "kind": "Internship · 2024",
   "desc": "Tested and fixed the design documentation MTA’s teams work from.",
   "color": "#0b2540",
-  "ink": "#f5f3ef",
+  "ink": "#f4f4f2",
   "sections": [
    {
     "label": "Overview",
@@ -266,7 +266,7 @@
    {
     "label": "Interaction design",
     "title": "You close the circuit",
-    "html": "<div class=\"body\">\n          <p>The plant only makes a sound when a person becomes part of it. One electrode sits on the plant. The other waits on a stone, for you to attach to yourself or press with a damp fingertip. Your body completes the circuit, the reading changes, and the room answers with chimes.</p>\n          <ul>\n            <li><strong>The connection is the action.</strong> No button and no screen. Touching the stone is the whole interface, so you understand the link with your hands before you understand it in words.</li>\n            <li><strong>Natural materials as the interface.</strong> Stone, moss and soil are what you touch. The cables stay visible enough to make you curious, never enough to look dangerous.</li>\n            <li><strong>Sound as feedback.</strong> Soft chime-like tones, inspired by Arvo Pärt’s tintinnabuli, so the answer feels calm rather than like an alarm.</li>\n          </ul>\n          <div class=\"circuit\" data-ui>\n            <button type=\"button\" class=\"stone\" id=\"stone\" aria-describedby=\"circ-state\"><img src=\"/img/cs/ml-stone.jpg\" alt=\"\" loading=\"lazy\"><span class=\"pulse\"></span><span class=\"sr\">Hold to close the circuit</span></button>\n            <div><h4>Try it: hold the stone</h4><p>Press and hold with your mouse, finger, or the space bar. This is a sketch of the response in your browser; in the greenhouse, the plant’s own signal sets the notes.</p><p class=\"state\" id=\"circ-state\" aria-live=\"polite\">The circuit is open.</p></div>\n          </div>\n          <div class=\"figs two\">\n            <figure><video src=\"/img/cs/ml-touch.mp4\" poster=\"/img/cs/ml-touch.jpg\" controls playsinline preload=\"metadata\" aria-label=\"A finger presses the electrode next to the Arduino and the chimes ring\"></video><figcaption>A fingertip on the electrode, and the chimes start. Turn the sound on.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ml-stone.jpg\" alt=\"The Arduino resting on a stone among ferns, wired to an electrode on a fern leaf\" loading=\"lazy\"><figcaption>The brain on its stone, wired to a leaf of the fern.</figcaption></figure>\n          </div>\n        </div>",
+    "html": "<div class=\"body\">\n          <p>The plant only makes a sound when a person becomes part of it. One electrode sits on the plant. The other waits on a stone, for you to attach to yourself or press with a damp fingertip. Your body completes the circuit, the reading changes, and the room answers with chimes.</p>\n          <ul>\n            <li><strong>The connection is the action.</strong> No button and no screen. Touching the stone is the whole interface, so you understand the link with your hands before you understand it in words.</li>\n            <li><strong>Natural materials as the interface.</strong> Stone, moss and soil are what you touch. The cables stay visible enough to make you curious, never enough to look dangerous.</li>\n            <li><strong>Sound as feedback.</strong> Soft chime-like tones, inspired by Arvo Pärt’s tintinnabuli, so the answer feels calm rather than like an alarm.</li>\n          </ul>\n          <div class=\"circuit\">\n            <button type=\"button\" class=\"stone\" id=\"stone\" aria-describedby=\"circ-state\"><img src=\"/img/cs/ml-stone.jpg\" alt=\"\" loading=\"lazy\"><span class=\"pulse\"></span><span class=\"sr\">Hold to close the circuit</span></button>\n            <div><h4>Try it: hold the stone</h4><p>Press and hold with your mouse, finger, or the space bar. This is a sketch of the response in your browser; in the greenhouse, the plant’s own signal sets the notes.</p><p class=\"state\" id=\"circ-state\" aria-live=\"polite\">The circuit is open.</p></div>\n          </div>\n          <div class=\"figs two\">\n            <figure><video src=\"/img/cs/ml-touch.mp4\" poster=\"/img/cs/ml-touch.jpg\" controls playsinline preload=\"metadata\" aria-label=\"A finger presses the electrode next to the Arduino and the chimes ring\"></video><figcaption>A fingertip on the electrode, and the chimes start. Turn the sound on.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ml-stone.jpg\" alt=\"The Arduino resting on a stone among ferns, wired to an electrode on a fern leaf\" loading=\"lazy\"><figcaption>The brain on its stone, wired to a leaf of the fern.</figcaption></figure>\n          </div>\n        </div>",
     "more": false
    },
    {
@@ -293,7 +293,7 @@
   "kind": "Interaction design · 2025",
   "desc": "Tap, choose a character and watch it come alive on the poster.",
   "color": "#a53355",
-  "ink": "#f5f3ef",
+  "ink": "#f4f4f2",
   "sections": [
    {
     "label": "Overview",

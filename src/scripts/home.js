@@ -1,4 +1,4 @@
-// Work: slider <-> list toggle, drag to scroll.
+// Work: grid <-> list toggle.
 const work = document.getElementById('work');
 if (work) {
   work.querySelectorAll('[data-set]').forEach((btn) => {
@@ -7,22 +7,16 @@ if (work) {
       work.querySelectorAll('[data-set]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
     });
   });
-
-  const slider = document.getElementById('slider');
-  let down = false, startX = 0, startLeft = 0, moved = false;
-  slider.addEventListener('pointerdown', (e) => { down = true; moved = false; startX = e.clientX; startLeft = slider.scrollLeft; });
-  window.addEventListener('pointermove', (e) => {
-    if (!down) return;
-    const dx = e.clientX - startX;
-    if (Math.abs(dx) > 5) { moved = true; slider.classList.add('dragging'); }
-    slider.scrollLeft = startLeft - dx;
-  });
-  window.addEventListener('pointerup', () => { down = false; slider.classList.remove('dragging'); });
-  slider.addEventListener('click', (e) => { if (moved) e.preventDefault(); }, true);
 }
 
-// Reveal on scroll.
+// Case studies: give every part of a section its own staggered entrance.
+document.querySelectorAll('.case-main h2, .case-body > *, .case-label, .case-next a').forEach((el, i) => {
+  el.classList.add('reveal');
+  el.style.setProperty('--d', `${(i % 4) * 70}ms`);
+});
+
+// Reveal on scroll, once.
 const io = new IntersectionObserver((entries) => {
   entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-}, { threshold: 0.15 });
+}, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
