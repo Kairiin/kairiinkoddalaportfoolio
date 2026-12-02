@@ -1,0 +1,336 @@
+[
+ {
+  "slug": "ole-valmis",
+  "name": "Ole Valmis!",
+  "kind": "App redesign · 2024",
+  "desc": "A crisis-preparedness app, redesigned for the young adults it wasn’t reaching.",
+  "color": "#f2b2a4",
+  "ink": "#171614",
+  "sections": [
+   {
+    "label": "Overview",
+    "title": "A crisis-preparedness app, redesigned for the young adults it wasn’t reaching.",
+    "html": "<p class=\"lead\">Naiskodukaitse, the Women’s Voluntary Defence Organisation, made Ole Valmis! to help Estonians prepare for a crisis. It wasn’t reaching young adults. Our team researched why, and then I redesigned the app on my own.</p>\n<div class=\"outcome\"><div><b>10</b><span>interviews with young adults living alone in cities.</span></div>\n        <div><b>72 h</b><span>first goal, instead of one long list.</span></div>\n        <div><b>Every item</b><span>shows what it is and why you need it.</span></div></div>\n<figure class=\"hero-pic\"><img src=\"/img/app.jpg\" alt=\"Redesigned Ole Valmis! screens\"></figure>\n\n<dl class=\"facts\"><div><dt>Client</dt><dd>Naiskodukaitse</dd></div>\n        <div><dt>My role</dt><dd>UX research, UI design, prototype</dd></div>\n        <div><dt>Team</dt><dd>Research in a team of four, redesign solo</dd></div>\n        <div><dt>Time</dt><dd>September–December 2024</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p><q>There are too many things all at once. How much is it going to cost?</q> A participant, testing the old app.</p></li><li><small>Finding</small><p>Knowing more didn’t make people prepare. A long list on the first screen made them close the app.</p></li><li><small>Decision</small><p>Start small: a 72-hour Starter Kit first, with cheaper alternatives on the list.</p></li><li><small>Result</small><p>One long list became three levels, and every item shows what it is and why you need it.</p></li></ol>",
+    "more": false
+   },
+   {
+    "label": "The problem",
+    "title": "A manual, not a tool",
+    "html": "<div class=\"body\">\n          <p>Naiskodukaitse could not get young adults to use the app. Our question was how Ole Valmis! could help them prepare for a crisis and get through one. The app felt like a long, text-heavy manual rather than something you could act on.</p>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Research",
+    "title": "Into the evacuation hall",
+    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Desktop research:</b> statistics, similar preparedness services and the app’s current UX.</li>\n            <li><b>Who to talk to:</b> the statistics pointed to young adults living alone in cities as the least prepared group.</li>\n            <li><b>10 semi-structured interviews</b> with that group.</li>\n            <li><b>A crisis training:</b> we took part in an exercise ourselves to see what people need when it happens. I kept a journal of the questions I had: where do we sleep, can we bring a knife, when do we eat, how do I reach my family.</li>\n          </ul>\n          <p>Two findings shaped everything after. Young adults don’t know what they would need. And knowing more doesn’t make them prepare: people with good knowledge didn’t act either.</p>\n        </div>\n        <figure class=\" wide\"><img src=\"/img/cs/ov-drill.jpg\" alt=\"Photos from the crisis training: sleeping mats in a sports hall, emergency supplies on a table, a field meal, and a phone journal of questions\" loading=\"lazy\"><figcaption>From the crisis training: sleeping mats, supplies, a field meal and my question journal.</figcaption></figure>",
+    "more": false
+   },
+   {
+    "label": "Synthesis",
+    "title": "Personas and journeys",
+    "html": "<div class=\"body\">\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/cs/ov-affinity.jpg\" alt=\"Affinity map from interviews about experiences with natural disasters\" loading=\"lazy\"><figcaption>Affinity map from our interviews.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ov-journey.jpg\" alt=\"Persona journey map\" loading=\"lazy\"><figcaption>A persona’s path to a seven-day supply.</figcaption></figure>\n          </div>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Usability testing",
+    "title": "Why people closed the app",
+    "html": "<div class=\"body\">\n          <p>After the team research I continued alone with the second half of the Double Diamond and tested the live app with users. Their questions:</p>\n          <blockquote class=\"quote\">“There are too many things all at once. How much is it going to cost?”<cite>Participant, test of the current app</cite></blockquote>\n          <p>Others asked why they need all this, how to use it and where to buy it. Two things they liked: the gamification, and the wish to see pictures of what to buy.</p>\n          <ul>\n            <li><b>Too much at once:</b> a long list of survival gear on the first screen made people close the app.</li>\n            <li><b>Alarming colours:</b> police blue and blood red felt like an emergency, not calm guidance.</li>\n            <li><b>No alternatives:</b> it assumed everyone could buy the specific gear on the list.</li>\n          </ul>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "What I changed",
+    "title": "Start small, then level up",
+    "html": "<div class=\"body\">\n          <div class=\"ba\">\n            <figure><img src=\"/img/cs/ov-before.jpg\" alt=\"Original app: a long checklist in red and blue\" loading=\"lazy\"><figcaption>Before: one long list in alarm colours.</figcaption></figure>\n            <figure><img src=\"/img/cs/ov-start.jpg\" alt=\"Redesigned app: a short Starter Kit checklist in soft tones\" loading=\"lazy\"><figcaption>After: a short Starter Kit with cheaper alternatives.</figcaption></figure>\n          </div>\n          <ul>\n            <li><b>Softer colours:</b> the brand colours stay, mixed with white into calmer tints.</li>\n            <li><b>Levels:</b> a small Starter Kit comes first. Finishing it unlocks the next level.</li>\n            <li><b>Alternatives:</b> cheaper options inside the checklists, so the list fits a student’s budget.</li>\n          </ul>\n          <figure class=\"\"><img src=\"/img/cs/ov-levels.jpg\" alt=\"Three preparation levels illustrated\" loading=\"lazy\"></figure>\n        </div>\n      \n\n      <div class=\"figs phones three\">\n        <figure><img src=\"/img/cs/ov-welcome.jpg\" alt=\"Welcome screen\" loading=\"lazy\"></figure>\n        <figure><img src=\"/img/cs/ov-start.jpg\" alt=\"Starter Kit checklist\" loading=\"lazy\"></figure>\n        <figure><img src=\"/img/cs/ov-progress.jpg\" alt=\"Progress overview\" loading=\"lazy\"></figure>\n      </div>",
+    "more": false
+   },
+   {
+    "label": "The solution",
+    "title": "A three-day kit first",
+    "html": "<div class=\"body\">\n          <p>I tested a low-fidelity prototype with three people, fixed what they stumbled on, and built the final prototype around these decisions:</p>\n          <ul>\n            <li><b>Onboarding:</b> a few questions first, so the list fits the person.</li>\n            <li><b>Start with three days:</b> a 72-hour supply comes before anything bigger, so it never feels like too much.</li>\n            <li><b>Quantities on the list:</b> “3 litres of water”, so nobody has to calculate.</li>\n            <li><b>Alternatives:</b> for food restrictions and smaller budgets.</li>\n            <li><b>A picture and a reason</b> for every item.</li>\n            <li><b>Progress:</b> levels and a supply overview that move you forward.</li>\n          </ul>\n        </div>\n        <figure class=\" wide\"><img src=\"/img/cs/ov-solution.jpg\" alt=\"Four redesigned screens annotated with design decisions: onboarding, the list with quantities and alternatives, progress overview, item explanation\" loading=\"lazy\"><figcaption>The final prototype, with the reason behind each decision.</figcaption></figure>",
+    "more": false
+   },
+   {
+    "label": "My mistake",
+    "title": "The trash bag question",
+    "html": "<div class=\"body\">\n          <p>I assumed people under stress want a bare checklist, so I removed the explanations to keep the screens clean. In a test, a participant stopped at one item:</p>\n          <blockquote class=\"quote\">“Why do I need a trash bag? I’m not sorting recycling if there’s an active war.”<cite>Participant, usability test</cite></blockquote>\n          <p>So every item now says why it is there: a trash bag also works as a raincoat or a ground barrier.</p>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/cs/ov-trashbag.jpg\" alt=\"Trash bag item explaining its uses\" loading=\"lazy\"><figcaption>The item now explains its use.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ov-test.jpg\" alt=\"A participant testing the prototype on a phone\" loading=\"lazy\"><figcaption>Testing the prototype.</figcaption></figure>\n          </div>\n        </div>",
+    "more": false
+   }
+  ],
+  "next": {
+   "slug": "transparent",
+   "name": "Transparent"
+  }
+ },
+ {
+  "slug": "transparent",
+  "name": "Transparent",
+  "kind": "Service design · 2025",
+  "desc": "Six months of research on the pay gap, turned into a service for employers and parents.",
+  "color": "#2f5d63",
+  "ink": "#f5f3ef",
+  "sections": [
+   {
+    "label": "Overview",
+    "title": "Six months of research on the pay gap, turned into a service for employers and parents.",
+    "html": "<p class=\"lead\">In Estonia the pay gap between men and women widens sharply after age 25. Our team spent six months researching why and designed a service for small employers and working parents.</p>\n<div class=\"outcome\"><div><b>369</b><span>survey responses.</span></div>\n        <div><b>4 + 1</b><span>expert interviews and a co-design workshop.</span></div>\n        <div><b>Finalist</b><span>in the global Student Service Design Challenge.</span></div></div>\n<figure class=\"hero-pic\"><img src=\"/img/tr/land.jpg\" alt=\"Transparent landing page: toolkit for employers and parents\"></figure>\n\n<dl class=\"facts\"><div><dt>Challenge</dt><dd>Student Service Design Challenge 2025, IBM brief</dd></div>\n        <div><dt>Team</dt><dd>4EVA, six students at the Estonian Academy of Arts</dd></div>\n        <div><dt>My role</dt><dd>Research, synthesis, workshop facilitation, concept</dd></div>\n        <div><dt>Result</dt><dd>Global finalist</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>369 survey answers, four expert interviews and a co-design workshop with an entrepreneur and two mothers.</p></li><li><small>Finding</small><p>Bias starts at hiring, and it is worst in companies under 50 people with no HR.</p></li><li><small>Decision</small><p>Move from salary data to the employer: hiring and the return from parental leave.</p></li><li><small>Result</small><p>A toolkit, anonymous questions, a newsletter and a forum. Global finalist.</p></li></ol>",
+    "more": false
+   },
+   {
+    "label": "The question",
+    "title": "The gap opens at 25",
+    "html": "<div class=\"body\">\n          <p>Estonia’s gender pay gap is 13.1%, higher than in many EU countries. In Statistics Estonia data, the difference in earnings jumps between the under-25 and the 25–34 age groups, the same ages when many women have their first child. Our hypothesis: the gap is closely tied to motherhood.</p>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Research",
+    "title": "Survey, experts, maps",
+    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Survey:</b> 369 responses, 292 of them from people who had applied for a job in the last five years.</li>\n            <li><b>Four expert interviews:</b> an advisor to the Gender Equality Commissioner, an investor and entrepreneur, and recruiters from the public and the private sector.</li>\n            <li><b>Field visit:</b> a Women in Tech lecture at Bolt.</li>\n            <li><b>Maps:</b> a system map, a stakeholder map, an experience map of a mother returning from leave, and recruiting journeys for both sectors.</li>\n          </ul>\n          <figure class=\"\"><img src=\"/img/tr/system-map.jpg\" alt=\"System map of products, services, laws and stakeholders around the pay gap\" loading=\"lazy\"><figcaption>System map of the people, laws and services around the pay gap.</figcaption></figure>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "What we found",
+    "title": "Bias starts at the hiring stage",
+    "html": "<div class=\"body\">\n          <ul>\n            <li>Both men and women are asked about relationships and children in job interviews, but in our survey only women described it hurting their chances.</li>\n            <li>Mothers are advised not to mention their children when applying.</li>\n            <li>The final hiring decision is usually the manager’s, and some managers had not hired anyone in years.</li>\n            <li>The problem is bigger in small companies, which have no HR or diversity specialist.</li>\n          </ul>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "The pivot",
+    "title": "From salary data to the employer",
+    "html": "<div class=\"body\">\n          <p>We started out looking at salary transparency. Then we ran a co-design workshop with an entrepreneur and two mothers: mind mapping, 5 Whys and quick ideas. The root cause they named was social bias, and on the employer’s side, fear of cost: a replacement is expensive and nobody knows if a parent will come back.</p>\n          <p>So we moved the focus to hiring and to returning from parental leave, and to owners of companies with fewer than 50 people and no HR team.</p>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "The service",
+    "title": "Toolkit, questions, newsletter, forum",
+    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Toolkit for employers:</b> templates and guides for parental leave and the return to work, filtered by phase, tool type, time and team size.</li>\n            <li><b>App for employees:</b> short anonymous questions.</li>\n            <li><b>Monthly newsletter:</b> the company’s anonymous answers next to Estonia-wide figures, with advice and a tool to try.</li>\n            <li><b>Forum</b> where parents and employers can talk.</li>\n          </ul>\n        </div>\n        <div class=\"figs two wide\">\n          <figure class=\"\"><img src=\"/img/tr/kit.jpg\" alt=\"Toolkit page with filters for phase, tool type, time and team size\" loading=\"lazy\"><figcaption>The toolkit and its filters.</figcaption></figure>\n          <figure class=\"\"><img src=\"/img/tr/tool.jpg\" alt=\"Parent off- and onboarding tool page with employee and employer views\" loading=\"lazy\"><figcaption>One tool with a view for the parent and one for the employer.</figcaption></figure>\n        </div>",
+    "more": false
+   }
+  ],
+  "next": {
+   "slug": "olly",
+   "name": "OLLY"
+  }
+ },
+ {
+  "slug": "olly",
+  "name": "OLLY",
+  "kind": "Website redesign · 2026",
+  "desc": "Find the right roofing profile and ask for a price with less effort.",
+  "color": "#f2c14e",
+  "ink": "#171614",
+  "sections": [
+   {
+    "label": "Overview",
+    "title": "Find the right roofing profile and ask for a price with less effort.",
+    "html": "<p class=\"lead\">OLLY makes steel roofing profiles. I redesigned their website so a buyer can find the right profile and ask for a price with less effort.</p>\n<div class=\"outcome\"><div><b>9 → 3</b><span>rows of data on a product card.</span></div>\n        <div><b>1 click</b><span>to the quote form from any of the 38 pages.</span></div>\n        <div><b>3 fields</b><span>required in the quote form.</span></div></div>\n<figure class=\"hero-pic\"><img src=\"/img/olly/after-home.jpg\" alt=\"Redesigned OLLY home page\"></figure>\n\n<dl class=\"facts\"><div><dt>Client</dt><dd>OLLY Terasprofiil, Estonia</dd></div>\n        <div><dt>My role</dt><dd>UX research, UI design, front-end build</dd></div>\n        <div><dt>Scope</dt><dd>38 pages, product catalogue and quote form</dd></div>\n        <div><dt>Status</dt><dd>Delivered 2026, not yet live</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>I went through the site as a buyer: comparing eight variants meant reading about seventy rows.</p></li><li><small>Finding</small><p>Variants were hard to compare and the price request was hard to reach.</p></li><li><small>Decision</small><p>Key facts first, details on request, and a quote form on every page.</p></li><li><small>Result</small><p>Nine rows on a card became three, and the quote form needs three fields.</p></li></ol>",
+    "more": false
+   },
+   {
+    "label": "The problem",
+    "title": "Every card was a spec sheet",
+    "html": "<div class=\"body\">\n          <p>On the current site every profile variant is a dark card with a photo gallery and nine rows of technical data. One profile has eight variants, so comparing them means reading about seventy rows.</p>\n          <p>I went through the site as a buyer and wrote down each step. Two problems kept coming back: variants were hard to compare, and the price request was hard to reach.</p>\n        </div>\n      \n\n      <div class=\"ba wide\">\n        <figure><img src=\"/img/olly/before-cards.jpg\" alt=\"Old OLLY product cards: dark cards with nine rows of technical data each\" loading=\"lazy\"><figcaption>Before (current olly.ee): nine rows of data on every card.</figcaption></figure>\n        <figure><img src=\"/img/olly/after-cards.jpg\" alt=\"New OLLY product cards: light cards with three key facts, Loe rohkem and Võrdle variante buttons\" loading=\"lazy\"><figcaption>After: three facts on the card, the rest behind “Loe rohkem”, and a button to compare all eight.</figcaption></figure>\n      </div>",
+    "more": false
+   },
+   {
+    "label": "What I changed",
+    "title": "Key facts first, details on request",
+    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Three facts per card:</b> use, minimum roof pitch and useful width. The full data is one click away.</li>\n            <li><b>Compare variants:</b> a dialog shows all variants side by side. Rows can be reordered by dragging.</li>\n            <li><b>Notes next to the value:</b> technical footnotes sit behind an info button beside the number they explain.</li>\n            <li><b>Shorter quote form:</b> reachable from every page, three required fields, the product filled in from the page you came from, the rest folded under “Lisa täpsemad andmed”.</li>\n          </ul>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/olly/after-compare.jpg\" alt=\"Comparison dialog with variants side by side\" loading=\"lazy\"><figcaption>Comparison dialog.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/olly/after-form.jpg\" alt=\"Short quote form with three required fields\" loading=\"lazy\"><figcaption>Quote form.</figcaption></figure>\n          </div>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Two directions",
+    "title": "Familiar or modular",
+    "html": "<div class=\"body\">\n          <p>In Figma I made two visual directions for the client. The first stays close to the current site, so returning customers recognise it. The second uses a modular block layout. In both, the dark tone stays, but in smaller areas instead of large pure-black blocks.</p>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/olly/fig-v1.jpg\" alt=\"Figma direction 1, top of the page\" loading=\"lazy\"><figcaption>Direction 1: close to the current site.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/olly/fig-v2.jpg\" alt=\"Figma direction 2, block layout\" loading=\"lazy\"><figcaption>Direction 2: block layout.</figcaption></figure>\n          </div>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Also",
+    "title": "Under the surface",
+    "html": "<div class=\"body\">\n          <p>I set up design tokens, fixed contrast and keyboard issues, edited the Estonian copy and added structured data, meta descriptions and alt text. The next step before launch is a usability test with five or six buyers.</p>\n        </div>",
+    "more": false
+   }
+  ],
+  "next": {
+   "slug": "sheldcube",
+   "name": "sheldCUBE"
+  }
+ },
+ {
+  "slug": "sheldcube",
+  "name": "sheldCUBE",
+  "kind": "Audit and design system · 2026",
+  "desc": "An audit, a design system and a handoff the team now builds on.",
+  "color": "#c9dcc0",
+  "ink": "#171614",
+  "sections": [
+   {
+    "label": "Overview",
+    "title": "An audit, a design system and a handoff the team now builds on.",
+    "html": "<p class=\"lead\">sheldCUBE makes modular steel garden houses for Olly Terasprofiilid AS. The founder liked the website and didn’t want a redesign: he wanted it checked and given real structure. I audited it, then built the design system, developer handoff and brand templates the team now builds on.</p>\n<div class=\"outcome\"><div><b>49</b><span>issues found, fixed and handed off.</span></div>\n        <div><b>1 system</b><span>new pages are built from, not redesigned.</span></div>\n        <div><b>2 languages</b><span>of price sheets from one template.</span></div></div>\n<figure class=\"hero-pic\"><img src=\"/img/sc/cover.jpg\" alt=\"sheldCUBE website after the audit: steel garden house in a garden\"></figure>\n\n<dl class=\"facts\"><div><dt>Client</dt><dd>sheldCUBE, Olly Terasprofiilid AS</dd></div>\n        <div><dt>My role</dt><dd>Solo UX/UI, brand and graphic design, copy</dd></div>\n        <div><dt>Tools</dt><dd>Figma, Canva</dd></div>\n        <div><dt>Status</dt><dd>Live on sheldcube.ee, 2026</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>49 notes on five pages. The warranty was 20 years on one page and 25 on another.</p></li><li><small>Finding</small><p>The site had no standards and no structure, and the startup keeps adding pages.</p></li><li><small>Decision</small><p>A system, not a redesign, so new pages are built without a designer in the loop.</p></li><li><small>Result</small><p>One card component, now live on sheldcube.ee, and templates the founder runs himself.</p></li></ol>",
+    "more": false
+   },
+   {
+    "label": "Health check",
+    "title": "49 notes on five pages",
+    "html": "<div class=\"body\">\n          <p>I walked through every page and the mobile view and tagged each issue: 49 notes in total, 23 UI, 13 UX, 10 copy, 4 development and 3 that read as AI-written.</p>\n          <ul>\n            <li><b>Hard to compare:</b> product cards were taller than a screen, a sale badge broke the row, and VAT wasn’t stated.</li>\n            <li><b>No structure:</b> the menu had no link to the models, no page showed where you were, and a product page led only back home.</li>\n            <li><b>No standards:</b> four icon styles side by side, and the same button in Title Case, ALL CAPS and sentence case.</li>\n            <li><b>Copy that contradicts itself:</b> the warranty was 20 years on one page and 25 on another.</li>\n          </ul>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "The decision",
+    "title": "A system, not a redesign",
+    "html": "<div class=\"body\">\n          <p>sheldCUBE is a growing startup that keeps adding pages. A new design for every change would not scale, so I gave the developer an annotated audit and a reusable system to build from without a designer in the loop.</p>\n        </div>\n        <figure class=\" wide\"><img src=\"/img/sc/nav.jpg\" alt=\"Navigation before and after: the new menu adds Avaleht and Mudelid, with a green line under the active page\" loading=\"lazy\"><figcaption>Before and after: the menu now links to the models and marks the page you are on.</figcaption></figure>",
+    "more": false
+   },
+   {
+    "label": "Design system",
+    "title": "Tokens, components, handoff",
+    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Tokens:</b> one green for actions, five greys from one scale, red only for errors. Sora for headings, Manrope for text.</li>\n            <li><b>Components:</b> navigation, buttons, form fields and product cards.</li>\n            <li><b>Product cards:</b> one card component for all models. Bold model name, colour swatches under the description, a spec table with the label and value on one line, the price with a VAT note and the sale price inline, so all three cards line up.</li>\n            <li><b>Handoff:</b> I organised the Figma file with the developer, with UX notes and component variants, so fixes shipped without guesswork.</li>\n          </ul>\n          <figure class=\"\"><img src=\"/img/sc/palette.jpg\" alt=\"Core colour tokens: green and green hover, dark, cream, five greys and red\" loading=\"lazy\"><figcaption>The colour tokens.</figcaption></figure>\n        </div>\n      \n\n      <div class=\"ba wide\">\n        <figure><img src=\"/img/sc/cards-before.jpg\" alt=\"Old sheldCUBE product cards: thin titles, small grey spec labels, prices with the euro sign first and the Elite sale price in a separate floating box\" loading=\"lazy\"><figcaption>Before: the product cards from the audit, each built a little differently.</figcaption></figure>\n        <figure><img src=\"/img/sc/cards-after.jpg\" alt=\"New sheldCUBE product cards live on sheldcube.ee: bold model names, colour swatches under the description, a label and value spec table, price with VAT note and the sale price inline\" loading=\"lazy\"><figcaption>After: the new cards live on sheldcube.ee, built from one component in the design system.</figcaption></figure>\n      </div>",
+    "more": false
+   },
+   {
+    "label": "Brand",
+    "title": "Templates the founder runs himself",
+    "html": "<div class=\"body\">\n          <p>Logo rules and price sheets in Estonian and English on one template: price first, what’s included, dimensions and a direct line to the founder. Email signatures and Canva templates match it, so he makes his own posts and sheets.</p>\n          <blockquote class=\"quote\">“I am very satisfied, I learned a lot myself, and the developer is happy to start implementing. I really liked your proposals.”<cite>Kristofer Paade, founder of sheldCUBE</cite></blockquote>\n        </div>\n        <figure class=\" wide\"><img src=\"/img/sc/price-sheets.jpg\" alt=\"sheldCUBE price sheets in Estonian and English\" loading=\"lazy\"><figcaption>Price sheets in two languages from one template.</figcaption></figure>",
+    "more": false
+   }
+  ],
+  "next": {
+   "slug": "mta",
+   "name": "Tax and Customs Board"
+  }
+ },
+ {
+  "slug": "mta",
+  "name": "Tax and Customs Board",
+  "kind": "Internship · 2024",
+  "desc": "Tested and fixed the design documentation MTA’s teams work from.",
+  "color": "#0b2540",
+  "ink": "#f5f3ef",
+  "sections": [
+   {
+    "label": "Overview",
+    "title": "Tested and fixed the design documentation MTA’s teams work from.",
+    "html": "<p class=\"lead\">A summer internship in the development department of the Estonian Tax and Customs Board (MTA). My main project: testing and fixing the design documentation that MTA’s teams use in their internal Confluence.</p>\n\n<figure class=\"hero-pic\"><img src=\"/img/cs/mta-home.jpg\" alt=\"The UX page of the Teenusedisain MTA-s space in Confluence\"></figure>\n\n<dl class=\"facts\"><div><dt>Organisation</dt><dd>MTA, development department</dd></div>\n        <div><dt>My role</dt><dd>Service design intern</dd></div>\n        <div><dt>Mentors</dt><dd>Alvar Pihlapuu, Kalle Lasting</dd></div>\n        <div><dt>Time</dt><dd>June – August 2024</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>I checked the Confluence style guide against MTA’s live services, example by example.</p></li><li><small>Finding</small><p>Many examples were out of date, and the same element looked different in different applications.</p></li><li><small>Decision</small><p>Rewrite the mobile view page and rebuild the page tree and menu.</p></li><li><small>Result</small><p>A reorganised space and navigation, made with Kalle Lasting, that teams can find their way in.</p></li></ol>",
+    "more": false
+   },
+   {
+    "label": "The problem",
+    "title": "Documentation that had fallen behind",
+    "html": "<div class=\"body\">\n          <p>The “Teenusedisain MTA-s” space in Confluence is where MTA’s teams look up the style guide and its elements. I read it through and checked it against MTA’s live services.</p>\n          <ul>\n            <li>Many examples and screenshots were out of date.</li>\n            <li>The mobile view page was the least finished.</li>\n            <li>The same element looked different in different MTA applications, so it was hard to tell which example was current.</li>\n            <li>The page tree and menu made things hard to find.</li>\n          </ul>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "What I did",
+    "title": "Rewriting and restructuring",
+    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Mobile view page:</b> checked each example against the live services with the browser inspector and replaced the outdated ones.</li>\n            <li><b>Diagrams:</b> the difference between responsive and adaptive design (e-MTA and Amazon as examples), and where MTA uses mobile and tablet views.</li>\n            <li><b>Page tree and menu:</b> reorganised the structure of the space and, with Kalle Lasting, its navigation menu.</li>\n            <li><b>Story points page</b> for the team’s sprint planning.</li>\n          </ul>\n        </div>\n        <div class=\"figs two wide\">\n          <figure class=\"\"><img src=\"/img/cs/mta-tree.jpg\" alt=\"Confluence page tree of the service design space\" loading=\"lazy\"><figcaption>The page tree, reorganised.</figcaption></figure>\n          <figure class=\"\"><img src=\"/img/cs/mta-guide.jpg\" alt=\"Desktop and mobile examples for header, footer and form button, and an inspector tutorial\" loading=\"lazy\"><figcaption>From the mobile view page: desktop vs mobile examples and how to check them with the inspector.</figcaption></figure>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Alongside",
+    "title": "Smaller tasks",
+    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Jira:</b> reviewed each team member’s backlog and gave written feedback, suggesting one task structure: short description, acceptance criteria, Confluence link.</li>\n            <li><b>Management clock:</b> turned the department’s annual management calendar into a readable visual in Confluence.</li>\n            <li><b>Slides:</b> simplified the department’s presentation slides and made a new overview of its processes.</li>\n            <li><b>Hiring:</b> sat in on job interviews for an analyst-designer role.</li>\n          </ul>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Side task",
+    "title": "Calculator mobile view",
+    "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a Figma prototype of the mobile view of the Customs Duty Calculator. The desktop prototype was already with the developer; mine was a reference for the mobile layout.</p>\n          <p>MTA’s Figma style guide had no mobile components, so I built it in one frame from components with their states, instead of a separate frame for each state.</p>\n          <figure class=\"\"><img src=\"/img/mta.jpg\" alt=\"Customs Duty Calculator mobile view prototype\" loading=\"lazy\"><figcaption>The mobile view prototype.</figcaption></figure>\n        </div>",
+    "more": false
+   }
+  ],
+  "next": {
+   "slug": "mullast",
+   "name": "Mullast oled sa tulnud"
+  }
+ },
+ {
+  "slug": "mullast",
+  "name": "Mullast oled sa tulnud",
+  "kind": "Interaction design · 2025",
+  "desc": "A greenhouse where your touch makes a living plant answer in sound.",
+  "color": "#c9ad62",
+  "ink": "#171614",
+  "sections": [
+   {
+    "label": "Overview",
+    "title": "A greenhouse where your touch makes a living plant answer in sound.",
+    "html": "<p class=\"lead\">An interaction with no screen. You climb into a small greenhouse, touch the electrode waiting on a stone, and the living plant answers you in sound.</p>\n\n<figure class=\"hero-pic\"><img src=\"/img/mullast.jpg\" alt=\"Visitor sitting in the installation among plants\"></figure>\n\n<dl class=\"facts\"><div><dt>Course</dt><dd>Digital Product Project 4, Estonian Academy of Arts</dd></div>\n        <div><dt>My role</dt><dd>Concept, interaction design, electronics, sound and build</dd></div>\n        <div><dt>Shown</dt><dd>End-of-term presentation, 5 December 2025</dd></div>\n        <div><dt>Materials</dt><dd>Living plants, moss, soil, greenhouse film, wood, stones, electrodes, Arduino</dd></div></dl>",
+    "more": false
+   },
+   {
+    "label": "The idea",
+    "title": "From soil you came",
+    "html": "<div class=\"body\">\n          <p>The title is an Estonian proverb: from soil you came, to soil you shall return. I read it not only as being about death, but about the cycle that ties people and nature together. The work asks you to sit down and spend a moment as part of that cycle.</p>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Interaction design",
+    "title": "You close the circuit",
+    "html": "<div class=\"body\">\n          <p>The plant only makes a sound when a person becomes part of it. One electrode sits on the plant. The other waits on a stone, for you to attach to yourself or press with a damp fingertip. Your body completes the circuit, the reading changes, and the room answers with chimes.</p>\n          <ul>\n            <li><strong>The connection is the action.</strong> No button and no screen. Touching the stone is the whole interface, so you understand the link with your hands before you understand it in words.</li>\n            <li><strong>Natural materials as the interface.</strong> Stone, moss and soil are what you touch. The cables stay visible enough to make you curious, never enough to look dangerous.</li>\n            <li><strong>Sound as feedback.</strong> Soft chime-like tones, inspired by Arvo Pärt’s tintinnabuli, so the answer feels calm rather than like an alarm.</li>\n          </ul>\n          <div class=\"circuit\" data-ui>\n            <button type=\"button\" class=\"stone\" id=\"stone\" aria-describedby=\"circ-state\"><img src=\"/img/cs/ml-stone.jpg\" alt=\"\" loading=\"lazy\"><span class=\"pulse\"></span><span class=\"sr\">Hold to close the circuit</span></button>\n            <div><h4>Try it: hold the stone</h4><p>Press and hold with your mouse, finger, or the space bar. This is a sketch of the response in your browser; in the greenhouse, the plant’s own signal sets the notes.</p><p class=\"state\" id=\"circ-state\" aria-live=\"polite\">The circuit is open.</p></div>\n          </div>\n          <div class=\"figs two\">\n            <figure><video src=\"/img/cs/ml-touch.mp4\" poster=\"/img/cs/ml-touch.jpg\" controls playsinline preload=\"metadata\" aria-label=\"A finger presses the electrode next to the Arduino and the chimes ring\"></video><figcaption>A fingertip on the electrode, and the chimes start. Turn the sound on.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ml-stone.jpg\" alt=\"The Arduino resting on a stone among ferns, wired to an electrode on a fern leaf\" loading=\"lazy\"><figcaption>The brain on its stone, wired to a leaf of the fern.</figcaption></figure>\n          </div>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Making it work",
+    "title": "Reading a plant",
+    "html": "<div class=\"body\">\n          <p>I compared six ways to turn a plant’s signal into sound, weighing signal quality, cost and how much I could change myself. I chose electrodes, an ADS1115 converter and an Arduino. I tested grounding and whether the readings really changed on touch, then tuned the gain, sampling rate and smoothing. Sending MIDI was unreliable, so the sound moved to the browser’s Web Audio.</p>\n          <figure class=\"\"><img src=\"/img/cs/ml-options.jpg\" alt=\"Board comparing six hardware options with signal, pros and cons\" loading=\"lazy\"><figcaption>Six options, one board.</figcaption></figure>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/cs/ml-sensors.jpg\" alt=\"Two electrode pads on a leaf, wired to an Arduino on the floor\" loading=\"lazy\"><figcaption>First test at home: electrodes on a leaf.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ml-code.jpg\" alt=\"Arduino code reading the ADS1115 with live values in the serial monitor\" loading=\"lazy\"><figcaption>Reading the plant through an ADS1115. The numbers move on touch.</figcaption></figure>\n          </div>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "The space",
+    "title": "You are welcome to sit",
+    "html": "<div class=\"body\">\n          <p>An interaction nobody starts is not an interaction. The space had to tell people, without a sign, that they may come in. The greenhouse is low and open, with soft moss to sit or lie on, so it reads as a room to inhabit in your own way rather than a scripted exhibit. The film is half transparent: from outside you can see whether someone is already inside.</p>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/cs/ml-space.jpg\" alt=\"The lit greenhouse installation in a dark hall\" loading=\"lazy\"><figcaption>Lit from inside, it draws people over.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ml-visitor.jpg\" alt=\"A visitor seen through the greenhouse film, sitting among ferns, with the wall text on the frame\" loading=\"lazy\"><figcaption>Seen from outside: someone is already in there.</figcaption></figure>\n          </div>\n          <div class=\"figs two\">\n            <figure><video src=\"/img/cs/ml-walk.mp4\" poster=\"/img/cs/ml-walk.jpg\" controls playsinline preload=\"metadata\" aria-label=\"Walking through the installation: a cushion on the moss, ferns, the electrode on its stone, then the greenhouse from outside\"></video><figcaption>A walk through: a cushion on the moss, the ferns, the electrode on its stone.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ml-inside.jpg\" alt=\"A visitor sitting inside the greenhouse among ferns\" loading=\"lazy\"><figcaption>Inside: a visitor sits among the ferns.</figcaption></figure>\n          </div>\n          <figure class=\"\"><img src=\"/img/cs/ml-build.jpg\" alt=\"Annotated sketch of the space above a photo of the built greenhouse\" loading=\"lazy\"><figcaption>The sketch already planned it: one electrode on the plant, the other on a stone for the person to connect to themself.</figcaption></figure>\n        </div>",
+    "more": false
+   }
+  ],
+  "next": {
+   "slug": "filter",
+   "name": "Interactive filter"
+  }
+ },
+ {
+  "slug": "filter",
+  "name": "Interactive filter",
+  "kind": "Interaction design · 2025",
+  "desc": "Tap, choose a character and watch it come alive on the poster.",
+  "color": "#a53355",
+  "ink": "#f5f3ef",
+  "sections": [
+   {
+    "label": "Overview",
+    "title": "Tap, choose a character and watch it come alive on the poster.",
+    "html": "<p class=\"lead\">An interaction I designed and built for TikTok: tap the screen, choose a character and watch it come alive on the poster.</p>\n\n\n<div class=\"ba\">\n        <figure><video src=\"/img/filter.mp4\" poster=\"/img/filter-poster.jpg\" autoplay muted loop playsinline aria-label=\"Screen recording of the filter: characters appear over a poster after a tap\"></video><figcaption>The filter in use, recorded on a phone.</figcaption></figure>\n        <div class=\"body\">\n          <p>A camera filter has no screen of its own. The camera view is the whole layout, and it moves all the time, so every interaction has to work on top of a picture I can’t control.</p>\n          <p>That made it a lesson in interaction design at its smallest: one input, one clear response.</p>\n        </div>\n      </div>\n<dl class=\"facts\"><div><dt>Where</dt><dd>University of Porto, exchange semester</dd></div>\n        <div><dt>My role</dt><dd>Interaction design and build</dd></div>\n        <div><dt>Tool</dt><dd>TikTok Effect House</dd></div>\n        <div><dt>Time</dt><dd>Spring 2025</dd></div></dl>",
+    "more": false
+   },
+   {
+    "label": "Interaction design",
+    "title": "One tap, instant answer",
+    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Trigger:</b> a single tap anywhere on the screen. No buttons or menus over the camera view.</li>\n            <li><b>Instruction:</b> one line of text, enough to start without any other explanation.</li>\n            <li><b>Choice:</b> the person picks a character, so the result is their own.</li>\n            <li><b>Feedback:</b> the tap is answered right away. The character appears and moves, so cause and effect are obvious.</li>\n            <li><b>Placement:</b> the characters land on the poster itself, so the real object and the effect read as one picture.</li>\n          </ul>\n          <p>I built it in three versions in Effect House. In each round I adjusted the character animation and where the characters appear on the poster.</p>\n        </div>",
+    "more": false
+   }
+  ],
+  "next": {
+   "slug": "more",
+   "name": "Smaller work"
+  }
+ },
+ {
+  "slug": "more",
+  "name": "Smaller work",
+  "kind": "Research · poster",
+  "desc": "Heritage Register research and the Tartu Baltic Film Days poster.",
+  "color": "#d9d4ca",
+  "ink": "#171614",
+  "sections": [
+   {
+    "label": "",
+    "title": "",
+    "html": "<article>\n        <div class=\"pic\"><img src=\"/img/kultuurimalestised.jpg\" alt=\"Redesigned heritage register portal\" loading=\"lazy\"></div>\n        <h3>Heritage Register</h3>\n        <p class=\"meta\">National Heritage Board · user research and redesign</p>\n        <p>We interviewed four owners of protected buildings in Tallinn, Pärnu and Võru. They found contractors through friends, not the register, and terms like competence certificates confused them. They wanted to enter an address and see what applies to their building, in plain words.</p>\n      </article>\n      <article>\n        <div class=\"pic\"><img src=\"/img/poster.jpg\" alt=\"Tartu Baltic Film Days 2024 poster\" loading=\"lazy\"></div>\n        <h3>Tartu Baltic Film Days 2024</h3>\n        <p class=\"meta\">Estonian Film Institute internship</p>\n        <p>Festival poster, also used as a city billboard.</p>\n      </article>",
+    "more": true
+   }
+  ],
+  "next": {
+   "slug": "ole-valmis",
+   "name": "Ole Valmis!"
+  }
+ }
+]

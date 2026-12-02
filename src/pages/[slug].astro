@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import projects from '../data/projects.json';
+import '../styles/case.css';
+
+export function getStaticPaths() {
+  return projects.map((p) => ({ params: { slug: p.slug }, props: { project: p } }));
+}
+const { project } = Astro.props;
+const first = project.sections[0];
+const rest = project.sections.slice(project.slug === 'more' ? 0 : 1);
+---
+
+<Base title={`${project.name} — KUIA`} description={project.desc}>
+  <main id="main" class="case" style={`--case:${project.color || '#e8e3dd'};--case-ink:${project.ink || '#141414'}`}>
+    <header class="case-hero">
+      <div class="wrap">
+        <a class="case-back" href="/#work">← Work</a>
+        <p class="label case-kind">{project.kind}</p>
+        <h1 class="case-title">{project.name}</h1>
+        {project.slug !== 'more' && first && <p class="case-hook">{first.title}</p>}
+      </div>
+    </header>
+
+    {project.slug !== 'more' && first && (
+      <section class="wrap case-intro">
+        <div class="case-body" set:html={first.html} />
+      </section>
+    )}
+
+    {rest.map((s, i) => (
+      <section class="wrap case-sec rule">
+        <div class="case-side">
+          <span class="px-n">{String(i + 1).padStart(2, '0')}</span>
+          {s.label && <p class="label">{s.label}</p>}
+        </div>
+        <div class="case-main">
+          {s.title && <h2>{s.title}</h2>}
+          <div class:list={['case-body', { 'more-grid': s.more }]} set:html={s.html} />
+        </div>
+      </section>
+    ))}
+
+    <div class="wrap case-next">
+      <a href={`/${project.next.slug}`}>
+        <p class="label">Next</p>
+        <span class="case-next-name">{project.next.name} →</span>
+      </a>
+    </div>
+  </main>
+</Base>

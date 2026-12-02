@@ -1,25 +1,32 @@
 ---
 import Base from '../layouts/Base.astro';
+import projectData from '../data/projects.json';
 import '../styles/home.css';
 
-// Drop video files in /public/media/ (e.g. /media/olly.mp4) and set `video` below.
-const projects = [
-  { href: '/olly', name: 'Olly', meta: 'Brand & web', status: 'Ongoing', video: '', img: '/img/olly/after-home.jpg' },
-  { href: '/botik', name: 'Botik', meta: 'Web & social, automated', status: 'Ongoing', video: '', img: '/img/botik.jpg' },
-  { href: '/sheldcube', name: 'sheldCUBE', meta: 'UX audit & design system', status: 'Delivered', video: '', img: '/img/sc/cover.jpg' },
-];
+// Card media. Add a `video` path to make a card autoplay a clip.
+const media = {
+  'ole-valmis': { img: '/img/cs/ov-solution.jpg' },
+  transparent: { img: '/img/tr/land.jpg' },
+  olly: { img: '/img/olly/after-home.jpg' },
+  sheldcube: { img: '/img/sc/cover.jpg' },
+  mta: { img: '/img/cs/mta-home.jpg' },
+  mullast: { img: '/img/cs/ml-space.jpg' },
+  filter: { img: '/img/filter-poster.jpg', video: '/img/filter.mp4' },
+  more: { img: '/img/kultuurimalestised.jpg' },
+};
+const projects = projectData.map((p) => ({ href: `/${p.slug}`, name: p.name, meta: p.kind, ...media[p.slug] }));
 
 const specialties = [
-  { icon: 'ui', title: 'Product design', text: 'Flows and interfaces, from audit to handoff.' },
-  { icon: 'brand', title: 'Brand systems', text: 'Identity that survives real-world use.' },
-  { icon: 'ai', title: 'AI workflows', text: 'Automation that saves hours, not quality.' },
-  { icon: 'web', title: 'Web & growth', text: 'Sites built to be found and used.' },
+  { icon: 'ui', title: 'UX research', text: 'Interviews, testing and the synthesis after.' },
+  { icon: 'brand', title: 'UI & interaction', text: 'Screens and prototypes made to be used.' },
+  { icon: 'web', title: 'Service design', text: 'People, laws and tools as one system.' },
+  { icon: 'ai', title: 'AI-assisted flow', text: 'Faster process, human decisions.' },
 ];
 ---
 
 <Base
-  title="KUIA — Kairiin, product builder, Tallinn"
-  description="KUIA is Kairiin: a product builder who designs, codes and automates. Brand, web and AI workflows for clients in Estonia and beyond."
+  title="KUIA — Kairiin Koddala, UX/UI designer, Tallinn"
+  description="Kairiin Koddala is a UX/UI designer in Tallinn: research, interaction and interface design."
 >
   <main id="main">
     <section class="wrap hero" id="top">
@@ -29,9 +36,9 @@ const specialties = [
         </span>
         Hello, it’s me — Kairiin
       </p>
-      <h1 class="hero-title">What if one person could <mark>design</mark> and <mark>build</mark> the product?</h1>
+      <h1 class="hero-title">What if a screen could <mark>calm</mark> a hard moment?</h1>
       <div class="hero-foot">
-        <p class="lead hero-sub">I’m a product builder in Tallinn. I design with people, ship with code and let AI do the boring parts.</p>
+        <p class="lead hero-sub">I’m a UX/UI designer in Tallinn. I find out what people need, test it with them and build the interaction myself.</p>
         <a class="scroll-cue" href="#work">Scroll ↓</a>
       </div>
     </section>
@@ -40,10 +47,10 @@ const specialties = [
       <div class="wrap grid">
         <p class="px-num" aria-hidden="true">01<br /><span class="label">Right now</span></p>
         <div class="premise-body reveal">
-          <h2>Freelancing, with two projects in motion.</h2>
+          <h2>Studying, freelancing, shipping.</h2>
           <div class="now-cols">
-            <p><strong>Olly</strong>Brand and web for a terrace-profile maker.</p>
-            <p><strong>Botik</strong>Moving web and social over to automated, optimised processes.</p>
+            <p><strong>OLLY &amp; sheldCUBE</strong>Freelance web redesign, audit and design system.</p>
+            <p><strong>Botik</strong>Creative director: web and social moved to automated, optimised processes.</p>
           </div>
         </div>
       </div>
@@ -65,7 +72,7 @@ const specialties = [
           <a class="card" href={p.href} draggable="false">
             <div class="media">
               {p.video
-                ? <video src={p.video} autoplay muted loop playsinline></video>
+                ? <video src={p.video} poster={p.img} autoplay muted loop playsinline></video>
                 : <img src={p.img} alt={p.name} loading="lazy" />}
             </div>
             <div class="card-info">
@@ -82,7 +89,7 @@ const specialties = [
             <span class="index-num">/{String(i + 1).padStart(2, '0')}</span>
             <span class="index-name">{p.name}</span>
             <span class="index-meta">{p.meta}</span>
-            <span class="index-year">{p.status}</span>
+            <span class="index-year">View</span>
             <span class="index-arrow" aria-hidden="true">↗</span>
           </a>
         ))}
@@ -140,16 +147,16 @@ const specialties = [
         </div>
         <div class="reveal">
           <p class="label" style="margin-bottom:20px">About me</p>
-          <p class="me-statement">Product builder, trained at EKA. I collect <mark>clients</mark> instead of job titles.</p>
+          <p class="me-statement">Pretty is the last step. The <mark>research</mark> under it is the work.</p>
           <div class="me-copy">
-            <p>I like different fields more than one lane. Every project mixes what I know with something I don’t yet.</p>
-            <p>AI makes my process faster and cheaper for clients. The humans on the other end still need a human hand.</p>
+            <p>I study digital product design at the Estonian Academy of Arts. I like hard moments: crisis, money, law, pay gaps.</p>
+            <p>AI makes my process faster. The people on the other end still need a human hand.</p>
           </div>
           <ul class="me-lists">
-            <li><span>Studying</span>BA Digital Product Design, EKA</li>
-            <li><span>Exchange</span>University of Porto</li>
-            <li><span>Now</span>Freelance — Olly, Botik</li>
-            <li><span>Also</span>Creative director, Botik</li>
+            <li><span>Studying</span>BA Digital Product Design, EKA 2023–26</li>
+            <li><span>Exchange</span>University of Porto, 2025</li>
+            <li><span>Intern</span>Tax and Customs Board, 2024</li>
+            <li><span>Now</span>Freelance, Botik</li>
           </ul>
         </div>
       </div>

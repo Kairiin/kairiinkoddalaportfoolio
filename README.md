@@ -1,6 +1,6 @@
 # KUIA — portfolio
 
-Personal portfolio site for Kairiin (KUIA). Built with [Astro](https://astro.build).
+Portfolio of Kairiin Koddala (KUIA), UX/UI designer in Tallinn. Built with [Astro](https://astro.build). Project content lives in `src/data/projects.json`.
 
 ## Run it
 
