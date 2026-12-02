@@ -27,7 +27,7 @@
 .slider::-webkit-scrollbar { display: none; }
 .slider.dragging { cursor: grabbing; scroll-snap-type: none; }
 .card { flex: 0 0 min(78vw, 640px); scroll-snap-align: start; display: block; user-select: none; }
-.card .media { aspect-ratio: 4 / 5; transition: clip-path 0.5s; }
+.card .media { aspect-ratio: 16 / 10; transition: clip-path 0.5s; }
 .card .media video, .card .media img { transition: transform 0.7s; }
 .card:hover .media video, .card:hover .media img, .card:hover .media .px-art { transform: scale(1.04); }
 .card-info { display: flex; justify-content: space-between; gap: 16px; padding-top: 14px; }

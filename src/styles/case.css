@@ -25,6 +25,7 @@
 .case-body img, .case-body video { width: 100%; height: auto; background: var(--paper-alt); }
 .case-body figcaption { font-family: var(--mono); font-size: var(--fs-label); text-transform: uppercase; color: var(--ink-soft); margin-top: 10px; letter-spacing: 0.04em; }
 .case-body .hero-pic img { max-height: 80vh; object-fit: contain; }
+.case-body .hero-pic img[src*="/mockups/"] { max-height: none; } /* 16:10 mockup renders show in full */
 .case-body .wide { max-width: 100%; }
 .case-body .figs, .case-body .ba { display: grid; gap: var(--gap); }
 .case-body .figs.two, .case-body .ba { grid-template-columns: repeat(2, 1fr); align-items: start; }

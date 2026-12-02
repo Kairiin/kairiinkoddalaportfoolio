@@ -4,16 +4,16 @@ import Base from '../layouts/Base.astro';
 import projectData from '../data/projects.json';
 import '../styles/home.css';
 
-// Card media. Add a `video` path to make a card autoplay a clip.
+// Card media: 16:10 mockup renders (tools/mockups). Add a `video` path to make a card autoplay a clip.
 const media = {
-  'ole-valmis': { img: '/img/cs/ov-solution.jpg' },
-  transparent: { img: '/img/tr/land.jpg' },
-  olly: { img: '/img/olly/after-home.jpg' },
-  sheldcube: { img: '/img/sc/cover.jpg' },
-  mta: { img: '/img/cs/mta-home.jpg' },
-  mullast: { img: '/img/cs/ml-space.jpg' },
-  filter: { img: '/img/filter-poster.jpg', video: '/img/filter.mp4' },
-  more: { img: '/img/kultuurimalestised.jpg' },
+  'ole-valmis': { img: '/img/mockups/web/ole-valmis.jpg' },
+  transparent: { img: '/img/mockups/web/transparent.jpg' },
+  olly: { img: '/img/mockups/web/olly.jpg' },
+  sheldcube: { img: '/img/mockups/web/sheldcube.jpg' },
+  mta: { img: '/img/mockups/web/mta.jpg' },
+  mullast: { img: '/img/mockups/web/mullast.jpg' },
+  filter: { img: '/img/mockups/web/filter.jpg' },
+  more: { img: '/img/mockups/web/more.jpg' },
 };
 const projects = projectData.map((p) => ({ href: url(`/${p.slug}`), name: p.name, meta: p.kind, img: url(media[p.slug].img), video: media[p.slug].video ? url(media[p.slug].video) : undefined }));
 
