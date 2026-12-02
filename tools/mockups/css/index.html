@@ -1,0 +1,101 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Mockups</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { background: #222; }
+  /* 1em = 10px * scale; all device sizes are in em so one number scales a device */
+  .stage { position: relative; width: 1920px; height: 1200px; overflow: hidden;
+    --c: #ccc; --tint: .5; --bg: color-mix(in srgb, var(--c) calc((1 - var(--tint)) * 100%), #f4f2ee);
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 42%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%),
+      radial-gradient(ellipse 120% 90% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,.14) 100%),
+      var(--bg);
+    perspective: 2600px; perspective-origin: 50% 40%; }
+  .world { position: absolute; inset: 0; transform-style: preserve-3d; }
+  .plane { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; }
+  .dev { position: absolute; left: 0; top: 0; font-size: calc(var(--s, 1) * 10px); transform-style: preserve-3d;
+    transform: translate(calc(var(--x) * 1px), calc(var(--y) * 1px)) translate(-50%, -50%) var(--t, translateZ(0));
+}
+  .world > .dev { left: 50%; top: 50%; }
+  /* soft contact shadow on the floor under a standing device (no filter on 3D elements: it clips and seams) */
+  .floor { position: absolute; left: 4%; right: 4%; bottom: -2.4em; height: 5.5em; transform: translateZ(-2px); pointer-events: none;
+    background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,.38), rgba(0,0,0,.14) 45%, rgba(0,0,0,0) 70%); filter: blur(.7em); }
+  .scr { position: relative; overflow: hidden; background: #fff; }
+  .scr img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+  /* faint glass glare over every screen */
+  .scr::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(115deg, rgba(255,255,255,0) 32%, rgba(255,255,255,.13) 46%, rgba(255,255,255,0) 60%); }
+
+  /* ---------- phone (titanium frame, black bezel, dynamic island) ---------- */
+  .phone { width: 28em; height: 58.4em; border-radius: 5em; padding: .55em; position: relative;
+    background: linear-gradient(140deg, #8d8d93 0%, #3a3a3e 22%, #1b1b1d 50%, #55555a 78%, #2a2a2d 100%);
+    box-shadow: inset 0 0 0 .12em rgba(255,255,255,.28), inset 0 0 .5em rgba(0,0,0,.7), 0 .5em 1em rgba(0,0,0,.25), 0 2.5em 5em rgba(0,0,0,.22), 0 6em 9em rgba(0,0,0,.12); }
+  .phone .bezel { width: 100%; height: 100%; border-radius: 4.5em; background: #050506; padding: .75em; }
+  .phone .scr { width: 100%; height: 100%; border-radius: 3.8em; }
+  .phone .island { position: absolute; top: 1.9em; left: 50%; width: 8.6em; height: 2.5em; margin-left: -4.3em; border-radius: 2em; background: #000; z-index: 3; }
+  .phone .btn { position: absolute; width: .35em; background: linear-gradient(90deg, #2e2e31, #77777c, #2e2e31); border-radius: .2em; }
+  .phone .btn.l1 { left: -.3em; top: 9em; height: 2.6em; } .phone .btn.l2 { left: -.3em; top: 13.5em; height: 4.6em; }
+  .phone .btn.l3 { left: -.3em; top: 19em; height: 4.6em; } .phone .btn.r1 { right: -.3em; top: 15em; height: 7.4em; }
+
+  /* ---------- tablet ---------- */
+  .tablet { border-radius: 3.4em; padding: .5em; position: relative;
+    background: linear-gradient(140deg, #f1f1f3, #b9bbc1 40%, #dcdde1 70%, #a9abb1);
+    box-shadow: inset 0 0 0 .12em rgba(255,255,255,.7), inset 0 0 .4em rgba(0,0,0,.25), 0 .5em 1em rgba(0,0,0,.22), 0 2.5em 5em rgba(0,0,0,.2), 0 6em 9em rgba(0,0,0,.1); }
+  .tablet.land { width: 48em; } .tablet.port { width: 34em; }
+  .tablet .bezel { width: 100%; border-radius: 3em; background: #060607; padding: 1.5em; }
+  .tablet .scr { width: 100%; border-radius: 1.4em; }
+
+  /* ---------- laptop (16:10 lid + wedge base with thumb notch) ---------- */
+  .laptop { width: 72em; position: relative; }
+  .laptop .lid { width: 72em; border-radius: 2em 2em .5em .5em; padding: .5em .5em 0;
+    background: linear-gradient(160deg, #b8bac0, #85878d 50%, #a2a4aa);
+    box-shadow: inset 0 0 0 .1em rgba(255,255,255,.4), 0 1.5em 4em rgba(0,0,0,.18); }
+  .laptop .bezel { background: #050506; border-radius: 1.6em 1.6em 0 0; padding: 1.1em 1.1em 0; position: relative; }
+  .laptop .scr { width: 100%; aspect-ratio: 16 / 10; border-radius: .6em .6em 0 0; }
+  .laptop .cam { position: absolute; top: .45em; left: 50%; width: .5em; height: .5em; margin-left: -.25em; border-radius: 50%; background: #1d1f26; box-shadow: 0 0 0 .12em #0c0c0e; z-index: 3; }
+  .laptop .base { width: 82em; height: 2.3em; margin: 0 0 0 -5em; position: relative;
+    background: linear-gradient(180deg, #e3e4e7 0%, #b4b6bb 55%, #8f9197 100%); border-radius: .2em .2em 3em 3em / .2em .2em 1.6em 1.6em;
+    box-shadow: inset 0 .12em 0 rgba(255,255,255,.8), inset 0 -.2em .3em rgba(0,0,0,.25), 0 .6em 1em rgba(0,0,0,.25), 0 2.5em 5em rgba(0,0,0,.2); }
+  .laptop .base::before { content: ""; position: absolute; top: 0; left: 50%; width: 13em; height: .75em; margin-left: -6.5em;
+    border-radius: 0 0 1em 1em; background: linear-gradient(180deg, #8c8e94, #b9bbc0); }
+
+  /* ---------- framed print with passepartout ---------- */
+  .print { background: #f2eee6; padding: 1.2em; box-shadow: inset 0 0 0 .15em rgba(0,0,0,.08), 0 .5em 1em rgba(0,0,0,.2), 0 3em 6em rgba(0,0,0,.2); }
+  .print .mat { background: #fbfaf7; padding: 3em; box-shadow: inset 0 .1em .5em rgba(0,0,0,.18); }
+  .print img { display: block; max-width: 60em; max-height: 46em; height: auto; width: auto; }
+</style>
+<div id="app"></div>
+<script src="scenes.js"></script>
+<script>
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; };
+function device(d, floor) {
+  const w = el('div', 'dev'); w.style.setProperty('--s', d.s ?? 1); w.style.setProperty('--x', d.x ?? 0); w.style.setProperty('--y', d.y ?? 0);
+  if (d.t) w.style.setProperty('--t', d.t);
+  const img = `<img src="${d.img}" alt="">`;
+  if (d.type === 'phone') w.innerHTML = `<div class="phone"><i class="btn l1"></i><i class="btn l2"></i><i class="btn l3"></i><i class="btn r1"></i>${d.notch === false ? '' : '<i class="island"></i>'}<div class="bezel"><div class="scr">${img}</div></div></div>`;
+  if (d.type === 'tablet') w.innerHTML = `<div class="tablet ${d.portrait ? 'port' : 'land'}"><div class="bezel"><div class="scr" style="aspect-ratio:${d.ar ?? 1.45}">${img}</div></div></div>`;
+  if (d.type === 'laptop') w.innerHTML = `<div class="laptop"><div class="lid"><div class="bezel"><i class="cam"></i><div class="scr">${img}</div></div></div><div class="base"></div></div>`;
+  if (d.type === 'print') w.innerHTML = `<div class="print"><div class="mat">${img}</div></div>`;
+  if (floor) w.append(el('i', 'floor'));
+  return w;
+}
+function build(name) {
+  const c = SCENES[name], stage = el('div', 'stage'); stage.id = 'stage';
+  stage.style.setProperty('--c', c.color); stage.style.setProperty('--tint', c.tint ?? .5);
+  const world = el('div', 'world'); stage.append(world);
+  if (c.layout === 'plane') {
+    const p = el('div', 'plane'); p.style.transform = c.plane; world.append(p);
+    c.devices.forEach(d => p.append(device(d, false)));
+  } else c.devices.forEach(d => world.append(device(d, true)));
+  return stage;
+}
+const q = new URLSearchParams(location.search), app = document.getElementById('app');
+if (q.has('scene')) {
+  app.append(build(q.get('scene')));
+  window.ready = Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+} else {
+  app.innerHTML = '<p style="font:18px sans-serif;color:#fff;padding:24px">' + Object.keys(SCENES).map(n => `<a style="color:#9cf;margin-right:18px" href="?scene=${n}">${n}</a>`).join('') + '</p>';
+  window.ready = Promise.resolve();
+}
+</script>
