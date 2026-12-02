@@ -3,7 +3,7 @@
 const R = '../../../public/img/', S = '../screens/';
 const SCENES = {
   // isometric flat-lay: devices tiled on a tilted plane (like reference 1)
-  'ole-valmis': { color: '#f2b2a4', tint: 0.5, layout: 'plane', plane: 'translateY(-50px) rotateX(58deg) rotateZ(-38deg) scale(.94)', devices: [
+  'ole-valmis': { color: '#f2b2a4', tint: 0.5, layout: 'plane', plane: 'translateY(-30px) rotateX(60deg) rotateZ(-36deg) scale(1.0)', devices: [
     { type: 'phone', img: S + 'ov-welcome.png', x: -390, y: -340, s: 1.05, notch: false },
     { type: 'phone', img: S + 'ov-start.png', x: 0, y: -340, s: 1.05, notch: false },
     { type: 'phone', img: S + 'ov-progress.png', x: 390, y: -340, s: 1.05, notch: false },

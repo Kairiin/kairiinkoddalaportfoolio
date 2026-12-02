@@ -6,12 +6,14 @@
   html, body { background: #222; }
   /* 1em = 10px * scale; all device sizes are in em so one number scales a device */
   .stage { position: relative; width: 1920px; height: 1200px; overflow: hidden;
+    --sh: 0 .08em .18em rgba(0,0,0,.6), .6em 1.1em 1.6em rgba(0,0,0,.32), 1.6em 2.8em 4em rgba(0,0,0,.2), 3.4em 5.6em 9em rgba(0,0,0,.12);
     --c: #ccc; --tint: .5; --bg: color-mix(in srgb, var(--c) calc((1 - var(--tint)) * 100%), #f4f2ee);
     background:
       radial-gradient(ellipse 70% 55% at 50% 42%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%),
       radial-gradient(ellipse 120% 90% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,.14) 100%),
       var(--bg);
-    perspective: 2600px; perspective-origin: 50% 40%; }
+    perspective: var(--persp, 2600px); perspective-origin: 50% 40%; }
+  .stage.flat { --sh: 0 .06em .14em rgba(0,0,0,.7), .5em .9em 1.2em rgba(0,0,0,.40), 1.5em 2.6em 3em rgba(0,0,0,.26), 3.2em 5.4em 6.5em rgba(0,0,0,.15); }
   .world { position: absolute; inset: 0; transform-style: preserve-3d; }
   .plane { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform-style: preserve-3d; }
   .dev { position: absolute; left: 0; top: 0; font-size: calc(var(--s, 1) * 10px); transform-style: preserve-3d;
@@ -30,7 +32,7 @@
   /* ---------- phone (titanium frame, black bezel, dynamic island) ---------- */
   .phone { width: 28em; height: 58.4em; border-radius: 5em; padding: .55em; position: relative;
     background: linear-gradient(140deg, #8d8d93 0%, #3a3a3e 22%, #1b1b1d 50%, #55555a 78%, #2a2a2d 100%);
-    box-shadow: inset 0 0 0 .12em rgba(255,255,255,.28), inset 0 0 .5em rgba(0,0,0,.7), 0 .5em 1em rgba(0,0,0,.25), 0 2.5em 5em rgba(0,0,0,.22), 0 6em 9em rgba(0,0,0,.12); }
+    box-shadow: inset 0 0 0 .12em rgba(255,255,255,.28), inset 0 0 .5em rgba(0,0,0,.7), var(--sh); }
   .phone .bezel { width: 100%; height: 100%; border-radius: 4.5em; background: #050506; padding: .75em; }
   .phone .scr { width: 100%; height: 100%; border-radius: 3.8em; }
   .phone .island { position: absolute; top: 1.9em; left: 50%; width: 8.6em; height: 2.5em; margin-left: -4.3em; border-radius: 2em; background: #000; z-index: 3; }
@@ -41,7 +43,7 @@
   /* ---------- tablet ---------- */
   .tablet { border-radius: 3.4em; padding: .5em; position: relative;
     background: linear-gradient(140deg, #f1f1f3, #b9bbc1 40%, #dcdde1 70%, #a9abb1);
-    box-shadow: inset 0 0 0 .12em rgba(255,255,255,.7), inset 0 0 .4em rgba(0,0,0,.25), 0 .5em 1em rgba(0,0,0,.22), 0 2.5em 5em rgba(0,0,0,.2), 0 6em 9em rgba(0,0,0,.1); }
+    box-shadow: inset 0 0 0 .12em rgba(255,255,255,.7), inset 0 0 .4em rgba(0,0,0,.25), var(--sh); }
   .tablet.land { width: 48em; } .tablet.port { width: 34em; }
   .tablet .bezel { width: 100%; border-radius: 3em; background: #060607; padding: 1.5em; }
   .tablet .scr { width: 100%; border-radius: 1.4em; }
@@ -56,12 +58,12 @@
   .laptop .cam { position: absolute; top: .45em; left: 50%; width: .5em; height: .5em; margin-left: -.25em; border-radius: 50%; background: #1d1f26; box-shadow: 0 0 0 .12em #0c0c0e; z-index: 3; }
   .laptop .base { width: 82em; height: 2.3em; margin: 0 0 0 -5em; position: relative;
     background: linear-gradient(180deg, #e3e4e7 0%, #b4b6bb 55%, #8f9197 100%); border-radius: .2em .2em 3em 3em / .2em .2em 1.6em 1.6em;
-    box-shadow: inset 0 .12em 0 rgba(255,255,255,.8), inset 0 -.2em .3em rgba(0,0,0,.25), 0 .6em 1em rgba(0,0,0,.25), 0 2.5em 5em rgba(0,0,0,.2); }
+    box-shadow: inset 0 .12em 0 rgba(255,255,255,.8), inset 0 -.2em .3em rgba(0,0,0,.25), var(--sh); }
   .laptop .base::before { content: ""; position: absolute; top: 0; left: 50%; width: 13em; height: .75em; margin-left: -6.5em;
     border-radius: 0 0 1em 1em; background: linear-gradient(180deg, #8c8e94, #b9bbc0); }
 
   /* ---------- framed print with passepartout ---------- */
-  .print { background: #f2eee6; padding: 1.2em; box-shadow: inset 0 0 0 .15em rgba(0,0,0,.08), 0 .5em 1em rgba(0,0,0,.2), 0 3em 6em rgba(0,0,0,.2); }
+  .print { background: #f2eee6; padding: 1.2em; box-shadow: inset 0 0 0 .15em rgba(0,0,0,.08), var(--sh); }
   .print .mat { background: #fbfaf7; padding: 3em; box-shadow: inset 0 .1em .5em rgba(0,0,0,.18); }
   .print img { display: block; max-width: 60em; max-height: 46em; height: auto; width: auto; }
 </style>
@@ -84,6 +86,7 @@ function build(name) {
   const c = SCENES[name], stage = el('div', 'stage'); stage.id = 'stage';
   stage.style.setProperty('--c', c.color); stage.style.setProperty('--tint', c.tint ?? .5);
   const world = el('div', 'world'); stage.append(world);
+  if (c.layout === 'plane') { stage.classList.add('flat'); stage.style.setProperty('--persp', (c.persp ?? 16000) + 'px'); }
   if (c.layout === 'plane') {
     const p = el('div', 'plane'); p.style.transform = c.plane; world.append(p);
     c.devices.forEach(d => p.append(device(d, false)));
