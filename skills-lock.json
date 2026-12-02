@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "mockup": {
+      "commit": "347fbf2ca1c7564148a8e301b5aecce8f4d5f63d",
+      "computedHash": "68a641d95bf8977e53af1ced7462d36fb14d78f5d1f3b6ad12c9b31fb11ddfa1",
+      "skillPath": ".claude/skills/mockup/SKILL.md",
+      "source": "kinncj/Heimdall",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
