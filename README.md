@@ -1,6 +1,9 @@
-# KUIA — portfolio
+# KUIA: portfolio
 
-Portfolio of Kairiin Koddala (KUIA), UX/UI designer in Tallinn. Built with [Astro](https://astro.build). Project content lives in `src/data/projects.json`.
+Portfolio of Kairiin Koddala (KUIA), UX/UI designer in Tallinn.
+Built with [Astro](https://astro.build). The hero sphere is a small React island
+using [react-three-fiber](https://github.com/pmndrs/react-three-fiber).
+Live on GitHub Pages: https://kairiin.github.io/kairiinkoddalaportfoolio/
 
 ## Run it
 
@@ -12,31 +15,43 @@ Portfolio of Kairiin Koddala (KUIA), UX/UI designer in Tallinn. Built with [Astr
 ## Structure
 
     src/
+      pages/index.astro      home: hero, work grid, specialties, about
+      pages/[slug].astro     one case study per project in projects.json
+      data/projects.json     all project content (text, images, colours)
+      components/            Nav, SiteFooter, Breath.jsx (3D sphere)
       layouts/Base.astro     shared <head>, nav, footer
-      components/            Nav, SiteFooter
-      pages/                 index, botik, sheldcube, olly
       styles/                global.css, home.css, case.css
-      scripts/               nav.js, decks.js
-    public/                  static files served as-is (favicon, robots.txt, images)
+      scripts/               nav.js, home.js, transition.js
+      lib/url.ts             prefixes paths with the site base (GitHub Pages)
+    public/                  static files: favicon, robots.txt, img/
 
-## Adding real images
+## Design tokens
 
-Drop files in `src/images/` and use Astro's `<Image />` component so they get
-resized and converted to WebP automatically:
+All live in `:root` in `src/styles/global.css`. Use them, never raw values.
 
-    ---
-    import { Image } from 'astro:assets';
-    import botikPhoto from '../images/botik-venue.jpg';
-    ---
-    <Image src={botikPhoto} alt="Botik venue" widths={[480, 800, 1200]} />
+| Group | Tokens |
+|---|---|
+| Colour | `--paper` `--paper-alt` `--ink` `--ink-soft` `--muted` `--accent` `--lilac` |
+| Type | `--fs-display` `--fs-heading` `--fs-statement` `--fs-lead` `--fs-body`, plus roles `--fs-xl` `--fs-name` `--fs-title` `--fs-stat` |
+| Space | `--gutter` `--gap` `--section-y` `--tile-pad` |
+| Shape | `--radius-pill` `--radius-s` |
+| Motion | `--ease` `--dur-fast` `--dur-base` `--dur-slow` `--dur-xl` |
+| Focus | `--focus` (accent; lilac on dark sections) |
 
-Files in `public/` are served untouched — use that only for things that must
-keep their exact filename (favicon, robots.txt, a CV PDF).
+Breakpoints: 900px (tablet), 760px (mobile). One typeface (Inter Tight).
+Every `:hover` effect on a link or button has a matching `:focus-visible`.
 
-## Before launch
+Class naming: components have no page prefix (`btn`, `work-card`, `spec-card`);
+page sections do (`intro-`, `hero-`, `case-`). The 3D sphere reads its colours
+from the tokens, so changing `--accent` recolours it too.
 
-- [ ] Replace the placeholder gradient blocks with real project images
-- [ ] Replace hello@kairiin.design with the real email address
-- [ ] Set the real URL in `astro.config.mjs` (`site`)
-- [ ] Add a proper favicon
-- [ ] Add OG preview images (`public/og/*.png`, 1200x630)
+## Adding a project
+
+Add an entry to `src/data/projects.json`, put its images in `public/img/`, and
+add its card picture to the `media` map in `src/pages/index.astro`. Use `url()`
+for image paths in code. Paths in the JSON HTML are rebased automatically.
+
+## Deploy
+
+Every push to `main` builds and deploys through `.github/workflows/pages.yml`.
+`netlify.toml` is kept for deploying on Netlify instead.

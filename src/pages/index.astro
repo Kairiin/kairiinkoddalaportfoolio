@@ -1,6 +1,7 @@
 ---
 import { url } from '../lib/url';
 import Base from '../layouts/Base.astro';
+import Breath from '../components/Breath.jsx';
 import projectData from '../data/projects.json';
 import '../styles/home.css';
 
@@ -18,76 +19,89 @@ const media = {
 const projects = projectData.map((p) => ({ href: url(`/${p.slug}`), name: p.name, meta: p.kind, img: url(media[p.slug].img), video: media[p.slug].video ? url(media[p.slug].video) : undefined }));
 
 const specialties = [
-  { icon: 'ui', title: 'UX research', text: 'Interviews, testing and the synthesis after.' },
-  { icon: 'brand', title: 'UI & interaction', text: 'Screens and prototypes made to be used.' },
-  { icon: 'web', title: 'Service design', text: 'People, laws and tools as one system.' },
-  { icon: 'ai', title: 'AI-assisted flow', text: 'Faster process, human decisions.' },
+  { title: 'UX research', text: 'Interviews, testing and the synthesis after.' },
+  { title: 'UI & interaction', text: 'Screens and prototypes made to be used.' },
+  { title: 'Service design', text: 'People, laws and tools as one system.' },
+  { title: 'AI-assisted flow', text: 'Faster process, human decisions.' },
 ];
+const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
 ---
 
 <Base
+  home
   title="KUIA — Kairiin Koddala, UX/UI designer, Tallinn"
   description="Kairiin Koddala is a UX/UI designer in Tallinn: research, interaction and interface design."
 >
+  <div class="intro-overlay" id="introOverlay" aria-hidden="true"><span id="introWord"></span></div>
   <main id="main">
-    <section class="wrap hero" id="top">
-      <p class="hello label">
-        <span class="smiley" aria-hidden="true">
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#141414" stroke-width="1.4"><path d="M3 6c1-1 2-1 3 0M8 6c1-1 2-1 3 0M4 9c1.5 1.5 4.5 1.5 6 0"/></svg>
-        </span>
-        Hello, it’s me — Kairiin
-      </p>
-      <h1 class="hero-title">What if a screen could <mark>calm</mark> a hard moment?</h1>
-      <div class="hero-foot">
-        <p class="lead hero-sub">I’m a UX/UI designer in Tallinn. I find out what people need, test it with them and build the interaction myself.</p>
-        <a class="scroll-cue" href="#work">Scroll ↓</a>
+    <section class="wrap intro" id="top">
+      <p class="intro-role intro-part" style="--d:250ms">UX/UI designer</p>
+      <h1 class="intro-names">
+        <span class="intro-name intro-name-a intro-part" style="--d:150ms">Kairiin</span>
+        <span class="intro-name intro-name-b intro-part" style="--d:150ms">Koddala</span>
+      </h1>
+      <div class="intro-card intro-part" style="--d:0ms">
+        <img src={url('/img/kairiin.webp')} alt="Hand-drawn portrait of Kairiin, sketched in a loop" width="496" height="810" />
       </div>
+      <p class="intro-place intro-part" style="--d:250ms">Tallinn, Estonia<br /><span data-clock>--:--</span></p>
+    </section>
+
+    <section class="wrap hero" id="statement">
+      <h2 class="hero-title">Can a screen calm a hard moment?</h2>
+      <div class="hero-foot">
+        <div class="hero-copy">
+          <p class="lead hero-sub">I’m Kairiin, a UX/UI designer in Tallinn. I find out what people need, test it with them and build the interaction myself.</p>
+          <a class="btn" href="#work">See my work</a>
+        </div>
+        <Breath client:idle />
+      </div>
+      <a class="home-banner" href={hero.href} aria-label={`${hero.name}: ${hero.meta}`}>
+        <img src={hero.img} alt={`${hero.name}, ${hero.meta}`} />
+      </a>
     </section>
 
     <section class="section premise">
       <div class="wrap grid">
-        <p class="px-num" aria-hidden="true">01<br /><span class="label">Right now</span></p>
-        <div class="premise-body reveal">
-          <h2>Studying, freelancing, shipping.</h2>
+        <div class="premise-body">
+          <h2 class="reveal">Studying, freelancing, shipping.</h2>
           <div class="now-cols">
-            <p><strong>OLLY &amp; sheldCUBE</strong>Freelance web redesign, audit and design system.</p>
-            <p><strong>Botik</strong>Creative director: web and social moved to automated, optimised processes.</p>
+            <p class="reveal" style="--d:80ms"><strong>OLLY &amp; sheldCUBE</strong>Freelance web redesign, audit and design system.</p>
+            <p class="reveal" style="--d:160ms"><strong>Botik</strong>Creative director: web and social moved to automated, optimised processes.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="work" class="section" data-view="slider">
+    <section id="work" class="section" data-view="grid">
       <div class="wrap">
         <div class="section-head">
-          <h2>Work</h2>
-          <div class="view-toggle" role="group" aria-label="Work view">
-            <button type="button" data-set="slider" aria-pressed="true">Slider</button>
+          <h2 class="reveal">Work</h2>
+          <div class="view-toggle reveal" style="--d:80ms" role="group" aria-label="Work view">
+            <button type="button" data-set="grid" aria-pressed="true">Grid</button>
             <button type="button" data-set="list" aria-pressed="false">List</button>
           </div>
         </div>
       </div>
 
-      <div class="slider" id="slider">
+      <div class="work-grid">
         {projects.map((p, i) => (
-          <a class="card" href={p.href} draggable="false">
+          <a class="work-card reveal" style={`--d:${(i % 2) * 90}ms`} href={p.href} draggable="false">
             <div class="media">
               {p.video
                 ? <video src={p.video} poster={p.img} autoplay muted loop playsinline></video>
                 : <img src={p.img} alt={p.name} loading="lazy" />}
             </div>
-            <div class="card-info">
-              <span class="card-name">{p.name}</span>
-              <span class="card-meta">/{String(i + 1).padStart(2, '0')} · {p.meta}</span>
+            <div class="work-info">
+              <span class="work-name">{p.name}</span>
+              <span class="work-meta">{p.meta}</span>
             </div>
           </a>
         ))}
       </div>
 
       <div class="index-list">
-        {projects.map((p, i) => (
+        {projects.map((p) => (
           <a class="index-row" href={p.href}>
-            <span class="index-num">/{String(i + 1).padStart(2, '0')}</span>
             <span class="index-name">{p.name}</span>
             <span class="index-meta">{p.meta}</span>
             <span class="index-year">View</span>
@@ -95,44 +109,15 @@ const specialties = [
           </a>
         ))}
       </div>
-      <p class="work-hint">Drag or swipe →</p>
     </section>
 
-    <section id="specialties" class="wrap section rule-ink">
+    <section id="specialties" class="wrap section">
       <div class="section-head">
-        <h2>Specialties</h2>
-        <p class="label">What I’m best at</p>
+        <h2 class="reveal">Specialties</h2>
       </div>
       <div class="spec-grid">
-        {specialties.map((s) => (
-          <div class="spec-card reveal">
-            {s.icon === 'ui' && (
-              <svg class="ico ico-ui" viewBox="0 0 72 72" aria-hidden="true">
-                <rect x="6" y="6" width="60" height="60" /><path d="M6 24h60M24 24v42" />
-                <rect class="fill cur" x="30" y="30" width="10" height="10" />
-              </svg>
-            )}
-            {s.icon === 'brand' && (
-              <svg class="ico ico-brand" viewBox="0 0 72 72" aria-hidden="true">
-                <circle cx="36" cy="36" r="8" class="fill" />
-                <g class="ring"><circle cx="36" cy="36" r="28" stroke-dasharray="6 8" /><rect x="33" y="5" width="6" height="6" class="fill" /></g>
-              </svg>
-            )}
-            {s.icon === 'ai' && (
-              <svg class="ico ico-ai" viewBox="0 0 72 72" aria-hidden="true">
-                <path class="fill spark" d="M24 6l4 14 14 4-14 4-4 14-4-14-14-4 14-4z" />
-                <path class="fill spark" d="M54 34l2.5 8 8 2.5-8 2.5-2.5 8-2.5-8-8-2.5 8-2.5z" />
-                <path class="fill spark" d="M52 8l1.5 4.5L58 14l-4.5 1.5L52 20l-1.5-4.5L46 14l4.5-1.5z" />
-              </svg>
-            )}
-            {s.icon === 'web' && (
-              <svg class="ico ico-web" viewBox="0 0 72 72" aria-hidden="true">
-                <path d="M6 66h60" />
-                <rect class="fill bar" x="12" y="30" width="12" height="36" />
-                <rect class="fill bar" x="30" y="14" width="12" height="52" />
-                <rect class="fill bar" x="48" y="40" width="12" height="26" />
-              </svg>
-            )}
+        {specialties.map((s, i) => (
+          <div class="spec-card reveal" style={`--d:${(i % 2) * 90}ms`}>
             <h3>{s.title}</h3>
             <p>{s.text}</p>
           </div>
@@ -140,24 +125,23 @@ const specialties = [
       </div>
     </section>
 
-    <section id="me" class="wrap section rule-ink">
+    <section id="me" class="wrap section">
       <div class="me-grid">
-        <!-- Flipbook of hand-drawn portraits, from the Krita file Faces.kra -->
-        <div class="me-photo">
-          <img src={url('/img/kairiin.gif')} alt="Twelve hand-drawn portraits of Kairiin, flipping through" width="720" height="900" />
+        <!-- Flipbook of hand-drawn portraits (transparent animated WebP, no pause) -->
+        <div class="me-photo reveal">
+          <img src={url('/img/kairiin.webp')} alt="Twelve hand-drawn portraits of Kairiin, flipping through" width="496" height="810" />
         </div>
-        <div class="reveal">
-          <p class="label" style="margin-bottom:20px">About me</p>
-          <p class="me-statement">Pretty is the last step. The <mark>research</mark> under it is the work.</p>
-          <div class="me-copy">
+        <div>
+          <p class="me-statement reveal">Pretty is the last step. The research under it is the work.</p>
+          <div class="me-copy reveal" style="--d:90ms">
             <p>I study digital product design at the Estonian Academy of Arts. I like hard moments: crisis, money, law, pay gaps.</p>
             <p>AI makes my process faster. The people on the other end still need a human hand.</p>
           </div>
           <ul class="me-lists">
-            <li><span>Studying</span>BA Digital Product Design, EKA 2023–26</li>
-            <li><span>Exchange</span>University of Porto, 2025</li>
-            <li><span>Intern</span>Tax and Customs Board, 2024</li>
-            <li><span>Now</span>Freelance, Botik</li>
+            <li class="reveal"><span>Studying</span>BA Digital Product Design, EKA 2023–26</li>
+            <li class="reveal" style="--d:70ms"><span>Exchange</span>University of Porto, 2025</li>
+            <li class="reveal" style="--d:140ms"><span>Intern</span>Tax and Customs Board, 2024</li>
+            <li class="reveal" style="--d:210ms"><span>Now</span>Freelance, Botik</li>
           </ul>
         </div>
       </div>
