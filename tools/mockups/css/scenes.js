@@ -3,11 +3,13 @@
 const R = '../../../public/img/', S = '../screens/';
 const SCENES = {
   // isometric flat-lay: devices tiled on a tilted plane (like reference 1)
-  'ole-valmis': { color: '#f2b2a4', tint: 0.5, layout: 'plane', plane: 'translateY(0px) rotateX(60deg) rotateZ(-36deg) scale(1.18)', devices: [
-    { type: 'phone', img: S + 'ov-home.jpg', x: -255, y: -375, s: 1.15, notch: true },
-    { type: 'phone', img: S + 'ov-alt.jpg', x: 255, y: -375, s: 1.15 },
-    { type: 'phone', img: S + 'ov-info.jpg', x: -255, y: 375, s: 1.15 },
-    { type: 'phone', img: S + 'ov-stocks.jpg', x: 255, y: 375, s: 1.15 }] },
+  // upright phones in a fan, like the slides: the welcome screen in front, bigger than the rest
+  'ole-valmis': { color: '#f2b2a4', tint: 0.5, layout: 'stack', devices: [
+    { type: 'phone', img: S + 'ov-home.jpg', x: -690, y: 50, s: 1.12, t: 'rotateY(24deg)', notch: true },
+    { type: 'phone', img: S + 'ov-ask.jpg', x: -360, y: 30, s: 1.22, t: 'rotateY(14deg) translateZ(40px)' },
+    { type: 'phone', img: S + 'ov-stocks.jpg', x: 360, y: 30, s: 1.22, t: 'rotateY(-14deg) translateZ(40px)' },
+    { type: 'phone', img: S + 'ov-people.jpg', x: 690, y: 50, s: 1.12, t: 'rotateY(-24deg)' },
+    { type: 'phone', img: S + 'ov-welcome.jpg', x: 0, y: 0, s: 1.4, t: 'translateZ(120px)' }] },
   // laptop + tablet stack with perspective
   'transparent': { color: '#2f5d63', tint: 0.62, layout: 'stack', devices: [
     { type: 'laptop', img: S + 'tr-landing.jpg', x: -170, y: -30, s: 1.28, t: 'rotateY(14deg) rotateX(3deg)' },
@@ -21,7 +23,7 @@ const SCENES = {
     { type: 'laptop', img: S + 'sc-home-d.jpg', x: -10, y: -60, s: 1.3, t: 'rotateY(-10deg) rotateX(3deg)' },
     { type: 'phone', img: S + 'sc-home-m.jpg', x: 690, y: 170, s: 1.1, t: 'rotateY(-14deg) translateZ(100px)' }] },
   // social media posts as flat tiles on an isometric plane
-  'sheldcube-social': { color: '#c9dcc0', tint: 0.3, layout: 'plane', plane: 'translateY(0px) rotateX(60deg) rotateZ(-36deg) scale(1.4)', devices: [
+  'sheldcube-social': { color: '#c9dcc0', tint: 0.3, layout: 'plane', plane: 'translateY(0px) rotateX(48deg) rotateZ(-30deg) scale(1.3)', devices: [
     { type: 'tile', img: S + 'sp-1.jpg', x: -380, y: -190, w: 32 }, { type: 'tile', img: S + 'sp-2.jpg', x: 0, y: -190, w: 32 }, { type: 'tile', img: S + 'sp-3.jpg', x: 380, y: -190, w: 32 },
     { type: 'tile', img: S + 'sp-4.jpg', x: -380, y: 190, w: 32 }, { type: 'tile', img: S + 'sp-5.jpg', x: 0, y: 190, w: 32 }, { type: 'tile', img: S + 'sp-6.jpg', x: 380, y: 190, w: 32 }] },
   'mta': { color: '#0b2540', tint: 0.72, layout: 'stack', devices: [
