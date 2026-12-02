@@ -1,16 +1,17 @@
 ---
+import { url } from '../lib/url';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const links = [
-  { href: '/#work', label: 'Work' },
-  { href: '/#specialties', label: 'Specialties' },
-  { href: '/#me', label: 'Me' },
-  { href: '/#contact', label: 'Contact' },
+  { href: url('/#work'), label: 'Work' },
+  { href: url('/#specialties'), label: 'Specialties' },
+  { href: url('/#me'), label: 'Me' },
+  { href: url('/#contact'), label: 'Contact' },
 ];
 ---
 
 <header class="site-header" id="siteHeader">
   <div class="wrap site-header-inner">
-    <a class="site-mark" href="/">KUIA<sup>®</sup></a>
+    <a class="site-mark" href={url('/')}>KUIA<sup>®</sup></a>
     <nav class="site-nav" id="siteNav" aria-label="Main">
       {links.map((l) => <a href={l.href}>{l.label}</a>)}
     </nav>

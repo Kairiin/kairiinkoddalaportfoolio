@@ -1,4 +1,5 @@
 ---
+import { url, rebase } from '../lib/url';
 import Base from '../layouts/Base.astro';
 import projects from '../data/projects.json';
 import '../styles/case.css';
@@ -15,7 +16,7 @@ const rest = project.sections.slice(project.slug === 'more' ? 0 : 1);
   <main id="main" class="case" style={`--case:${project.color || '#e8e3dd'};--case-ink:${project.ink || '#141414'}`}>
     <header class="case-hero">
       <div class="wrap">
-        <a class="case-back" href="/#work">← Work</a>
+        <a class="case-back" href={url('/#work')}>← Work</a>
         <p class="label case-kind">{project.kind}</p>
         <h1 class="case-title">{project.name}</h1>
         {project.slug !== 'more' && first && <p class="case-hook">{first.title}</p>}
@@ -24,7 +25,7 @@ const rest = project.sections.slice(project.slug === 'more' ? 0 : 1);
 
     {project.slug !== 'more' && first && (
       <section class="wrap case-intro">
-        <div class="case-body" set:html={first.html} />
+        <div class="case-body" set:html={rebase(first.html)} />
       </section>
     )}
 
@@ -36,13 +37,13 @@ const rest = project.sections.slice(project.slug === 'more' ? 0 : 1);
         </div>
         <div class="case-main">
           {s.title && <h2>{s.title}</h2>}
-          <div class:list={['case-body', { 'more-grid': s.more }]} set:html={s.html} />
+          <div class:list={['case-body', { 'more-grid': s.more }]} set:html={rebase(s.html)} />
         </div>
       </section>
     ))}
 
     <div class="wrap case-next">
-      <a href={`/${project.next.slug}`}>
+      <a href={url(`/${project.next.slug}`)}>
         <p class="label">Next</p>
         <span class="case-next-name">{project.next.name} →</span>
       </a>

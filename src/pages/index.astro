@@ -1,4 +1,5 @@
 ---
+import { url } from '../lib/url';
 import Base from '../layouts/Base.astro';
 import projectData from '../data/projects.json';
 import '../styles/home.css';
@@ -14,7 +15,7 @@ const media = {
   filter: { img: '/img/filter-poster.jpg', video: '/img/filter.mp4' },
   more: { img: '/img/kultuurimalestised.jpg' },
 };
-const projects = projectData.map((p) => ({ href: `/${p.slug}`, name: p.name, meta: p.kind, ...media[p.slug] }));
+const projects = projectData.map((p) => ({ href: url(`/${p.slug}`), name: p.name, meta: p.kind, img: url(media[p.slug].img), video: media[p.slug].video ? url(media[p.slug].video) : undefined }));
 
 const specialties = [
   { icon: 'ui', title: 'UX research', text: 'Interviews, testing and the synthesis after.' },
@@ -143,7 +144,7 @@ const specialties = [
       <div class="me-grid">
         <!-- Flipbook of hand-drawn portraits, from the Krita file Faces.kra -->
         <div class="me-photo">
-          <img src="/img/kairiin.gif" alt="Twelve hand-drawn portraits of Kairiin, flipping through" width="720" height="900" />
+          <img src={url('/img/kairiin.gif')} alt="Twelve hand-drawn portraits of Kairiin, flipping through" width="720" height="900" />
         </div>
         <div class="reveal">
           <p class="label" style="margin-bottom:20px">About me</p>
