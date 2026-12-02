@@ -4,7 +4,7 @@ import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 
-const { title, description, ogImage } = Astro.props;
+const { title, description, ogImage, home } = Astro.props;
 
 const canonical = Astro.site
   ? new URL(Astro.url.pathname, Astro.site).href
@@ -12,7 +12,7 @@ const canonical = Astro.site
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" data-home={home ? "" : undefined}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -33,7 +33,19 @@ const canonical = Astro.site
     <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
     <link rel="sitemap" href={url('/sitemap-index.xml')} />
 
-    <script is:inline>document.documentElement.classList.add('js');</script>
+    <script is:inline>
+      (function () {
+        var h = document.documentElement;
+        h.classList.add('js');
+        // Greeting intro: once per session, home page only, never with reduced motion.
+        var seen = false;
+        try { seen = sessionStorage.getItem('kuia-intro') === '1'; } catch (e) {}
+        if (h.hasAttribute('data-home') && !seen && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          h.classList.add('intro-pending');
+          setTimeout(function () { h.classList.remove('intro-pending'); }, 9000); // failsafe
+        }
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -50,6 +62,7 @@ const canonical = Astro.site
 
     <script>
       import '../scripts/nav.js';
+      import '../scripts/intro.js';
       import '../scripts/home.js';
       import '../scripts/transition.js';
     </script>

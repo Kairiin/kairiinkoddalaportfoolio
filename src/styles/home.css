@@ -1,5 +1,5 @@
 /* ---------- Hero ---------- */
-.hero { padding-top: clamp(104px, 11vw, 150px); padding-bottom: clamp(48px, 6vw, 96px); }
+.hero { padding-top: clamp(48px, 6vw, 96px); padding-bottom: clamp(48px, 6vw, 96px); }
 .hero-title { font-size: var(--fs-display); letter-spacing: -0.055em; line-height: 0.9; max-width: 14ch; text-wrap: balance; animation: rise .9s var(--ease) both; }
 .hero-foot { display: flex; justify-content: space-between; align-items: center; gap: var(--gap); margin-top: clamp(28px, 4vw, 56px); flex-wrap: wrap; }
 .hero-copy { display: grid; gap: 28px; justify-items: start; }
@@ -78,3 +78,37 @@
 .me-lists li { background: var(--paper-alt); padding: 20px 24px; }
 .me-lists li span { display: block; font-weight: 600; margin-bottom: 4px; }
 @media (max-width: 760px) { .me-grid, .me-lists, .now-cols { grid-template-columns: 1fr; } }
+
+/* ---------- Intro: greetings cover, then the name split around a portrait ---------- */
+.intro-pending { overflow: hidden; }
+.intro-overlay { position: fixed; inset: 0; z-index: 300; display: grid; place-items: center; background: var(--ink); color: var(--paper); font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; letter-spacing: -0.03em; opacity: 0; visibility: hidden; transition: opacity .8s var(--ease), visibility 0s .8s; }
+.intro-pending .intro-overlay { opacity: 1; visibility: visible; transition: none; }
+.intro-overlay span { display: inline-block; min-height: 1.2em; }
+.intro-overlay span.typing::after { content: ''; display: inline-block; width: 2px; height: 1em; margin-left: 3px; background: currentColor; vertical-align: -0.1em; animation: caret .7s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
+
+.intro { min-height: 100svh; display: grid; align-items: center; column-gap: var(--gap); grid-template-columns: 1fr clamp(200px, 19vw, 290px) 1fr; grid-template-areas: 'role card place' 'a card b'; padding-top: 80px; padding-bottom: 48px; }
+.intro-names { display: contents; font-size: inherit; }
+.intro-name { font-size: clamp(2.6rem, 8.2vw, 8.4rem); font-weight: 600; letter-spacing: -0.055em; line-height: 0.9; }
+.intro-name-a { grid-area: a; justify-self: start; align-self: start; }
+.intro-name-b { grid-area: b; justify-self: end; align-self: start; }
+.intro-role { grid-area: role; align-self: end; margin-bottom: 14px; color: var(--ink-soft); font-size: var(--fs-lead); }
+.intro-place { grid-area: place; align-self: end; justify-self: end; text-align: right; margin-bottom: 14px; color: var(--ink-soft); font-size: var(--fs-lead); font-variant-numeric: tabular-nums; }
+.intro-card { grid-area: card; aspect-ratio: 3 / 4; border-radius: 28px; overflow: hidden; background: #fff; }
+.intro-card img { width: 100%; height: 100%; object-fit: cover; }
+
+/* hero parts wait behind the cover, then come in */
+.intro-part { animation: intro-in 1.1s var(--ease) both; animation-delay: var(--d, 0ms); }
+.intro-name-a { --from: -48px; }
+.intro-name-b { --from: 48px; }
+.intro-pending .intro-part { animation: none; opacity: 0; }
+@keyframes intro-in { from { opacity: 0; transform: translate(var(--from, 0), 28px); } }
+
+@media (max-width: 760px) {
+  .intro { grid-template-columns: 1fr 1fr; grid-template-areas: 'card card' 'a a' 'b b' 'role place'; row-gap: 12px; align-content: center; justify-items: start; padding-top: 88px; }
+  .intro-card { width: min(62vw, 260px); justify-self: center; margin-bottom: 20px; }
+  .intro-name { font-size: clamp(3rem, 17vw, 5.2rem); }
+  .intro-name-b { justify-self: start; }
+  .intro-role, .intro-place { margin: 20px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { .intro-part { animation: none; } }
