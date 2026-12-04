@@ -7,6 +7,7 @@ const links = [
   { href: url('/#specialties'), label: 'Specialties' },
   { href: url('/#me'), label: 'Me' },
   { href: url('/#contact'), label: 'Contact' },
+  { href: url('/Kairiin-Koddala-CV.pdf'), label: 'CV ↓', download: true },
 ];
 ---
 
@@ -14,7 +15,7 @@ const links = [
   <div class="wrap site-header-inner">
     <a class="site-mark" href={url('/')}>KAIRIIN<sup>®</sup></a>
     <nav class="site-nav" id="siteNav" aria-label="Main">
-      {links.map((l) => <a href={l.href}>{l.label}</a>)}
+      {links.map((l) => <a href={l.href} download={l.download ? '' : undefined}>{l.label}</a>)}
     </nav>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
   </div>
