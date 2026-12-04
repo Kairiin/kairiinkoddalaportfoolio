@@ -119,7 +119,7 @@ a { color: inherit; text-decoration: none; }
 .closing-title { font-size: var(--fs-xl); letter-spacing: -0.06em; line-height: 0.88; margin-bottom: 48px; }
 .closing-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: clamp(80px, 10vw, 160px); color: var(--muted); }
 .closing-row a { transition: color var(--dur-fast); }
-.closing-row a:hover, .closing-row a:focus-visible { color: var(--paper); }
+.closing-row a:hover, .closing-row a:focus-visible, .closing-row .px-toggle:hover, .closing-row .px-toggle:focus-visible { color: var(--paper); }
 
 /* ---------- Media + case studies ---------- */
 .media { position: relative; aspect-ratio: 16 / 9; background: var(--paper-alt); overflow: hidden; display: grid; place-items: center; }
@@ -152,7 +152,7 @@ a { color: inherit; text-decoration: none; }
 /* Label: small uppercase caption used above facts and steps */
 .case-body .facts dt, .case-body .trace small { font-size: var(--fs-small); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 8px; }
 
-/* Pixel hover field (see scripts/pixel-field.js) */
-.px-field { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
-.case-hero > .wrap, .hero-zone > .wrap { position: relative; z-index: 1; }
-.hero-zone { position: relative; overflow: hidden; }
+/* Pixel field (see scripts/pixel-field.js) */
+.px-field { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 150; mix-blend-mode: multiply; }
+.px-toggle { font: inherit; color: inherit; background: none; border: 0; padding: 12px 0; margin: -12px 0; line-height: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.px-toggle:hover, .px-toggle:focus-visible { color: var(--accent); }

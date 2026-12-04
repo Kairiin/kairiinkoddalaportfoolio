@@ -123,3 +123,5 @@
 .spec-row p { color: var(--ink-soft); font-size: var(--fs-lead); max-width: 30ch; }
 .spec-row:hover h3 { color: var(--accent); }
 @media (max-width: 760px) { .spec-row { grid-template-columns: 1fr; gap: 8px; } }
+
+.hero-note { color: var(--ink-soft); }

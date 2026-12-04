@@ -1,4 +1,4 @@
-.case-hero { position: relative; overflow: hidden; padding: clamp(112px, 13vw, 190px) 0 clamp(32px, 4vw, 56px); background: var(--case); color: var(--case-ink); }
+.case-hero { padding: clamp(112px, 13vw, 190px) 0 clamp(32px, 4vw, 56px); background: var(--case); color: var(--case-ink); }
 .case-back { margin-top: 24px; display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; transition: color var(--dur-fast); }
 .case-back:hover, .case-back:focus-visible { color: var(--accent); }
 .case-title { font-size: var(--fs-xl); letter-spacing: -0.06em; line-height: 0.88; margin-top: 24px; text-wrap: balance; animation: rise var(--dur-slow) var(--ease) both; }
