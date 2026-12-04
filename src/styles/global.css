@@ -151,3 +151,8 @@ a { color: inherit; text-decoration: none; }
 
 /* Label: small uppercase caption used above facts and steps */
 .case-body .facts dt, .case-body .trace small { font-size: var(--fs-small); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 8px; }
+
+/* Pixel hover field (see scripts/pixel-field.js) */
+.px-field { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.case-hero > .wrap, .hero-zone > .wrap { position: relative; z-index: 1; }
+.hero-zone { position: relative; overflow: hidden; }

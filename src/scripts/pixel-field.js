@@ -11,7 +11,8 @@ document.querySelectorAll('[data-pixels]').forEach((host) => {
   host.prepend(cv);
   const ctx = cv.getContext('2d');
   let cols = 0, rows = 0, size = 0, dpr = 1, a = new Float32Array(0), raf = 0, last = 0;
-  const ink = () => getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#141414';
+  const token = host.dataset.pixels || '--ink'; // data-pixels="--lilac" picks a colour token
+  const ink = () => getComputedStyle(document.documentElement).getPropertyValue(token).trim() || '#141414';
 
   const fit = () => {
     const w = host.clientWidth, h = host.clientHeight;
