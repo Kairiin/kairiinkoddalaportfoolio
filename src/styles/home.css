@@ -58,7 +58,7 @@
 .me-statement { font-size: var(--fs-statement); font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; max-width: 28ch; }
 .me-copy { margin-top: 28px; max-width: 60ch; color: var(--ink-soft); display: grid; gap: 14px; font-size: var(--fs-lead); }
 .me-lists { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); margin-top: 56px; }
-.me-lists li { background: var(--paper-alt); padding: var(--tile-pad); }
+.me-lists li { border-top: 1px solid var(--ink); padding: 14px 0 0; }
 .me-lists li span { display: block; font-weight: 600; margin-bottom: 4px; }
 @media (max-width: 760px) { .me-grid, .me-lists, .now-cols { grid-template-columns: 1fr; } }
 
