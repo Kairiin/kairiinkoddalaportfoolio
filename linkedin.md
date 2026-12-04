@@ -5,16 +5,16 @@ Kõik on võetud sinu portfoolio sisust. Kohad, mis tuleb sul üle kontrollida, 
 ## 1. Headline (220 märki max)
 
 **Valik A (soovitan):**
-UX/UI designer in Tallinn · Research, interaction & interface design · Global finalist, Student Service Design Challenge 2025
+Freelance designer in Tallinn · UX/UI, design systems, interaction, motion & graphic design · Global finalist, Student Service Design Challenge 2025
 
 **Valik B (lühem):**
-UX/UI designer · I find out what people need, test it and build it · Tallinn
+Freelance UX/UI, interaction, motion & graphic designer · Tallinn
 
 ## 2. About
 
 I design for hard moments: crisis, money, law, pay gaps.
 
-I'm a UX/UI designer in Tallinn. I find out what people need, test it with them and build the interaction myself. Pretty is the last step. The research under it is the work.
+I'm a freelance designer in Tallinn: UX/UI, design systems, interaction, motion and graphic design. I find out what people need, test it with them and build the interaction myself. Pretty is the last step. The research under it is the work.
 
 Recent work:
 → Ole Valmis!: redesigned a crisis-preparedness app for young adults after 10 interviews and usability testing. One long list became three levels, starting with a 72-hour kit.
@@ -34,15 +34,13 @@ Email: kairiinkoddala@gmail.com
 **Creative Director, Botik** · [?] kuupäevad – present
 Led web and social, moving both to automated, optimised processes. [?] Lisa üks number (nt kasv, säästetud aeg).
 
-**Freelance UX/UI designer** · 2026 – present [?]
+**Freelance designer: graphic, design system, UX, interaction, motion and UI** · [?] – present
+- Tartu Baltic Film Days 2024: festival poster, also used as a city billboard (freelance graphic design).
 - OLLY Terasprofiil: UX research, UI design and front-end build for a 38-page website with product catalogue and quote form. Delivered 2026.
 - sheldCUBE (Olly Terasprofiilid AS): audit, design system, developer handoff, brand and graphic design. Live on sheldcube.ee.
 
 **Service Design Intern, Estonian Tax and Customs Board (MTA)** · June–August 2024
 Tested the design documentation teams use in Confluence against live services. Rewrote the mobile view page and, with Kalle Lasting, rebuilt the page tree and navigation.
-
-**Intern, Estonian Film Institute** · 2024 [?]
-Designed the Tartu Baltic Film Days 2024 poster, also used as a city billboard.
 
 ## 4. Education
 
@@ -87,7 +85,7 @@ Pane esile: portfoolio link, Ole Valmis! case, Transparent (finalist) ja üks po
 
 Disainin rasketeks hetkedeks: kriis, raha, seadus, palgalõhe.
 
-Olen Tallinna UX/UI disainer. Uurin, mida inimesed vajavad, testin seda nendega ja ehitan interaktsiooni ise valmis. Ilus on viimane samm. Töö on selle all olev uuring.
+Olen Tallinna vabakutseline disainer: UX/UI, disainisüsteemid, interaktsioon, liikumine (motion) ja graafiline disain. Uurin, mida inimesed vajavad, testin seda nendega ja ehitan interaktsiooni ise valmis. Ilus on viimane samm. Töö on selle all olev uuring.
 
 Viimased tööd: Ole Valmis! (kriisiks valmistumise äpi uus disain noortele), Transparent (kuus kuud palgalõhe uuringut, Student Service Design Challenge 2025 ülemaailmne finalist), OLLY (38-leheküljelise veebilehe uus disain) ja sheldCUBE (audit, disainisüsteem ja üleandmine arendajatele).
 
