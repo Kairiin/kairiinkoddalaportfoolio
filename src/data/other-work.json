@@ -139,7 +139,7 @@
     "title": "Circle",
     "meta": "",
     "alt": "Hand-drawn black circle",
-    "tag": "Drawing"
+    "tag": "Animation"
   },
   {
     "type": "image",
@@ -169,7 +169,7 @@
     "title": "Standing figure",
     "meta": "",
     "alt": "Hand-drawn stick figure standing next to a ball",
-    "tag": "Drawing"
+    "tag": "Animation"
   },
   {
     "type": "image",
@@ -200,5 +200,27 @@
     "meta": "Ordering environment · web",
     "alt": "Web ordering environment for configuring a bike shelter: colour, quantity and extras, with a 3D preview",
     "tag": "Web design"
+  },
+  {
+    "type": "video",
+    "src": "/img/other/ball-box.mp4",
+    "poster": "/img/other/ball-box.jpg",
+    "w": 1280,
+    "h": 720,
+    "title": "Bouncing ball in a box",
+    "meta": "",
+    "alt": "A hand-drawn blue ball drops and bounces between two pink lines",
+    "tag": "Animation"
+  },
+  {
+    "type": "video",
+    "src": "/img/other/ball-bounce.mp4",
+    "poster": "/img/other/ball-bounce.jpg",
+    "w": 1280,
+    "h": 720,
+    "title": "Bouncing ball",
+    "meta": "",
+    "alt": "A hand-drawn orange ball bounces above a line",
+    "tag": "Animation"
   }
 ]
