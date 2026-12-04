@@ -5,8 +5,9 @@
     "w": 1125,
     "h": 2000,
     "title": "Fishermen on the rocks",
-    "meta": "Photography",
-    "alt": "Two men fishing from the rocks below a cliff"
+    "meta": "",
+    "alt": "Two men fishing from the rocks below a cliff",
+    "tag": "Photography"
   },
   {
     "type": "video",
@@ -16,7 +17,8 @@
     "h": 1248,
     "title": "Interactive filter",
     "meta": "TikTok Effect House · 2025",
-    "alt": "Screen recording of a camera filter: characters appear over a poster after a tap"
+    "alt": "Screen recording of a camera filter: characters appear over a poster after a tap",
+    "tag": "AR filter"
   },
   {
     "type": "image",
@@ -24,8 +26,9 @@
     "w": 648,
     "h": 864,
     "title": "Aia-haldjas",
-    "meta": "Poster · Botik",
-    "alt": "Botik garden keeper recruitment poster with a yellow line drawing of a gardener"
+    "meta": "Botik",
+    "alt": "Botik garden keeper recruitment poster with a yellow line drawing of a gardener",
+    "tag": "Poster"
   },
   {
     "type": "image",
@@ -33,8 +36,9 @@
     "w": 892,
     "h": 1261,
     "title": "Building study",
-    "meta": "Illustration",
-    "alt": "Flat illustration of a building seen from below, magenta and green"
+    "meta": "",
+    "alt": "Flat illustration of a building seen from below, magenta and green",
+    "tag": "Illustration"
   },
   {
     "type": "image",
@@ -43,7 +47,8 @@
     "h": 787,
     "title": "Heritage Register",
     "meta": "National Heritage Board · research and redesign",
-    "alt": "Redesigned heritage register portal"
+    "alt": "Redesigned heritage register portal",
+    "tag": "UX/UI"
   },
   {
     "type": "image",
@@ -52,7 +57,8 @@
     "h": 771,
     "title": "Hoandja",
     "meta": "Crowdfunding platform · web",
-    "alt": "Hoandja crowdfunding platform home page on a laptop"
+    "alt": "Hoandja crowdfunding platform home page on a laptop",
+    "tag": "UI design"
   },
   {
     "type": "image",
@@ -60,8 +66,9 @@
     "w": 455,
     "h": 569,
     "title": "Still life",
-    "meta": "Painting",
-    "alt": "Painted still life in blues: a bag, a bowl, a jug and a bottle"
+    "meta": "",
+    "alt": "Painted still life in blues: a bag, a bowl, a jug and a bottle",
+    "tag": "Painting"
   },
   {
     "type": "image",
@@ -69,8 +76,9 @@
     "w": 1400,
     "h": 1980,
     "title": "Põhjala katuseaed",
-    "meta": "Information page · Botik",
-    "alt": "Information page for the Põhjala rooftop garden"
+    "meta": "Botik",
+    "alt": "Information page for the Põhjala rooftop garden",
+    "tag": "Web design"
   },
   {
     "type": "video",
@@ -78,9 +86,10 @@
     "w": 1280,
     "h": 720,
     "title": "Tartu Baltic Film Days 2024",
-    "meta": "Animated poster · Estonian Film Institute internship",
+    "meta": "Estonian Film Institute internship",
     "alt": "Animated Tartu Baltic Film Days 2024 poster: a film projector throwing coloured squares",
-    "poster": "/img/other/tartu-baltic.jpg"
+    "poster": "/img/other/tartu-baltic.jpg",
+    "tag": "Animation"
   },
   {
     "type": "image",
@@ -88,8 +97,9 @@
     "w": 1125,
     "h": 2000,
     "title": "Surfers",
-    "meta": "Photography",
-    "alt": "Two surfers carrying boards along a beach at dusk"
+    "meta": "",
+    "alt": "Two surfers carrying boards along a beach at dusk",
+    "tag": "Photography"
   },
   {
     "type": "image",
@@ -97,8 +107,9 @@
     "w": 417,
     "h": 651,
     "title": "Tõus festival",
-    "meta": "UI design",
-    "alt": "Tõus festival home page on a phone"
+    "meta": "",
+    "alt": "Tõus festival home page on a phone",
+    "tag": "UI design"
   },
   {
     "type": "image",
@@ -106,8 +117,9 @@
     "w": 892,
     "h": 1262,
     "title": "Building study",
-    "meta": "Illustration",
-    "alt": "Flat illustration of a building seen from below, orange and teal"
+    "meta": "",
+    "alt": "Flat illustration of a building seen from below, orange and teal",
+    "tag": "Illustration"
   },
   {
     "type": "image",
@@ -115,8 +127,9 @@
     "w": 1338,
     "h": 884,
     "title": "Botik brochure",
-    "meta": "Print",
-    "alt": "Open Botik brochure showing the different formats spread"
+    "meta": "",
+    "alt": "Open Botik brochure showing the different formats spread",
+    "tag": "Print"
   },
   {
     "type": "image",
@@ -124,8 +137,9 @@
     "w": 1080,
     "h": 1920,
     "title": "Circle",
-    "meta": "Hand-drawn",
-    "alt": "Hand-drawn black circle"
+    "meta": "",
+    "alt": "Hand-drawn black circle",
+    "tag": "Drawing"
   },
   {
     "type": "image",
@@ -133,8 +147,9 @@
     "w": 892,
     "h": 1261,
     "title": "Building study",
-    "meta": "Illustration",
-    "alt": "Flat illustration of a building seen from below, blue and lilac"
+    "meta": "",
+    "alt": "Flat illustration of a building seen from below, blue and lilac",
+    "tag": "Illustration"
   },
   {
     "type": "image",
@@ -142,8 +157,9 @@
     "w": 1010,
     "h": 754,
     "title": "Botik brochure",
-    "meta": "Print",
-    "alt": "Open Botik brochure with floor plans of the small hall and bar area"
+    "meta": "",
+    "alt": "Open Botik brochure with floor plans of the small hall and bar area",
+    "tag": "Print"
   },
   {
     "type": "image",
@@ -151,7 +167,8 @@
     "w": 1400,
     "h": 435,
     "title": "Standing figure",
-    "meta": "Hand-drawn",
-    "alt": "Hand-drawn stick figure standing next to a ball"
+    "meta": "",
+    "alt": "Hand-drawn stick figure standing next to a ball",
+    "tag": "Drawing"
   }
 ]

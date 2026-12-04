@@ -140,3 +140,7 @@ a { color: inherit; text-decoration: none; }
 /* Pause/play for looping videos (placed by video-controls.js) */
 .vid-toggle { position: absolute; right: 12px; bottom: 12px; z-index: 5; min-width: 44px; min-height: 44px; padding: 0 16px; border: 0; border-radius: var(--radius-pill); background: var(--ink); color: var(--paper); font: inherit; font-size: .875rem; font-weight: 500; cursor: pointer; opacity: .85; }
 .vid-toggle:hover, .vid-toggle:focus-visible { opacity: 1; background: var(--accent); }
+
+/* Type-of-work tags on cards and tiles */
+.tags { position: absolute; left: 12px; top: 12px; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; max-width: calc(100% - 24px); }
+.tags li { padding: 6px 12px; border-radius: var(--radius-pill); background: var(--ink); color: var(--paper); font-size: .8125rem; font-weight: 500; letter-spacing: .01em; line-height: 1.2; }

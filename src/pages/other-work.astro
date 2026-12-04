@@ -21,9 +21,12 @@ import '../styles/other.css';
         {items.map((it) => (
           <li class="tile">
             <figure>
+              <div class="pic">
               {it.type === 'video'
                 ? <video src={url(it.src)} poster={it.poster ? url(it.poster) : undefined} width={it.w} height={it.h} autoplay muted loop playsinline preload="metadata" aria-label={it.alt}></video>
                 : <img src={url(it.src)} alt={it.alt} width={it.w} height={it.h} loading="lazy" />}
+              {it.tag && <ul class="tags" aria-label="Type of work"><li>{it.tag}</li></ul>}
+              </div>
               {(it.title || it.meta) && (
                 <figcaption>
                   {it.title && <b>{it.title}</b>}

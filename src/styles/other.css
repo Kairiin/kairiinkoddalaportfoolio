@@ -7,3 +7,4 @@
 .tile figcaption { display: grid; gap: 2px; font-size: var(--fs-body); }
 .tile figcaption b { font-weight: 600; letter-spacing: -0.02em; }
 .tile figcaption span { color: var(--ink-soft); }
+.tile .pic { position: relative; }
