@@ -51,7 +51,7 @@
       },
       {
         "label": "My mistake",
-        "title": "My mistake: I removed the explanations",
+        "title": "I removed the explanations",
         "html": "<div class=\"body\">\n          <p>I assumed people under stress want a bare checklist, so I removed the explanations to keep the screens clean. In a test, a participant stopped at one item:</p>\n          <blockquote class=\"quote\">“Why do I need a trash bag? I’m not sorting recycling if there’s an active war.”<cite>Participant, usability test</cite></blockquote>\n          <p>So every item now says why it is there: a trash bag also works as a raincoat or a ground barrier.</p>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/cs/ov-trashbag.webp\" alt=\"Trash bag item explaining its uses\" loading=\"lazy\"><figcaption>The item now explains its use.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ov-test.jpg\" alt=\"A participant testing the prototype on a phone\" loading=\"lazy\"><figcaption>Testing the prototype.</figcaption></figure>\n          </div>\n        </div>",
         "more": false
       }
