@@ -1,0 +1,9 @@
+/* Other work: masonry board. Add items in src/data/other-work.json */
+.other { padding-block: clamp(40px, 5vw, 80px) clamp(64px, 8vw, 130px); }
+.board { columns: 3 260px; column-gap: var(--gap); list-style: none; padding: 0; margin: 0; }
+.tile { break-inside: avoid; margin-bottom: var(--gap); }
+.tile figure { margin: 0; display: grid; gap: 10px; }
+.tile img, .tile video { width: 100%; height: auto; display: block; border-radius: var(--radius-s); background: var(--paper-alt); }
+.tile figcaption { display: grid; gap: 2px; font-size: var(--fs-body); }
+.tile figcaption b { font-weight: 600; letter-spacing: -0.02em; }
+.tile figcaption span { color: var(--ink-soft); }

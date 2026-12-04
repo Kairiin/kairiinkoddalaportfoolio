@@ -3,6 +3,7 @@ import { url } from '../lib/url';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const links = [
   { href: url('/#work'), label: 'Work' },
+  { href: url('/other-work'), label: 'Other work' },
   { href: url('/#specialties'), label: 'Specialties' },
   { href: url('/#me'), label: 'Me' },
   { href: url('/#contact'), label: 'Contact' },

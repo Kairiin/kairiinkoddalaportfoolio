@@ -12,8 +12,6 @@ const media = {
   sheldcube: { img: '/img/mockups/web/sheldcube.jpg' },
   mta: { img: '/img/mockups/web/mta.jpg' },
   mullast: { img: '/img/mockups/web/mullast.jpg' },
-  filter: { img: '/img/mockups/web/filter.jpg' },
-  more: { img: '/img/mockups/web/more.jpg' },
 };
 const projects = projectData.map((p) => ({ href: url(`/${p.slug}`), name: p.name, meta: p.kind, img: url(media[p.slug].img), video: media[p.slug].video ? url(media[p.slug].video) : undefined }));
 
@@ -74,6 +72,7 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
       <div class="wrap">
         <div class="section-head">
           <h2 class="reveal">Work</h2>
+          <a class="other-link reveal" style="--d:40ms" href={url('/other-work')}>Other work, photos and animations →</a>
           <div class="view-toggle reveal" style="--d:80ms" role="group" aria-label="Work view">
             <button type="button" data-set="carousel" aria-pressed="true">Carousel</button>
             <button type="button" data-set="grid" aria-pressed="false">Grid</button>

@@ -1,0 +1,58 @@
+[
+  {
+    "type": "video",
+    "src": "/img/filter.mp4",
+    "poster": "/img/filter-poster.jpg",
+    "w": 720,
+    "h": 1248,
+    "title": "Interactive filter",
+    "meta": "TikTok Effect House · 2025",
+    "alt": "Screen recording of a camera filter: characters appear over a poster after a tap"
+  },
+  {
+    "type": "image",
+    "src": "/img/kultuurimalestised.jpg",
+    "w": 1400,
+    "h": 787,
+    "title": "Heritage Register",
+    "meta": "National Heritage Board · research and redesign",
+    "alt": "Redesigned heritage register portal"
+  },
+  {
+    "type": "image",
+    "src": "/img/cs/ml-visitor.jpg",
+    "w": 1500,
+    "h": 2000,
+    "title": "Mullast oled sa tulnud",
+    "meta": "Installation, 2025",
+    "alt": "Visitor sitting in the greenhouse installation among plants"
+  },
+  {
+    "type": "image",
+    "src": "/img/poster.jpg",
+    "w": 900,
+    "h": 900,
+    "title": "Tartu Baltic Film Days 2024",
+    "meta": "Poster · Estonian Film Institute internship",
+    "alt": "Tartu Baltic Film Days 2024 poster"
+  },
+  {
+    "type": "video",
+    "src": "/img/cs/ml-walk.mp4",
+    "poster": "/img/cs/ml-walk.jpg",
+    "w": 720,
+    "h": 1280,
+    "title": "Walking into the greenhouse",
+    "meta": "Mullast oled sa tulnud",
+    "alt": "Walking into the greenhouse installation"
+  },
+  {
+    "type": "image",
+    "src": "/img/cs/ml-sensors.jpg",
+    "w": 1500,
+    "h": 2000,
+    "title": "Sensors and soil",
+    "meta": "Mullast oled sa tulnud",
+    "alt": "Electrodes and sensors among moss and soil"
+  }
+]

@@ -9,7 +9,7 @@ export function getStaticPaths() {
 }
 const { project } = Astro.props;
 const first = project.sections[0];
-const rest = project.sections.slice(project.slug === 'more' ? 0 : 1);
+const rest = project.sections.slice(1);
 ---
 
 <Base title={`${project.name} — KUIA`} description={project.desc}>
@@ -19,11 +19,11 @@ const rest = project.sections.slice(project.slug === 'more' ? 0 : 1);
         <h1 class="case-title">{project.name}</h1>
         <p class="case-kind">{project.kind}</p>
         <a class="case-back" href={url('/#work')}>← All work</a>
-        {project.slug !== 'more' && first && <p class="case-hook">{first.title}</p>}
+        {first && <p class="case-hook">{first.title}</p>}
       </div>
     </header>
 
-    {project.slug !== 'more' && first && (
+    {first && (
       <section class="wrap case-intro">
         <div class="case-body" set:html={rebase(first.html)} />
       </section>
