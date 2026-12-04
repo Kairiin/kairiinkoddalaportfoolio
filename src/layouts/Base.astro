@@ -1,6 +1,5 @@
 ---
 import { url } from '../lib/url';
-import '@fontsource-variable/inter-tight';
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -39,6 +38,7 @@ const canonical = Astro.site
     <meta name="twitter:image" content={ogUrl} />
     {ld.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
 
+    <link rel="preload" href={url('/fonts/inter-tight-latin-wght-normal.woff2')} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
     <link rel="sitemap" href={url('/sitemap-index.xml')} />
 
