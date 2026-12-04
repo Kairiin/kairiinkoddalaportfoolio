@@ -77,3 +77,6 @@
 @media (max-width: 760px) { .circuit { grid-template-columns: 1fr; } .stone { max-width: 240px; } }
 @media (prefers-reduced-motion: reduce) { .stone.on .pulse { animation: none; opacity: .5; } }
 .case-body .case-vid video { background: none; }
+
+.case-body .case-vid.phone { max-width: 360px; margin-inline: auto; }
+.case-body .case-vid.phone video { width: 100%; }
