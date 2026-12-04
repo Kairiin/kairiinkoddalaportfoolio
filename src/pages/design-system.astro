@@ -1,0 +1,295 @@
+---
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { url } from '../lib/url';
+import Base from '../layouts/Base.astro';
+import '../styles/case.css';
+
+// Tokens are read from global.css at build time, so this page can never drift from the code.
+const css = readFileSync(join(process.cwd(), 'src/styles/global.css'), 'utf8');
+const root = css.match(/:root\s*\{([\s\S]*?)\n\}/)?.[1] ?? '';
+const tokens = [...root.matchAll(/^\s*(--[\w-]+):\s*([^;]+);(?:[ \t]*\/\*\s*(.*?)\s*\*\/)?/gm)].map((m) => ({ name: m[1], value: m[2].trim(), note: m[3] ?? '' }));
+const pick = (re: RegExp) => tokens.filter((t) => re.test(t.name));
+
+const colourNotes: Record<string, string> = {
+  '--paper': 'Page background',
+  '--paper-alt': 'Quiet panels and image backgrounds',
+  '--ink': 'Text, dark grounds, primary buttons',
+  '--ink-soft': 'Secondary text on light grounds',
+  '--ink-on-dark': 'Secondary text on dark grounds',
+  '--accent': 'Hover and focus on light grounds',
+  '--accent-on-dark': 'Hover and focus on dark grounds',
+};
+const colours = ['--paper', '--paper-alt', '--ink', '--ink-soft', '--ink-on-dark', '--accent', '--accent-on-dark']
+  .map((n) => tokens.find((t) => t.name === n)!)
+  .filter(Boolean)
+  .map((t) => ({ ...t, note: colourNotes[t.name] ?? t.note }));
+
+const hex = (v: string) => {
+  const h = v.replace('#', '');
+  const f = h.length === 3 ? h.split('').map((c) => c + c).join('') : h;
+  return [0, 2, 4].map((i) => parseInt(f.slice(i, i + 2), 16));
+};
+const lum = ([r, g, b]: number[]) => {
+  const a = [r, g, b].map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+  return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2];
+};
+const val = (n: string) => tokens.find((t) => t.name === n)!.value;
+const ratio = (fg: string, bg: string) => {
+  const a = lum(hex(val(fg))), b = lum(hex(val(bg)));
+  return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+};
+const pairs = [
+  ['--ink', '--paper', 'Body text'],
+  ['--ink-soft', '--paper', 'Secondary text'],
+  ['--ink-soft', '--paper-alt', 'Secondary text on panels'],
+  ['--accent', '--paper', 'Hover and focus ring'],
+  ['--paper', '--ink', 'Text on dark'],
+  ['--ink-on-dark', '--ink', 'Secondary text on dark'],
+  ['--accent-on-dark', '--ink', 'Focus ring on dark'],
+  ['--ink', '--accent-on-dark', 'Light button hover'],
+].map(([fg, bg, use]) => {
+  const r = ratio(fg, bg);
+  return { fg, bg, use, r: r.toFixed(2), aa: r >= 4.5, ui: r >= 3 };
+});
+
+const sizes = pick(/^--fs-/);
+const space = pick(/^--space-/);
+const motion = pick(/^--(dur|ease)/);
+const tracking = pick(/^--track-/);
+const lines = pick(/^--lh-/);
+const radii = pick(/^--radius-/);
+---
+
+<Base title="Design system — Kairiin Koddala" description="The tokens, type, spacing and components behind this portfolio, with their rules. Read from the live CSS." ogImage="/img/og/home.jpg">
+  <main id="main" class="case" style="--case:var(--paper-alt);--case-ink:var(--ink)">
+    <header class="case-hero">
+      <div class="wrap">
+        <h1 class="case-title">Design system</h1>
+        <p class="case-kind">The rules behind this site. Every value below is read from the live CSS when the site is built.</p>
+        <a class="case-back" href={url('/')}>← Home</a>
+      </div>
+    </header>
+
+    <section class="wrap case-sec" id="principles">
+      <div class="case-main">
+        <h2>Principles</h2>
+        <p class="case-label">Few rules, kept strictly.</p>
+        <div class="case-body">
+          <ul>
+            <li><b>Tokens first.</b> Colour, type, space, radius and motion are variables. Components use the variables, never the raw value.</li>
+            <li><b>One typeface, one accent family.</b> Inter Tight in weights 500 and 600, on white, with the accent used only for hover and focus.</li>
+            <li><b>Space and tone, not lines.</b> Things are separated by room and by tone. Thin rules appear only above facts and steps.</li>
+            <li><b>Content never depends on motion.</b> Animation gives feedback and orientation, and switches off for people who ask for reduced motion.</li>
+            <li><b>Accessible by default.</b> A visible focus ring, 44px hit areas, contrast checked below, and a pause control on every looping video.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-sec" id="colour">
+      <div class="case-main">
+        <h2>Colour</h2>
+        <p class="case-label">Seven colours. The accent is for interaction only.</p>
+        <div class="case-body">
+          <div class="ds-swatches">
+            {colours.map((c) => (
+              <div class="ds-swatch">
+                <span class="ds-chip" style={`background:var(${c.name})`}></span>
+                <b><code>{c.name}</code></b>
+                <span>{c.value}</span>
+                <span class="muted">{c.note}</span>
+              </div>
+            ))}
+          </div>
+          <h3>Contrast, checked</h3>
+          <table class="ds-table">
+            <thead><tr><th>Use</th><th>Foreground</th><th>Background</th><th>Ratio</th><th>Result</th></tr></thead>
+            <tbody>
+              {pairs.map((p) => (
+                <tr>
+                  <td>{p.use}</td>
+                  <td><code>{p.fg}</code></td>
+                  <td><code>{p.bg}</code></td>
+                  <td>{p.r}:1</td>
+                  <td>{p.aa ? 'AA text' : p.ui ? 'UI only (3:1)' : 'Fails'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p class="muted">Ratios are computed from the token values when the site builds. “UI only” means the pair is used for focus rings and hover fills, never for body text.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-sec" id="type">
+      <div class="case-main">
+        <h2>Type</h2>
+        <p class="case-label">Inter Tight, self-hosted. Sizes are fluid, so each token is a range from phone to desktop.</p>
+        <div class="case-body">
+          <div class="ds-type">
+            {sizes.map((s) => (
+              <div class="ds-type-row">
+                <code>{s.name}</code>
+                <span style={`font-size:var(${s.name});line-height:1.05;letter-spacing:var(--track-head);font-weight:var(--fw-semibold)`}>Clear design</span>
+                <small class="muted">{s.value}{s.note ? ` · ${s.note}` : ''}</small>
+              </div>
+            ))}
+          </div>
+          <h3>Weight, tracking and line-height</h3>
+          <table class="ds-table">
+            <thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead>
+            <tbody>
+              <tr><td><code>--fw-medium</code></td><td>500</td><td>Body emphasis, buttons, labels</td></tr>
+              <tr><td><code>--fw-semibold</code></td><td>600</td><td>Headings and numbers</td></tr>
+              {tracking.map((t) => <tr><td><code>{t.name}</code></td><td>{t.value}</td><td>{t.note || '—'}</td></tr>)}
+              {lines.map((t) => <tr><td><code>{t.name}</code></td><td>{t.value}</td><td>{t.note || '—'}</td></tr>)}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-sec" id="space">
+      <div class="case-main">
+        <h2>Space</h2>
+        <p class="case-label">An 8px rhythm with a 4px half step.</p>
+        <div class="case-body">
+          <div class="ds-space">
+            {space.map((s) => (
+              <div class="ds-space-row">
+                <code>{s.name}</code>
+                <span>{s.value}</span>
+                <span class="ds-bar" style={`width:var(${s.name})`}></span>
+              </div>
+            ))}
+          </div>
+          <ul>
+            <li><b>Layout:</b> container <code>--wrap</code> 1600px, page gutter <code>--gutter</code>, grid gap <code>--gap</code>, section spacing <code>--section-y</code>. All are fluid.</li>
+            <li><b>Breakpoints:</b> 900px (tablet) and 760px (mobile). CSS does not allow variables in media queries, so these live in the file header.</li>
+            <li><b>Known exceptions:</b> 2px and 3px optical nudges, and paired padding and negative margin that enlarge a hit area to 44px without moving the layout.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-sec" id="shape">
+      <div class="case-main">
+        <h2>Shape and motion</h2>
+        <p class="case-label">Rounded media, pill controls, short easing.</p>
+        <div class="case-body">
+          <table class="ds-table">
+            <thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead>
+            <tbody>
+              {radii.map((t) => <tr><td><code>{t.name}</code></td><td>{t.value}</td><td>{t.name === '--radius-pill' ? 'Buttons, tags, toggles' : 'Images and tiles'}</td></tr>)}
+              {motion.map((t) => <tr><td><code>{t.name}</code></td><td>{t.value}</td><td>{t.name === '--ease' ? 'Easing for every transition' : t.name === '--dur-fast' ? 'Hover, press' : t.name === '--dur-base' ? 'Menus' : t.name === '--dur-slow' ? 'Reveals' : 'Page-level entrances'}</td></tr>)}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-sec" id="components">
+      <div class="case-main">
+        <h2>Components</h2>
+        <p class="case-label">The pieces every page is built from. These use the same classes as the pages.</p>
+        <div class="case-body">
+          <h3>Buttons</h3>
+          <div class="ds-demo">
+            <a class="btn" href="#components">Primary button</a>
+            <span class="ds-dark"><a class="btn btn-light" href="#components">Light button, on dark</a></span>
+          </div>
+          <p class="muted">States: default, hover and focus (accent fill, 2px lift), pressed (scale .97). Minimum height 52px.</p>
+
+          <h3>Tags</h3>
+          <ul class="tags ds-tags"><li>UX research</li><li>UI design</li><li>Design system</li></ul>
+
+          <h3>Outcome tiles</h3>
+          <div class="outcome">
+            <div><b>5 → 3</b><span>One number, one line of context.</span></div>
+            <div><b>1 click</b><span>Numbers are claims, so each one is verifiable.</span></div>
+            <div><b>8 variants</b><span>Three tiles per row, stacked on phones.</span></div>
+          </div>
+
+          <h3>Facts and steps</h3>
+          <dl class="facts">
+            <div><dt>Client</dt><dd>Label above, value below</dd></div>
+            <div><dt>My role</dt><dd>Plain words</dd></div>
+            <div><dt>Scope</dt><dd>Short</dd></div>
+            <div><dt>Status</dt><dd>Honest</dd></div>
+          </dl>
+          <ol class="trace">
+            <li><small>Evidence</small><p>What I saw.</p></li>
+            <li><small>Finding</small><p>What it meant.</p></li>
+            <li><small>Decision</small><p>What I did.</p></li>
+            <li><small>Result</small><p>What changed.</p></li>
+          </ol>
+
+          <h3>Quote</h3>
+          <blockquote class="quote">“A real sentence from a real person.”<cite>Name, role, source</cite></blockquote>
+
+          <h3>Also in the system</h3>
+          <p class="muted">Header and full-screen mobile menu, work cards with carousel, grid and list views, case hero, jump links, figure pairs (before and after), looping video with a pause control, zoomable images, and the closing contact band.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-sec" id="accessibility">
+      <div class="case-main">
+        <h2>Accessibility</h2>
+        <p class="case-label">Target: WCAG 2.1 AA.</p>
+        <div class="case-body">
+          <ul>
+            <li><b>Focus:</b> 3px ring in <code>--focus</code>, which becomes <code>--accent-on-dark</code> on dark grounds.</li>
+            <li><b>Touch and click:</b> controls are at least 44px tall, even where the text itself is smaller.</li>
+            <li><b>Motion:</b> reduced motion removes entrance animation and starts looping videos paused. Every looping video has a Pause button.</li>
+            <li><b>Language:</b> Estonian text carries <code>lang="et"</code>.</li>
+            <li><b>Structure:</b> one <code>h1</code> per page, landmarks, a skip link, and alt text on every image.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap case-sec" id="changelog">
+      <div class="case-main">
+        <h2>Changelog</h2>
+        <p class="case-label">What changed in the system, newest first.</p>
+        <div class="case-body">
+          <ul>
+            <li><b>Dec 2026:</b> added the type tokens (<code>--fw-*</code>, <code>--track-*</code>, <code>--lh-*</code>) and rounded off-scale spacing to the scale.</li>
+            <li><b>Dec 2026:</b> renamed <code>--muted</code> to <code>--ink-on-dark</code> and <code>--lilac</code> to <code>--accent-on-dark</code>, so names say what the colour is for.</li>
+            <li><b>Dec 2026:</b> added the space scale <code>--space-1</code> to <code>--space-12</code>.</li>
+            <li><b>Dec 2026:</b> Inter Tight is self-hosted, latin and latin-ext only.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap case-next">
+      <a href={url('/')}>
+        <span class="case-next-name">Back to work →</span>
+        <p class="case-label">Home</p>
+      </a>
+    </div>
+  </main>
+</Base>
+
+<style is:global>
+  .ds-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--gap); }
+  .ds-swatch { display: grid; gap: var(--space-1); align-content: start; }
+  .ds-chip { display: block; height: 96px; border-radius: var(--radius-s); border: 1px solid rgba(20, 20, 20, .12); margin-bottom: var(--space-2); }
+  .ds-table { width: 100%; border-collapse: collapse; font-size: var(--fs-small); }
+  .ds-table th, .ds-table td { text-align: left; padding: var(--space-2) var(--space-3) var(--space-2) 0; border-top: 1px solid var(--ink); vertical-align: top; }
+  .ds-table th { font-weight: var(--fw-medium); color: var(--ink-soft); letter-spacing: var(--track-label); text-transform: uppercase; }
+  .ds-type { display: grid; }
+  .ds-type-row { display: grid; grid-template-columns: 9rem 1fr; gap: var(--space-1) var(--gap); align-items: baseline; padding-block: var(--space-3); border-top: 1px solid var(--ink); }
+  .ds-type-row small { grid-column: 2; }
+  .ds-type-row span { overflow-wrap: anywhere; }
+  .ds-space-row { display: grid; grid-template-columns: 8rem 4rem 1fr; gap: var(--space-3); align-items: center; padding-block: var(--space-1); }
+  .ds-bar { display: block; height: 16px; background: var(--ink); border-radius: var(--radius-pill); }
+  .case-body ul.ds-tags { position: static; display: flex; flex-wrap: wrap; list-style: none; padding: 0; max-width: none; gap: var(--space-2); }
+  .ds-demo { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+  .ds-dark { display: inline-flex; padding: var(--space-4); background: var(--ink); border-radius: var(--radius-s); }
+  .case-body code { font-size: .9em; background: var(--paper-alt); padding: 1px 6px; border-radius: 6px; }
+  @media (max-width: 760px) { .ds-type-row { grid-template-columns: 1fr; } .ds-type-row small { grid-column: 1; } .ds-space-row { grid-template-columns: 6rem 3rem 1fr; } .ds-table { display: block; overflow-x: auto; } }
+</style>

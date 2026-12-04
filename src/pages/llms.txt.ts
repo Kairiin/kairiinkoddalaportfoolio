@@ -16,6 +16,7 @@ export const GET: APIRoute = ({ site }) => {
     '',
     '## Other',
     `- [Other work](${abs('/other-work/')}): smaller projects, photos and animations`,
+    `- [Design system](${abs('/design-system/')}): tokens, type, space, components and accessibility rules behind this site`,
     '- [LinkedIn](https://www.linkedin.com/in/kairiin-koddala-7a9132258/)',
     '',
   ];
