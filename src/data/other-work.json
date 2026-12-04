@@ -132,14 +132,15 @@
     "tag": "Print"
   },
   {
-    "type": "image",
-    "src": "/img/other/circle.webp",
+    "type": "video",
+    "src": "/img/other/circle.mp4",
     "w": 1080,
     "h": 1920,
     "title": "Circle",
     "meta": "",
     "alt": "Hand-drawn black circle",
-    "tag": "Animation"
+    "tag": "Animation",
+    "poster": "/img/other/circle.jpg"
   },
   {
     "type": "image",
@@ -162,14 +163,15 @@
     "tag": "Print"
   },
   {
-    "type": "image",
-    "src": "/img/other/figure.webp",
-    "w": 1400,
-    "h": 435,
+    "type": "video",
+    "src": "/img/other/figure.mp4",
+    "w": 3480,
+    "h": 1080,
     "title": "Standing figure",
     "meta": "",
     "alt": "Hand-drawn stick figure standing next to a ball",
-    "tag": "Animation"
+    "tag": "Animation",
+    "poster": "/img/other/figure.jpg"
   },
   {
     "type": "image",

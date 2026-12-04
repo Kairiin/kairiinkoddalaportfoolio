@@ -263,7 +263,7 @@
       {
         "label": "The prototype",
         "title": "Calculator: mobile view",
-        "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a Figma prototype of the mobile view of the Customs Duty Calculator. The desktop prototype was already with the developer; mine was the reference for the mobile layout.</p>\n          <p>MTA’s Figma style guide had no mobile components, so I built the view in one frame from components with their states, using auto layout, instead of a separate frame for each state.</p>\n        </div>",
+        "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a Figma prototype of the mobile view of the Customs Duty Calculator. The desktop prototype was already with the developer; mine was the reference for the mobile layout.</p>\n          <p>MTA’s Figma style guide had no mobile components, so I built the view in one frame from components with their states, using auto layout, instead of a separate frame for each state.</p>\n          <figure class=\"case-vid phone\"><video src=\"/img/mta-calculator.mp4\" poster=\"/img/mta-calculator.jpg\" autoplay muted loop playsinline controls preload=\"metadata\" aria-label=\"The calculator prototype in use: choosing a country, entering the price and currency, then calculating duty, VAT and the total\"></video><figcaption>The prototype in use: country, price and currency in, then duty, VAT and the total.</figcaption></figure>\n        </div>",
         "more": false
       },
       {
