@@ -6,3 +6,4 @@ dist/
 .env.production
 .netlify/
 npm-debug.log*
+linkedin.md

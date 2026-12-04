@@ -24,12 +24,12 @@ const tagsBySlug = {
 const projects = projectData.map((p) => ({ tags: tagsBySlug[p.slug] ?? [], href: url(`/${p.slug}`), name: p.name, meta: p.kind, img: url(media[p.slug].img), video: media[p.slug].video ? url(media[p.slug].video) : undefined }));
 
 const specialties = [
-  { title: 'UX research', text: 'Interviews, usability testing and the synthesis after.' },
-  { title: 'UI & interaction', text: 'Screens and prototypes made to be used.' },
-  { title: 'Design systems', text: 'Tokens and components, and building inside systems others made.' },
-  { title: 'Workflow & information design', text: 'Complex processes, rules and content made easy to follow.' },
-  { title: 'AI-assisted flow', text: 'Faster process, human decisions.' },
-];
+  { title: 'UX research', text: 'Interviews, usability testing and the synthesis after.', slug: 'ole-valmis', proof: 'Ole Valmis!' },
+  { title: 'UI & interaction', text: 'Screens and prototypes made to be used.', slug: 'olly', proof: 'OLLY' },
+  { title: 'Design systems', text: 'Tokens and components, and building inside systems others made.', slug: 'sheldcube', proof: 'sheldCUBE' },
+  { title: 'Workflow & information design', text: 'Complex processes, rules and content made easy to follow.', slug: 'mta', proof: 'Tax and Customs Board' },
+  { title: 'AI-assisted flow', text: 'Faster process, human decisions: Claude Code for builds and audits, my calls on every design.', slug: 'olly', proof: 'OLLY' },
+].map((s) => ({ ...s, href: url(`/${s.slug}`) }));
 const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
 ---
 
@@ -57,7 +57,6 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
       <div class="hero-foot">
         <div class="hero-copy">
           <p class="lead hero-sub">I’m Kairiin, a UX/UI designer in Tallinn. I start with the people who use a service, turn where they get stuck into clear interfaces, and carry the work through to a design system and handoff.</p>
-          <p class="lead hero-sub hero-note">I’ve always wanted to know what’s behind the pixels and, honestly, behind everything.</p>
           <a class="btn" href="#work">See my work</a>
         </div>
       </div>
@@ -72,13 +71,13 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
           <h2 class="reveal">Studying, freelancing, shipping.</h2>
           <div class="now-cols">
             <p class="reveal" style="--d:80ms"><strong>OLLY &amp; sheldCUBE</strong>Freelance web redesign, audit and design system.</p>
-            <p class="reveal" style="--d:160ms"><strong>Creative lead</strong>Web and social moved to automated, optimised processes.</p>
+            <p class="reveal" style="--d:160ms"><strong>Creative Director, Botik</strong>Web and social moved to automated, optimised processes.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="work" class="section" data-view="carousel">
+    <section id="work" class="section" data-view="grid">
       <div class="wrap">
         <div class="section-head">
           <div class="work-head">
@@ -87,8 +86,8 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
           </div>
           <a class="other-link reveal" style="--d:40ms" href={url('/other-work')}>Photos, animations and smaller work →</a>
           <div class="view-toggle reveal" style="--d:80ms" role="group" aria-label="Work view">
-            <button type="button" data-set="carousel" aria-pressed="true">Carousel</button>
-            <button type="button" data-set="grid" aria-pressed="false">Grid</button>
+            <button type="button" data-set="carousel" aria-pressed="false">Carousel</button>
+            <button type="button" data-set="grid" aria-pressed="true">Grid</button>
             <button type="button" data-set="list" aria-pressed="false">List</button>
           </div>
         </div>
@@ -137,10 +136,11 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
       </div>
       <div class="spec-grid">
         {specialties.map((s, i) => (
-          <div class="spec-row reveal" style={`--d:${i * 60}ms`}>
+          <a class="spec-row reveal" style={`--d:${i * 60}ms`} href={s.href}>
             <h3>{s.title}</h3>
             <p>{s.text}</p>
-          </div>
+            <span class="spec-proof">See it in {s.proof} →</span>
+          </a>
         ))}
       </div>
     </section>

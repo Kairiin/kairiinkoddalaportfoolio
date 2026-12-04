@@ -68,6 +68,68 @@
       }
     ],
     "next": {
+      "slug": "olly",
+      "name": "OLLY"
+    }
+  },
+  {
+    "slug": "olly",
+    "name": "OLLY",
+    "kind": "Website redesign · 2026",
+    "desc": "Find the right roofing profile and ask for a price with less effort.",
+    "color": "#f2c14e",
+    "ink": "#171614",
+    "sections": [
+      {
+        "label": "Overview",
+        "title": "Find the right roofing profile and ask for a price with less effort.",
+        "html": "<p class=\"lead\">OLLY makes steel roofing profiles. I redesigned their website so a buyer can find the right profile and ask for a price with less effort.</p>\n<div class=\"outcome\"><div><b>8 variants</b><span>of one profile, side by side to compare.</span></div>\n        <div><b>1 click</b><span>to the quote form from any of the 38 pages.</span></div>\n        <div><b>5 → 3</b><span>required fields in the quote form.</span></div></div>\n<figure class=\"case-vid\"><video src=\"/img/cs/olly-scroll.mp4\" poster=\"/img/cs/olly-scroll.jpg\" autoplay muted loop playsinline aria-label=\"Scrolling through the redesigned OLLY home page on a laptop\"></video></figure>\n\n<dl class=\"facts\"><div><dt>Client</dt><dd>OLLY Terasprofiil, Estonia</dd></div>\n        <div><dt>My role</dt><dd>UX research, UI design, design system, brand templates, front-end build</dd></div>\n        <div><dt>Scope</dt><dd>38 pages, product catalogue and quote form</dd></div>\n        <div><dt>Status</dt><dd>Delivered 2026, with a developer now, not yet live</dd></div></dl>\n<h2 class=\"how\">How I got there</h2><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>I went through the site as a buyer: comparing eight variants meant reading about seventy rows.</p></li><li><small>Finding</small><p>Variants were hard to compare and the price request was hard to reach.</p></li><li><small>Decision</small><p>Show all the product data, but side by side so it can be compared, and put a quote form one click away on every page.</p></li><li><small>Result</small><p>Eight variants compare in one view, and the quote form needs three fields.</p></li></ol>",
+        "more": false
+      },
+      {
+        "label": "The problem",
+        "title": "Every card was a spec sheet",
+        "html": "<div class=\"body\">\n          <p>On the current site every profile variant is a dark card with a photo gallery and nine rows of technical data. One profile has eight variants, so comparing them means reading about seventy rows, one card at a time.</p>\n          <p>I went through the site as a buyer and wrote down each step. Two problems kept coming back: variants were hard to compare, and the price request was hard to reach.</p>\n        </div>",
+        "more": false
+      },
+      {
+        "label": "What I changed",
+        "title": "Everything visible, easy to compare",
+        "html": "<div class=\"body\">\n          <p>An early version hid the data behind “read more”. After the client’s feedback that went, and all the data stays visible. The work then went into making it easy to compare.</p>\n          <ul>\n            <li><b>Show all product data:</b> the “read more” toggles are gone. Variants sit side by side so they can be compared directly.</li>\n            <li><b>Compare variants:</b> a dialog puts all variants in one table. Rows can be reordered by dragging.</li>\n            <li><b>See everything, then choose:</b> the product page lists all products at once, with category chips and counts (for example “Kõik 15”) to narrow it down.</li>\n            <li><b>Notes next to the value:</b> technical footnotes sit behind an info button beside the number they explain.</li>\n            <li><b>One meaning per signal:</b> an arrow means “opens another page”, a button means “happens here”.</li>\n          </ul>\n          <figure class=\"wide\"><img src=\"/img/olly/screens.jpg\" alt=\"New OLLY landing page and the roof and wall profiles category page\" loading=\"lazy\"><figcaption>Landing page and category page: photo-led heads, quote action always in the corner.</figcaption></figure>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/olly/after-compare.jpg\" alt=\"Comparison dialog with variants side by side\" loading=\"lazy\"><figcaption>Comparison dialog.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/olly/mobile-products.jpg\" alt=\"OLLY products page on a phone with category chips\" loading=\"lazy\"><figcaption>All products at once on a phone, with category chips.</figcaption></figure>\n          </div>\n        </div>",
+        "more": false
+      },
+      {
+        "label": "The quote form",
+        "title": "Ask for a price, add extras only if you want to",
+        "more": false,
+        "html": "<div class=\"body\">\n          <p>The form is the point of the whole site, so it asks for as little as possible up front and lets the buyer add detail only if they have it. Only three fields are required: name, email and <b>what you need</b>, picked from chips (roof and wall profiles, accessories, safety products, gutters, installation, other). A buyer can pick one or several.</p>\n          <div class=\"ba wide\">\n            <figure><img src=\"/img/olly/before-form.jpg\" alt=\"Old OLLY quote form: dark, with first name, last name, email, city and service all required\" loading=\"lazy\"><figcaption>Before (current olly.ee): five required fields, a service picker and a file upload, all at once.</figcaption></figure>\n            <figure><img src=\"/img/olly/after-form.jpg\" alt=\"New OLLY quote form with three required fields\" loading=\"lazy\"><figcaption>After: three required fields, the rest optional.</figcaption></figure>\n          </div>\n          <p>Then the form asks one friendly question: <b>“Kas tead juba täpsemaid detaile?”</b> Two answers. <b>“Ei, vajan nõu”</b> closes it, and OLLY’s team helps choose. <b>“Jah, tean”</b> opens profile, coating, colour and roof area, each with a note that an approximate number is fine and that blank is fine too. Someone who knows their roof can give exact details; someone who doesn’t is not stopped.</p>\n          <figure class=\"case-vid\"><video src=\"/img/cs/olly-form.mp4\" poster=\"/img/cs/olly-form.jpg\" autoplay muted loop playsinline aria-label=\"Filling in the new OLLY quote form: choosing what you need, then profile, coating, colour and area\"></video><figcaption>The new form: pick what you need, then add details only if you know them.</figcaption></figure>\n          <ul>\n            <li><b>Product filled in:</b> the form already knows which profile you came from.</li>\n            <li><b>Inline errors:</b> the field itself says what is wrong, in plain words.</li>\n            <li><b>Phone beside it:</b> for buyers who would rather call, with working hours.</li>\n            <li><b>Phone-sized:</b> controls at least 44px tall.</li>\n          </ul>\n          <div class=\"figs\">\n            <figure class=\"\"><img src=\"/img/olly/mobile.jpg\" alt=\"OLLY on a phone: home, products and the quote form\" loading=\"lazy\"><figcaption>Phone: home, products, quote form.</figcaption></figure>\n          </div>\n          <p>The form is not connected to a server yet. That is part of what the developer does before launch.</p>\n        </div>"
+      },
+      {
+        "label": "Two directions",
+        "title": "Familiar or modular",
+        "html": "<div class=\"body\">\n          <p>In Figma I made two visual directions for the client. The first stays close to the current site, so returning customers recognise it. The second uses a modular block layout. In both, the dark tone stays, but in smaller areas instead of large pure-black blocks.</p>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/olly/fig-v1.jpg\" alt=\"Figma direction 1, top of the page\" loading=\"lazy\"><figcaption>Direction 1: close to the current site.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/olly/fig-v2.jpg\" alt=\"Figma direction 2, block layout\" loading=\"lazy\"><figcaption>Direction 2: block layout.</figcaption></figure>\n          </div>\n        </div>",
+        "more": false
+      },
+      {
+        "label": "With the client",
+        "title": "Showing, listening, changing, then building",
+        "more": false,
+        "html": "<div class=\"body\">\n          <p>The client was part of the work from the first meeting to the handover. I kept the loop short: show something, hear the reaction, change it.</p>\n          <ol>\n            <li><b>Wishes first.</b> We met and he told me what he wanted.</li>\n            <li><b>I visualised it.</b> The two Figma directions came from that meeting.</li>\n            <li><b>He changed his mind, and that was useful.</b> Seeing it, he realised he wanted something different. That is much cheaper to learn in Figma than in code.</li>\n            <li><b>Quick check, then build.</b> We did a short check of the new direction, and then I built the site.</li>\n            <li><b>Link, not screenshots.</b> I sent him the working site, and we went through the last fixes together.</li>\n            <li><b>Handover to a developer.</b> A developer now checks that my code holds together. They got the Figma file and the design system, and will connect the site up and secure it.</li>\n          </ol>\n        </div>"
+      },
+      {
+        "label": "Design system",
+        "title": "Tokens, components and a record of what changed",
+        "more": false,
+        "html": "<div class=\"body\">\n          <p>The system is documented so the team can build new pages without asking me. Principles: tokens first, a light page with dark as emphasis, one accent, one rounding scale, and content that never depends on motion.</p>\n          <ul>\n            <li><b>Colour:</b> one blue accent for actions and focus, a short ink-to-grey scale, green for the sub-brand and red only for validation.</li>\n            <li><b>Type:</b> Hanken Grotesk, 400, 500 and 600. A second font was dropped. Nothing under 16px.</li>\n            <li><b>Space and radius:</b> an 8px rhythm with a 4px half step, container 1240px, breakpoints 640 and 980px. A box inside a box takes the next radius size down.</li>\n            <li><b>Motion:</b> 0.15s for hover and press, 0.25s for menus, 0.7s for reveal. It gives feedback and orientation only, and is off for people who ask for reduced motion.</li>\n            <li><b>Icons:</b> Lucide, 2px stroke.</li>\n          </ul>\n          <figure class=\"wide\"><img src=\"/img/olly/ds-colour.jpg\" alt=\"OLLY colour tokens with hex values and usage\" loading=\"lazy\"><figcaption>Colour tokens, each with its job.</figcaption></figure>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/olly/ds-type.jpg\" alt=\"OLLY type scale in Hanken Grotesk with spacing steps\" loading=\"lazy\"><figcaption>Type scale and spacing.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/olly/ds-components.jpg\" alt=\"OLLY buttons, chips and input states, and the radius scale\" loading=\"lazy\"><figcaption>Buttons, chips, inputs and radius.</figcaption></figure>\n          </div>\n          <p>Also in the system: navigation pill and menu, photo link card, bento card, work pair, gallery, comparison dialog, FAQ, quote form, call-to-action band and footer, each with states and a changelog.</p>\n          <p><b>Accessibility target is WCAG 2.1 AA:</b> contrast of at least 4.5:1 on the documented pairs, a two-tone focus ring, skip link and landmarks, controls at least 44px tall, and pages that work without JavaScript animation.</p>\n        </div>"
+      },
+      {
+        "label": "Also",
+        "title": "Brand, process and what is next",
+        "more": false,
+        "html": "<div class=\"body\">\n          <p>Besides the site I made a Figma file with a brand book, email signature, Instagram and Facebook, Google Ads and campaign templates, and web views in desktop and mobile. I also edited the Estonian copy and added structured data, meta descriptions and alt text.</p>\n          <p>I directed the design and made the decisions, and used Claude Code as an AI partner for building, audits and documentation. Audits led to changes, which I checked again on the built pages.</p>\n          <p>The research was an expert review without live user data. Before launch: a usability test of the quote journey with five or six real buyers, the form connected to a server, analytics, and a screen reader pass.</p>\n        </div>"
+      }
+    ],
+    "next": {
       "slug": "transparent",
       "name": "Transparent"
     }
@@ -147,68 +209,6 @@
       }
     ],
     "next": {
-      "slug": "olly",
-      "name": "OLLY"
-    }
-  },
-  {
-    "slug": "olly",
-    "name": "OLLY",
-    "kind": "Website redesign · 2026",
-    "desc": "Find the right roofing profile and ask for a price with less effort.",
-    "color": "#f2c14e",
-    "ink": "#171614",
-    "sections": [
-      {
-        "label": "Overview",
-        "title": "Find the right roofing profile and ask for a price with less effort.",
-        "html": "<p class=\"lead\">OLLY makes steel roofing profiles. I redesigned their website so a buyer can find the right profile and ask for a price with less effort.</p>\n<div class=\"outcome\"><div><b>8 variants</b><span>of one profile, side by side to compare.</span></div>\n        <div><b>1 click</b><span>to the quote form from any of the 38 pages.</span></div>\n        <div><b>5 → 3</b><span>required fields in the quote form.</span></div></div>\n<figure class=\"case-vid\"><video src=\"/img/cs/olly-scroll.mp4\" poster=\"/img/cs/olly-scroll.jpg\" autoplay muted loop playsinline aria-label=\"Scrolling through the redesigned OLLY home page on a laptop\"></video></figure>\n\n<dl class=\"facts\"><div><dt>Client</dt><dd>OLLY Terasprofiil, Estonia</dd></div>\n        <div><dt>My role</dt><dd>UX research, UI design, design system, brand templates, front-end build</dd></div>\n        <div><dt>Scope</dt><dd>38 pages, product catalogue and quote form</dd></div>\n        <div><dt>Status</dt><dd>Delivered 2026, with a developer now, not yet live</dd></div></dl>\n<h2 class=\"how\">How I got there</h2><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>I went through the site as a buyer: comparing eight variants meant reading about seventy rows.</p></li><li><small>Finding</small><p>Variants were hard to compare and the price request was hard to reach.</p></li><li><small>Decision</small><p>Show all the product data, but side by side so it can be compared, and put a quote form one click away on every page.</p></li><li><small>Result</small><p>Eight variants compare in one view, and the quote form needs three fields.</p></li></ol>",
-        "more": false
-      },
-      {
-        "label": "The problem",
-        "title": "Every card was a spec sheet",
-        "html": "<div class=\"body\">\n          <p>On the current site every profile variant is a dark card with a photo gallery and nine rows of technical data. One profile has eight variants, so comparing them means reading about seventy rows, one card at a time.</p>\n          <p>I went through the site as a buyer and wrote down each step. Two problems kept coming back: variants were hard to compare, and the price request was hard to reach.</p>\n        </div>",
-        "more": false
-      },
-      {
-        "label": "What I changed",
-        "title": "Everything visible, easy to compare",
-        "html": "<div class=\"body\">\n          <p>An early version hid the data behind “read more”. After the client’s feedback that went, and all the data stays visible. The work then went into making it easy to compare.</p>\n          <ul>\n            <li><b>Show all product data:</b> the “read more” toggles are gone. Variants sit side by side so they can be compared directly.</li>\n            <li><b>Compare variants:</b> a dialog puts all variants in one table. Rows can be reordered by dragging.</li>\n            <li><b>See everything, then choose:</b> the product page lists all products at once, with category chips and counts (for example “Kõik 15”) to narrow it down.</li>\n            <li><b>Notes next to the value:</b> technical footnotes sit behind an info button beside the number they explain.</li>\n            <li><b>One meaning per signal:</b> an arrow means “opens another page”, a button means “happens here”.</li>\n          </ul>\n          <figure class=\"wide\"><img src=\"/img/olly/screens.jpg\" alt=\"New OLLY landing page and the roof and wall profiles category page\" loading=\"lazy\"><figcaption>Landing page and category page: photo-led heads, quote action always in the corner.</figcaption></figure>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/olly/after-compare.jpg\" alt=\"Comparison dialog with variants side by side\" loading=\"lazy\"><figcaption>Comparison dialog.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/olly/mobile-products.jpg\" alt=\"OLLY products page on a phone with category chips\" loading=\"lazy\"><figcaption>All products at once on a phone, with category chips.</figcaption></figure>\n          </div>\n        </div>",
-        "more": false
-      },
-      {
-        "label": "The quote form",
-        "title": "Ask for a price, add extras only if you want to",
-        "more": false,
-        "html": "<div class=\"body\">\n          <p>The form is the point of the whole site, so it asks for as little as possible up front and lets the buyer add detail only if they have it. Only three fields are required: name, email and <b>what you need</b>, picked from chips (roof and wall profiles, accessories, safety products, gutters, installation, other). A buyer can pick one or several.</p>\n          <div class=\"ba wide\">\n            <figure><img src=\"/img/olly/before-form.jpg\" alt=\"Old OLLY quote form: dark, with first name, last name, email, city and service all required\" loading=\"lazy\"><figcaption>Before (current olly.ee): five required fields, a service picker and a file upload, all at once.</figcaption></figure>\n            <figure><img src=\"/img/olly/after-form.jpg\" alt=\"New OLLY quote form with three required fields\" loading=\"lazy\"><figcaption>After: three required fields, the rest optional.</figcaption></figure>\n          </div>\n          <p>Then the form asks one friendly question: <b>“Kas tead juba täpsemaid detaile?”</b> Two answers. <b>“Ei, vajan nõu”</b> closes it, and OLLY’s team helps choose. <b>“Jah, tean”</b> opens profile, coating, colour and roof area, each with a note that an approximate number is fine and that blank is fine too. Someone who knows their roof can give exact details; someone who doesn’t is not stopped.</p>\n          <figure class=\"case-vid\"><video src=\"/img/cs/olly-form.mp4\" poster=\"/img/cs/olly-form.jpg\" autoplay muted loop playsinline aria-label=\"Filling in the new OLLY quote form: choosing what you need, then profile, coating, colour and area\"></video><figcaption>The new form: pick what you need, then add details only if you know them.</figcaption></figure>\n          <ul>\n            <li><b>Product filled in:</b> the form already knows which profile you came from.</li>\n            <li><b>Inline errors:</b> the field itself says what is wrong, in plain words.</li>\n            <li><b>Phone beside it:</b> for buyers who would rather call, with working hours.</li>\n            <li><b>Phone-sized:</b> controls at least 44px tall.</li>\n          </ul>\n          <div class=\"figs\">\n            <figure class=\"\"><img src=\"/img/olly/mobile.jpg\" alt=\"OLLY on a phone: home, products and the quote form\" loading=\"lazy\"><figcaption>Phone: home, products, quote form.</figcaption></figure>\n          </div>\n          <p>The form is not connected to a server yet. That is part of what the developer does before launch.</p>\n        </div>"
-      },
-      {
-        "label": "Two directions",
-        "title": "Familiar or modular",
-        "html": "<div class=\"body\">\n          <p>In Figma I made two visual directions for the client. The first stays close to the current site, so returning customers recognise it. The second uses a modular block layout. In both, the dark tone stays, but in smaller areas instead of large pure-black blocks.</p>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/olly/fig-v1.jpg\" alt=\"Figma direction 1, top of the page\" loading=\"lazy\"><figcaption>Direction 1: close to the current site.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/olly/fig-v2.jpg\" alt=\"Figma direction 2, block layout\" loading=\"lazy\"><figcaption>Direction 2: block layout.</figcaption></figure>\n          </div>\n        </div>",
-        "more": false
-      },
-      {
-        "label": "With the client",
-        "title": "Showing, listening, changing, then building",
-        "more": false,
-        "html": "<div class=\"body\">\n          <p>The client was part of the work from the first meeting to the handover. I kept the loop short: show something, hear the reaction, change it.</p>\n          <ol>\n            <li><b>Wishes first.</b> We met and he told me what he wanted.</li>\n            <li><b>I visualised it.</b> The two Figma directions came from that meeting.</li>\n            <li><b>He changed his mind, and that was useful.</b> Seeing it, he realised he wanted something different. That is much cheaper to learn in Figma than in code.</li>\n            <li><b>Quick check, then build.</b> We did a short check of the new direction, and then I built the site.</li>\n            <li><b>Link, not screenshots.</b> I sent him the working site, and we went through the last fixes together.</li>\n            <li><b>Handover to a developer.</b> A developer now checks that my code holds together. They got the Figma file and the design system, and will connect the site up and secure it.</li>\n          </ol>\n        </div>"
-      },
-      {
-        "label": "Design system",
-        "title": "Tokens, components and a record of what changed",
-        "more": false,
-        "html": "<div class=\"body\">\n          <p>The system is documented so the team can build new pages without asking me. Principles: tokens first, a light page with dark as emphasis, one accent, one rounding scale, and content that never depends on motion.</p>\n          <ul>\n            <li><b>Colour:</b> one blue accent for actions and focus, a short ink-to-grey scale, green for the sub-brand and red only for validation.</li>\n            <li><b>Type:</b> Hanken Grotesk, 400, 500 and 600. A second font was dropped. Nothing under 16px.</li>\n            <li><b>Space and radius:</b> an 8px rhythm with a 4px half step, container 1240px, breakpoints 640 and 980px. A box inside a box takes the next radius size down.</li>\n            <li><b>Motion:</b> 0.15s for hover and press, 0.25s for menus, 0.7s for reveal. It gives feedback and orientation only, and is off for people who ask for reduced motion.</li>\n            <li><b>Icons:</b> Lucide, 2px stroke.</li>\n          </ul>\n          <figure class=\"wide\"><img src=\"/img/olly/ds-colour.jpg\" alt=\"OLLY colour tokens with hex values and usage\" loading=\"lazy\"><figcaption>Colour tokens, each with its job.</figcaption></figure>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/olly/ds-type.jpg\" alt=\"OLLY type scale in Hanken Grotesk with spacing steps\" loading=\"lazy\"><figcaption>Type scale and spacing.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/olly/ds-components.jpg\" alt=\"OLLY buttons, chips and input states, and the radius scale\" loading=\"lazy\"><figcaption>Buttons, chips, inputs and radius.</figcaption></figure>\n          </div>\n          <p>Also in the system: navigation pill and menu, photo link card, bento card, work pair, gallery, comparison dialog, FAQ, quote form, call-to-action band and footer, each with states and a changelog.</p>\n          <p><b>Accessibility target is WCAG 2.1 AA:</b> contrast of at least 4.5:1 on the documented pairs, a two-tone focus ring, skip link and landmarks, controls at least 44px tall, and pages that work without JavaScript animation.</p>\n        </div>"
-      },
-      {
-        "label": "Also",
-        "title": "Brand, process and what is next",
-        "more": false,
-        "html": "<div class=\"body\">\n          <p>Besides the site I made a Figma file with a brand book, email signature, Instagram and Facebook, Google Ads and campaign templates, and web views in desktop and mobile. I also edited the Estonian copy and added structured data, meta descriptions and alt text.</p>\n          <p>I directed the design and made the decisions, and used Claude Code as an AI partner for building, audits and documentation. Audits led to changes, which I checked again on the built pages.</p>\n          <p>The research was an expert review without live user data. Before launch: a usability test of the quote journey with five or six real buyers, the form connected to a server, analytics, and a screen reader pass.</p>\n        </div>"
-      }
-    ],
-    "next": {
       "slug": "sheldcube",
       "name": "sheldCUBE"
     }
@@ -256,50 +256,6 @@
         "title": "Templates for price sheets and social posts",
         "html": "<div class=\"body\">\n          <p>Logo rules and price sheets in Estonian and English on one template: price first, what’s included, dimensions and a direct line to the founder. The same look is set up as a Canva brand template set: a one-pager in English, portrait, landscape and story formats.</p>\n          <p>It reaches print too. When ELITE went on display at the Rocca al Mare centre, I made the sign next to it. Because the system already existed, it went very fast.</p>\n          <blockquote class=\"quote\">“I am very satisfied, I learned a lot myself, and the developer is happy to start implementing. I really liked your proposals.”<cite>Kristofer Paade, founder of sheldCUBE</cite></blockquote>\n        </div>\n        <figure class=\"wide zoom\"><img src=\"/img/sc/rocca-display.webp\" alt=\"ELITE shed on display at Rocca al Mare centre with the price sign beside it\" loading=\"lazy\"><figcaption>ELITE on display at Rocca al Mare, with the sign I made next to it.</figcaption></figure>\n        <figure class=\" wide\"><img src=\"/img/sc/price-sheets.jpg\" alt=\"sheldCUBE price sheets in Estonian and English\" loading=\"lazy\"><figcaption>Price sheets in two languages from one template.</figcaption></figure>\n        <figure class=\"wide zoom\"><img src=\"/img/sc/canva-templates.webp\" alt=\"SheldCUBE Brand Templates folder in Canva: Onepagers ENG, Portrait, Landscape, Story\" loading=\"lazy\"><figcaption>The Canva brand template set: one-pager (English), portrait, landscape and story.</figcaption></figure>",
         "more": false
-      }
-    ],
-    "next": {
-      "slug": "mta",
-      "name": "Tax and Customs Board"
-    }
-  },
-  {
-    "slug": "mta",
-    "name": "Tax and Customs Board",
-    "kind": "Internship · 2024",
-    "desc": "The mobile view of a customs duty calculator, designed inside a design system someone else built.",
-    "color": "#0b2540",
-    "ink": "#f4f4f2",
-    "sections": [
-      {
-        "label": "Overview",
-        "title": "Fixing MTA’s internal design documentation, and a calculator prototype that tested it.",
-        "html": "<p class=\"lead\">A summer internship in the development department of the Estonian Tax and Customs Board (MTA). My main task was to put MTA’s internal design documentation in order. Along the way I built a Figma prototype of the mobile view of the Customs Duty Calculator, inside the design system MTA already had.</p>\n\n<figure class=\"case-pic\"><img src=\"/img/mockups/web/mta.jpg\" alt=\"The Customs Duty Calculator mobile view prototype on a phone: country of origin, goods, price and currency fields\"></figure>\n\n<dl class=\"facts\"><div><dt>Organisation</dt><dd>MTA, development department</dd></div>\n        <div><dt>My role</dt><dd>Design intern</dd></div>\n        <div><dt>Worked with</dt><dd>Kalle Lasting, service owner and analyst-designer</dd></div>\n        <div><dt>Time</dt><dd>June – August 2024</dd></div><div><dt>Live</dt><dd><a href=\"https://avalik.emta.ee/tollimaksukalkulaator/\" target=\"_blank\" rel=\"noopener\">Customs duty calculator on emta.ee</a></dd></div></dl>\n<h2 class=\"how\">How I got there</h2><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>The desktop prototype was already with the developer, and MTA’s Figma style guide had no mobile components.</p></li><li><small>Finding</small><p>Mobile needed its own layout, built from MTA’s existing tokens and components, not from a new look.</p></li><li><small>Decision</small><p>Build the mobile view in one frame with auto layout, with components and their states, instead of a separate frame for each state.</p></li><li><small>Result</small><p>MTA’s first responsive prototype. MTA told me no partner development company had handed them a prototype where everything works and the variants are built in, and that they could now ask more of their partners.</p></li></ol>",
-        "more": false
-      },
-      {
-        "label": "The system",
-        "title": "Building with a system someone else made",
-        "html": "<div class=\"body\">\n          <p>I did not start from a blank file. The system was already there and other people owned it.</p>\n          <ul>\n            <li><b>Tokens in code:</b> MTA’s design tokens lived in the codebase, so what the live services looked like was defined there.</li>\n            <li><b>A Figma system by someone else:</b> the Figma library had been built by another designer, with its own structure and naming.</li>\n            <li><b>My part:</b> read both, design within them and keep what I made true to what is live.</li>\n          </ul>\n          <p>A lot of design work is joining a system that already exists. I can build with systems other people made, not only my own.</p>\n        </div>",
-        "more": false
-      },
-      {
-        "label": "The prototype",
-        "title": "Calculator: mobile view",
-        "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a Figma prototype of the mobile view of the Customs Duty Calculator. The desktop prototype was already with the developer; mine was the reference for the mobile layout. The mobile prototype took me two working days.</p>\n          <p>MTA’s Figma style guide had no mobile components, so I built the view in one frame from components with their states, using auto layout, instead of a separate frame for each state.</p>\n          <figure class=\"case-vid phone\"><video src=\"/img/mta-calculator.mp4\" poster=\"/img/mta-calculator.jpg\" autoplay muted loop playsinline controls preload=\"metadata\" aria-label=\"The calculator prototype in use: choosing a country, entering the price and currency, then calculating duty, VAT and the total\"></video><figcaption>The prototype in use: country, price and currency in, then duty, VAT and the total.</figcaption></figure>\n        </div>",
-        "more": false
-      },
-      {
-        "label": "Main task",
-        "title": "Putting the internal documentation in order",
-        "html": "<div class=\"body\">\n          <p>MTA’s teams look up the style guide and its elements in an internal Confluence space. My assignment was to bring it up to date: work out who uses what and why, and fix the files that had gone stale.</p>\n          <p><b>What was wrong:</b> an unstructured menu, empty pages, hard words for anyone outside the field, tabs only one person needed, outdated information, and the same information under different tabs.</p>\n          <ul>\n            <li><b>Who uses what, and why:</b> I looked at how the teams actually use the guide, so I knew which pages mattered.</li>\n            <li><b>Page tree and tree testing:</b> I mapped the pages to understand the pathways, then tree-tested the structure with different users.</li>\n            <li><b>Checked against the live services:</b> I went through the examples one by one and found many outdated ones. On the mobile view page I replaced them after checking each with the browser inspector.</li>\n            <li><b>Written for an outsider:</b> I read everything as someone new to the field, then checked it again with other kinds of users. Every page now has up-to-date content.</li>\n            <li><b>Menu:</b> I reorganised the space and, with Kalle Lasting, its navigation menu.</li>\n          </ul>\n          <p>Building the calculator in Figma fed back into this. It showed me what the documentation should say, and why some elements throw errors when they break onto a new line on a small screen.</p>\n        </div>\n        <div class=\"figs two wide\">\n          <figure class=\"\"><img src=\"/img/cs/mta-tree.jpg\" alt=\"Confluence page tree of the service design space\" loading=\"lazy\"><figcaption>The page tree, reorganised.</figcaption></figure>\n          <figure class=\"\"><img src=\"/img/cs/mta-guide.jpg\" alt=\"Desktop and mobile examples for header, footer and form button, and an inspector tutorial\" loading=\"lazy\"><figcaption>From the mobile view page: desktop vs mobile examples and how to check them with the inspector.</figcaption></figure>\n        </div>",
-        "more": false
-      },
-      {
-        "label": "Recommendations",
-        "title": "What the people I worked with said",
-        "more": false,
-        "html": "<div class=\"body\">\n          <p>Two people from MTA wrote me LinkedIn recommendations after the summer. They are in Estonian, with my translation under each.</p>\n          <blockquote class=\"quote\">“Tema oskused Figmas on kõrgel tasemel. Koostöö temaga sujus meeldivalt.”<cite>Kalle Lasting, Strategic Service Designer, LinkedIn, 2 September 2024</cite></blockquote>\n          <p>Translation: “His skills in Figma are at a high level. Working with him went smoothly.”</p>\n          <blockquote class=\"quote\">“Kairiin sai suurepäraselt hakkama kõigi talle antud ülesannetega, tema pühendumus ja kiire õppimisvõime jätsid meile hea mulje.”<cite>Alvar Pihlapuu, IT and Data Governance, LinkedIn, 28 August 2024</cite></blockquote>\n          <p>Translation: “Kairiin coped excellently with every task given to her. Her dedication and fast learning left a good impression on us.”</p>\n        </div>"
       }
     ],
     "next": {
@@ -354,6 +310,50 @@
         "label": "Result",
         "title": "What happened at the exhibition",
         "html": "<div class=\"body\">\n          <p>In the end I got real plants, not fake ones, and the space was very popular. People came in to sit and chill among the ferns, and the room did what I had hoped it would: it made them slow down.</p>\n          <p>The interaction itself did not make it. As hardware tends to, it let me down: one component burned out, and by the time the exhibition opened the plant no longer answered. So what visitors got was the space. The sound I designed can still be tried in the browser sketch above.</p>\n        </div>"
+      }
+    ],
+    "next": {
+      "slug": "mta",
+      "name": "Tax and Customs Board"
+    }
+  },
+  {
+    "slug": "mta",
+    "name": "Tax and Customs Board",
+    "kind": "Internship · 2024",
+    "desc": "The mobile view of a customs duty calculator, designed inside a design system someone else built.",
+    "color": "#0b2540",
+    "ink": "#f4f4f2",
+    "sections": [
+      {
+        "label": "Overview",
+        "title": "Fixing MTA’s internal design documentation, and a calculator prototype that tested it.",
+        "html": "<p class=\"lead\">A summer internship in the development department of the Estonian Tax and Customs Board (MTA). My main task was to put MTA’s internal design documentation in order. Along the way I built a Figma prototype of the mobile view of the Customs Duty Calculator, inside the design system MTA already had.</p>\n\n<figure class=\"case-pic\"><img src=\"/img/mockups/web/mta.jpg\" alt=\"The Customs Duty Calculator mobile view prototype on a phone: country of origin, goods, price and currency fields\"></figure>\n\n<dl class=\"facts\"><div><dt>Organisation</dt><dd>MTA, development department</dd></div>\n        <div><dt>My role</dt><dd>Design intern</dd></div>\n        <div><dt>Worked with</dt><dd>Kalle Lasting, service owner and analyst-designer</dd></div>\n        <div><dt>Time</dt><dd>June – August 2024</dd></div><div><dt>Live</dt><dd><a href=\"https://avalik.emta.ee/tollimaksukalkulaator/\" target=\"_blank\" rel=\"noopener\">Customs duty calculator on emta.ee</a></dd></div></dl>\n<h2 class=\"how\">How I got there</h2><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>The desktop prototype was already with the developer, and MTA’s Figma style guide had no mobile components.</p></li><li><small>Finding</small><p>Mobile needed its own layout, built from MTA’s existing tokens and components, not from a new look.</p></li><li><small>Decision</small><p>Build the mobile view in one frame with auto layout, with components and their states, instead of a separate frame for each state.</p></li><li><small>Result</small><p>MTA’s first responsive prototype. MTA told me no partner development company had handed them a prototype where everything works and the variants are built in, and that they could now ask more of their partners.</p></li></ol>",
+        "more": false
+      },
+      {
+        "label": "The system",
+        "title": "Building with a system someone else made",
+        "html": "<div class=\"body\">\n          <p>I did not start from a blank file. The system was already there and other people owned it.</p>\n          <ul>\n            <li><b>Tokens in code:</b> MTA’s design tokens lived in the codebase, so what the live services looked like was defined there.</li>\n            <li><b>A Figma system by someone else:</b> the Figma library had been built by another designer, with its own structure and naming.</li>\n            <li><b>My part:</b> read both, design within them and keep what I made true to what is live.</li>\n          </ul>\n          <p>A lot of design work is joining a system that already exists. I can build with systems other people made, not only my own.</p>\n        </div>",
+        "more": false
+      },
+      {
+        "label": "The prototype",
+        "title": "Calculator: mobile view",
+        "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a Figma prototype of the mobile view of the Customs Duty Calculator. The desktop prototype was already with the developer; mine was the reference for the mobile layout. The mobile prototype took me two working days.</p>\n          <p>MTA’s Figma style guide had no mobile components, so I built the view in one frame from components with their states, using auto layout, instead of a separate frame for each state.</p>\n          <figure class=\"case-vid phone\"><video src=\"/img/mta-calculator.mp4\" poster=\"/img/mta-calculator.jpg\" autoplay muted loop playsinline controls preload=\"metadata\" aria-label=\"The calculator prototype in use: choosing a country, entering the price and currency, then calculating duty, VAT and the total\"></video><figcaption>The prototype in use: country, price and currency in, then duty, VAT and the total.</figcaption></figure>\n        </div>",
+        "more": false
+      },
+      {
+        "label": "Main task",
+        "title": "Putting the internal documentation in order",
+        "html": "<div class=\"body\">\n          <p>MTA’s teams look up the style guide and its elements in an internal Confluence space. My assignment was to bring it up to date: work out who uses what and why, and fix the files that had gone stale.</p>\n          <p><b>What was wrong:</b> an unstructured menu, empty pages, hard words for anyone outside the field, tabs only one person needed, outdated information, and the same information under different tabs.</p>\n          <ul>\n            <li><b>Who uses what, and why:</b> I looked at how the teams actually use the guide, so I knew which pages mattered.</li>\n            <li><b>Page tree and tree testing:</b> I mapped the pages to understand the pathways, then tree-tested the structure with different users.</li>\n            <li><b>Checked against the live services:</b> I went through the examples one by one and found many outdated ones. On the mobile view page I replaced them after checking each with the browser inspector.</li>\n            <li><b>Written for an outsider:</b> I read everything as someone new to the field, then checked it again with other kinds of users. Every page now has up-to-date content.</li>\n            <li><b>Menu:</b> I reorganised the space and, with Kalle Lasting, its navigation menu.</li>\n          </ul>\n          <p>Building the calculator in Figma fed back into this. It showed me what the documentation should say, and why some elements throw errors when they break onto a new line on a small screen.</p>\n        </div>\n        <div class=\"figs two wide\">\n          <figure class=\"\"><img src=\"/img/cs/mta-tree.jpg\" alt=\"Confluence page tree of the service design space\" loading=\"lazy\"><figcaption>The page tree, reorganised.</figcaption></figure>\n          <figure class=\"\"><img src=\"/img/cs/mta-guide.jpg\" alt=\"Desktop and mobile examples for header, footer and form button, and an inspector tutorial\" loading=\"lazy\"><figcaption>From the mobile view page: desktop vs mobile examples and how to check them with the inspector.</figcaption></figure>\n        </div>",
+        "more": false
+      },
+      {
+        "label": "Recommendations",
+        "title": "What the people I worked with said",
+        "more": false,
+        "html": "<div class=\"body\">\n          <p>Two people from MTA wrote me LinkedIn recommendations after the summer. They are in Estonian, with my translation under each.</p>\n          <blockquote class=\"quote\">“Tema oskused Figmas on kõrgel tasemel. Koostöö temaga sujus meeldivalt.”<cite>Kalle Lasting, Strategic Service Designer, LinkedIn, 2 September 2024</cite></blockquote>\n          <p>Translation: “His skills in Figma are at a high level. Working with him went smoothly.”</p>\n          <blockquote class=\"quote\">“Kairiin sai suurepäraselt hakkama kõigi talle antud ülesannetega, tema pühendumus ja kiire õppimisvõime jätsid meile hea mulje.”<cite>Alvar Pihlapuu, IT and Data Governance, LinkedIn, 28 August 2024</cite></blockquote>\n          <p>Translation: “Kairiin coped excellently with every task given to her. Her dedication and fast learning left a good impression on us.”</p>\n        </div>"
       }
     ],
     "next": {
