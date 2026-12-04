@@ -23,14 +23,19 @@
 .case-body img, .case-body video { width: 100%; height: auto; background: var(--paper-alt); }
 .case-body figcaption { color: var(--ink-soft); margin-top: 10px; }
 .case-body .case-pic img { max-height: 80vh; object-fit: contain; }
-.case-body .case-pic img[src*="/mockups/"] { max-height: none; } /* 16:10 mockup renders show in full */
 .case-body .wide { max-width: 100%; }
 .case-body .figs, .case-body .ba { display: grid; gap: var(--gap); }
 .case-body .figs.two, .case-body .ba { grid-template-columns: repeat(2, 1fr); align-items: start; }
 .case-body .figs.three { grid-template-columns: repeat(3, 1fr); }
 .case-body .figs.phones img { background: none; }
-.case-body .quote { margin: 0; font-size: var(--fs-statement); font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; max-width: 28ch; }
-.case-body .quote cite { display: block; margin-top: 12px; font-style: normal; font-weight: 400; color: var(--ink-soft); }
+/* tall images and videos: never taller than the viewport, so a whole picture is visible without scrolling */
+.case-body img, .case-body video { width: auto; max-width: 100%; max-height: min(82vh, 760px); display: block; }
+.case-body .quote { margin: 16px 0; padding-left: clamp(20px, 2.5vw, 36px); border-left: 3px solid var(--ink); font-size: var(--fs-statement); font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; max-width: 28ch; }
+.case-body .quote cite { display: block; margin-top: 16px; font-size: var(--fs-body); font-style: normal; font-weight: 400; letter-spacing: 0; color: var(--ink-soft); }
+/* a row of pictures at one shared height, left-aligned, captions underneath */
+.case-body .figs.row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--gap); margin-top: 16px; }
+.case-body .figs.row figure { flex: 0 1 auto; min-width: 0; }
+.case-body .figs.row img, .case-body .figs.row video { width: auto; height: min(62vh, 540px); max-width: 100%; margin-inline: 0; }
 .case-body blockquote { margin: 0; }
 .case-body .outcome { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
 .case-body .outcome > div { border-top: 1px solid var(--ink); padding-top: 16px; }
@@ -58,6 +63,7 @@
   .case-body .outcome { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
+  .case-body .figs.row img, .case-body .figs.row video { height: auto; max-height: min(82vh, 560px); }
   .case-body .figs.two, .case-body .ba, .case-body .figs.three, .case-body .facts, .case-body .trace, .more-grid { grid-template-columns: 1fr; }
 }
 

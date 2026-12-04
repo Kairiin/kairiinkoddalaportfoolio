@@ -163,6 +163,46 @@
     "tag": "Print"
   },
   {
+    "type": "image",
+    "src": "/img/other/memories-postcard.webp",
+    "w": 1600,
+    "h": 907,
+    "title": "Map of memories",
+    "meta": "FBAUP Project 3 · interactive postcard",
+    "alt": "Hand-drawn map postcard of South Estonia and its blank back side on a wooden table",
+    "tag": "Print"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/memories-report.webp",
+    "w": 1400,
+    "h": 1328,
+    "title": "Map of memories: project report",
+    "meta": "Faculty of Fine Arts, University of Porto",
+    "alt": "Cover of the Map of memories report: white handwritten title on red with a line map of South Estonia",
+    "tag": "Editorial"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/memories-colour.webp",
+    "w": 1500,
+    "h": 987,
+    "title": "Colour it in",
+    "meta": "Postcard with watercolour and brush",
+    "alt": "The map postcard with places coloured in green watercolour, next to a paintbrush",
+    "tag": "Illustration"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/memories-zine.webp",
+    "w": 1012,
+    "h": 767,
+    "title": "Kakusoo õuemaja zine",
+    "meta": "Local tips and stories, companion to the postcard",
+    "alt": "Cover of the Kakusoo õuemaja zine with the hand-drawn map of South Estonia",
+    "tag": "Editorial"
+  },
+  {
     "type": "video",
     "src": "/img/other/figure.mp4",
     "w": 3480,
