@@ -21,7 +21,7 @@
       },
       {
         "label": "Research",
-        "title": "Into the evacuation hall",
+        "title": "Into the evacuation hall: 10 interviews",
         "html": "<div class=\"body\">\n          <ul>\n            <li><b>Desktop research:</b> statistics, similar preparedness services and the app’s current UX.</li>\n            <li><b>Who to talk to:</b> the statistics pointed to young adults living alone in cities as the least prepared group.</li>\n            <li><b>10 semi-structured interviews</b> with that group.</li>\n            <li><b>A crisis training:</b> we took part in an exercise ourselves to see what people need when it happens. I kept a journal of the questions I had: where do we sleep, can we bring a knife, when do we eat, how do I reach my family.</li>\n          </ul>\n          <p>Two findings shaped everything after. Young adults don’t know what they would need. And knowing more doesn’t make them prepare: people with good knowledge didn’t act either.</p>\n        </div>\n        <figure class=\" wide\"><img src=\"/img/cs/ov-drill.webp\" alt=\"Photos from the crisis training: sleeping mats in a sports hall, emergency supplies on a table, a field meal, and a phone journal of questions\" loading=\"lazy\"><figcaption>From the crisis training: sleeping mats, supplies, a field meal and my question journal.</figcaption></figure>",
         "more": false
       },
@@ -51,7 +51,7 @@
       },
       {
         "label": "My mistake",
-        "title": "The trash bag question",
+        "title": "My mistake: I removed the explanations",
         "html": "<div class=\"body\">\n          <p>I assumed people under stress want a bare checklist, so I removed the explanations to keep the screens clean. In a test, a participant stopped at one item:</p>\n          <blockquote class=\"quote\">“Why do I need a trash bag? I’m not sorting recycling if there’s an active war.”<cite>Participant, usability test</cite></blockquote>\n          <p>So every item now says why it is there: a trash bag also works as a raincoat or a ground barrier.</p>\n          <div class=\"figs two\">\n            <figure class=\"\"><img src=\"/img/cs/ov-trashbag.webp\" alt=\"Trash bag item explaining its uses\" loading=\"lazy\"><figcaption>The item now explains its use.</figcaption></figure>\n            <figure class=\"\"><img src=\"/img/cs/ov-test.jpg\" alt=\"A participant testing the prototype on a phone\" loading=\"lazy\"><figcaption>Testing the prototype.</figcaption></figure>\n          </div>\n        </div>",
         "more": false
       }
@@ -158,7 +158,7 @@
   {
     "slug": "sheldcube",
     "name": "sheldCUBE",
-    "kind": "UX auditing and design system · 2026",
+    "kind": "UX audit and design system · 2026",
     "desc": "An audit, a design system and a handoff the team now builds on.",
     "color": "#c9dcc0",
     "ink": "#171614",
@@ -189,7 +189,7 @@
       },
       {
         "label": "Brand",
-        "title": "Templates the founder runs himself",
+        "title": "Templates the founder fills in himself",
         "html": "<div class=\"body\">\n          <p>Logo rules and price sheets in Estonian and English on one template: price first, what’s included, dimensions and a direct line to the founder. Email signatures and Canva templates match it, so he makes his own posts and sheets.</p>\n          <blockquote class=\"quote\">“I am very satisfied, I learned a lot myself, and the developer is happy to start implementing. I really liked your proposals.”<cite>Kristofer Paade, founder of sheldCUBE</cite></blockquote>\n        </div>\n        <figure class=\" wide\"><img src=\"/img/mockups/web/sheldcube-social.jpg\" alt=\"sheldCUBE social media post templates in green, dark and light\" loading=\"lazy\"><figcaption>Social post templates the founder fills in himself.</figcaption></figure>\n        <figure class=\" wide\"><img src=\"/img/sc/price-sheets.jpg\" alt=\"sheldCUBE price sheets in Estonian and English\" loading=\"lazy\"><figcaption>Price sheets in two languages from one template.</figcaption></figure>",
         "more": false
       }
@@ -239,7 +239,7 @@
       },
       {
         "label": "Side task",
-        "title": "Calculator mobile view",
+        "title": "Calculator: mobile view",
         "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a Figma prototype of the mobile view of the Customs Duty Calculator. The desktop prototype was already with the developer; mine was a reference for the mobile layout.</p>\n          <p>MTA’s Figma style guide had no mobile components, so I built it in one frame from components with their states, instead of a separate frame for each state.</p>\n          <figure class=\"\"><img src=\"/img/mta.jpg\" alt=\"Customs Duty Calculator mobile view prototype\" loading=\"lazy\"><figcaption>The mobile view prototype.</figcaption></figure>\n        </div>",
         "more": false
       }
