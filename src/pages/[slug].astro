@@ -1,5 +1,6 @@
 ---
 import { url, rebase } from '../lib/url';
+import { withDims } from '../lib/dims';
 import Base from '../layouts/Base.astro';
 import projects from '../data/projects.json';
 import '../styles/case.css';
@@ -10,9 +11,25 @@ export function getStaticPaths() {
 const { project } = Astro.props;
 const first = project.sections[0];
 const rest = project.sections.slice(1);
+const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const ids = rest.map((s, i) => slugify(s.label || s.title || `part-${i + 1}`) || `part-${i + 1}`);
+const introHtml = first ? await withDims(rebase(first.html)) : '';
+const restHtml = await Promise.all(rest.map((s) => withDims(rebase(s.html))));
+const siteUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.pathname;
+const ogImage = `/img/og/${project.slug}.jpg`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CreativeWork',
+  name: project.name,
+  description: project.desc,
+  url: siteUrl,
+  image: Astro.site ? new URL(ogImage, Astro.site).href : ogImage,
+  author: { '@type': 'Person', name: 'Kairiin Koddala', jobTitle: 'UX/UI designer', address: { '@type': 'PostalAddress', addressLocality: 'Tallinn', addressCountry: 'EE' } },
+  genre: project.kind,
+};
 ---
 
-<Base title={`${project.name} — Kairiin Koddala`} description={project.desc}>
+<Base title={`${project.name} — Kairiin Koddala`} description={project.desc} ogImage={ogImage} jsonLd={jsonLd}>
   <main id="main" class="case" style={`--case:${project.color || 'var(--paper)'};--case-ink:${project.ink || 'var(--ink)'}`}>
     <header class="case-hero">
       <div class="wrap">
@@ -25,16 +42,22 @@ const rest = project.sections.slice(1);
 
     {first && (
       <section class="wrap case-intro">
-        <div class="case-body" set:html={rebase(first.html)} />
+        <div class="case-body" set:html={introHtml} />
       </section>
     )}
 
-    {rest.map((s) => (
-      <section class="wrap case-sec">
+    {rest.length >= 6 && (
+      <nav class="wrap case-toc" aria-label="On this page">
+        {rest.map((s, i) => <a href={`#${ids[i]}`}>{s.label || s.title}</a>)}
+      </nav>
+    )}
+
+    {rest.map((s, i) => (
+      <section class="wrap case-sec" id={ids[i]}>
         <div class="case-main">
           {s.title && <h2>{s.title}</h2>}
           {s.label && <p class="case-label">{s.label}</p>}
-          <div class:list={['case-body', { 'more-grid': s.more }]} set:html={rebase(s.html)} />
+          <div class:list={['case-body', { 'more-grid': s.more }]} set:html={restHtml[i]} />
         </div>
       </section>
     ))}

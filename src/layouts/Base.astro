@@ -1,10 +1,13 @@
 ---
 import { url } from '../lib/url';
+import '@fontsource-variable/inter-tight';
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 
-const { title, description, ogImage, home } = Astro.props;
+const { title, description, ogImage = '/img/og/home.jpg', jsonLd, home } = Astro.props;
+const ogUrl = Astro.site ? new URL(ogImage, Astro.site).href : ogImage;
+const ld = jsonLd ? [].concat(jsonLd) : [];
 
 const canonical = Astro.site
   ? new URL(Astro.url.pathname, Astro.site).href
@@ -27,8 +30,14 @@ const canonical = Astro.site
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    {ogImage && <meta property="og:image" content={new URL(ogImage, Astro.site).href} />}
-    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta property="og:image" content={ogUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogUrl} />
+    {ld.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
 
     <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
     <link rel="sitemap" href={url('/sitemap-index.xml')} />
@@ -46,12 +55,6 @@ const canonical = Astro.site
         }
       })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
   </head>
 
   <body>

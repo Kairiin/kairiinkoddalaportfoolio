@@ -1,17 +1,18 @@
 ---
 import { url } from '../lib/url';
+import { size } from '../lib/dims';
 import Base from '../layouts/Base.astro';
 import projectData from '../data/projects.json';
 import '../styles/home.css';
 
 // Card media: 16:10 mockup renders (tools/mockups). Add a `video` path to make a card autoplay a clip.
 const media = {
-  'ole-valmis': { img: '/img/mockups/web/ole-valmis.jpg' },
-  transparent: { img: '/img/mockups/web/transparent.jpg' },
-  olly: { img: '/img/mockups/web/olly.jpg' },
-  sheldcube: { img: '/img/mockups/web/sheldcube.jpg' },
-  mta: { img: '/img/mockups/web/mta.jpg' },
-  mullast: { img: '/img/mockups/web/mullast.jpg' },
+  'ole-valmis': { img: '/img/mockups/web/ole-valmis.webp' },
+  transparent: { img: '/img/mockups/web/transparent.webp' },
+  olly: { img: '/img/mockups/web/olly.webp' },
+  sheldcube: { img: '/img/mockups/web/sheldcube.webp' },
+  mta: { img: '/img/mockups/web/mta.webp' },
+  mullast: { img: '/img/mockups/web/mullast.webp' },
 };
 const tagsBySlug = {
   'ole-valmis': ['UX research', 'UI design'],
@@ -23,6 +24,12 @@ const tagsBySlug = {
 };
 const projects = projectData.map((p) => ({ tags: tagsBySlug[p.slug] ?? [], href: url(`/${p.slug}`), name: p.name, meta: p.kind, img: url(media[p.slug].img), video: media[p.slug].video ? url(media[p.slug].video) : undefined }));
 
+for (const p of projects) {
+  const slug = p.href.split('/').filter(Boolean).pop();
+  const d = await size(media[slug].img);
+  p.w = d?.w; p.h = d?.h;
+}
+
 const specialties = [
   { title: 'UX research', text: 'Interviews, usability testing and the synthesis after.' },
   { title: 'UI & interaction', text: 'Screens and prototypes made to be used.' },
@@ -30,13 +37,29 @@ const specialties = [
   { title: 'Workflow & information design', text: 'Complex processes, rules and content made easy to follow.' },
   { title: 'AI-assisted flow', text: 'Faster process, human decisions.' },
 ];
+const origin = Astro.site ? Astro.site.href.replace(/\/$/, '') : '';
+const personLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Kairiin Koddala',
+  jobTitle: 'UX/UI designer',
+  description: 'UX/UI designer in Tallinn, Estonia: UX research, interface and interaction design, and design systems handed over to developers.',
+  url: origin + url('/'),
+  image: origin + url('/img/kairiin.webp'),
+  address: { '@type': 'PostalAddress', addressLocality: 'Tallinn', addressCountry: 'EE' },
+  knowsAbout: ['UX research', 'UI design', 'Interaction design', 'Design systems', 'Usability testing', 'Service design'],
+  sameAs: ['https://www.linkedin.com/in/kairiin-koddala-7a9132258/'],
+};
+const siteLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'KAIRIIN', url: origin + url('/'), inLanguage: 'en' };
 const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
 ---
 
 <Base
   home
   title="Kairiin Koddala, UX/UI designer, Tallinn"
-  description="Kairiin Koddala is a UX/UI designer in Tallinn: research, interaction and interface design."
+  description="Kairiin Koddala is a UX/UI designer in Tallinn. UX research, interface and interaction design, and design systems handed over to developers. Selected work for MTA, OLLY, sheldCUBE and more."
+  ogImage="/img/og/home.jpg"
+  jsonLd={[personLd, siteLd]}
 >
   <div class="intro-overlay" id="introOverlay" aria-hidden="true"><span id="introWord"></span></div>
   <main id="main">
@@ -62,7 +85,7 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
         </div>
       </div>
       <a class="home-banner" href={hero.href} aria-label={`${hero.name}: ${hero.meta}`}>
-        <img src={hero.img} alt={`${hero.name}, ${hero.meta}`} />
+        <img src={hero.img} alt={`${hero.name}, ${hero.meta}`} width={hero.w} height={hero.h} />
       </a>
     </section>
 
@@ -100,7 +123,7 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
             <div class="media">
               {p.video
                 ? <video src={p.video} poster={p.img} autoplay muted loop playsinline></video>
-                : <img src={p.img} alt={p.name} loading="lazy" />}
+                : <img src={p.img} alt={p.name} width={p.w} height={p.h} loading="lazy" />}
               <ul class="tags" aria-label="Type of work">{p.tags.map((t) => <li>{t}</li>)}</ul>
             </div>
             <div class="work-info">

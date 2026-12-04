@@ -14,7 +14,7 @@
   --accent: #3b2cff;
   --lilac: #b9a7ff;
 
-  --font: 'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font: 'Inter Tight Variable', 'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 
   /* Five sizes: display, heading, statement, lead, body */
   --fs-display: clamp(2.8rem, 9.6vw, 9.6rem);
@@ -98,10 +98,10 @@ a { color: inherit; text-decoration: none; }
 /* ---------- Header: a plain bar ---------- */
 .site-header { position: fixed; inset: 0 0 auto 0; z-index: 50; background: var(--paper); color: var(--ink); }
 .site-header-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--gap); padding-block: 16px; }
-.site-mark { font-weight: 600; letter-spacing: -0.03em; font-size: var(--fs-lead); }
+.site-mark { padding-block: 5px; margin-block: -5px; font-weight: 600; letter-spacing: -0.03em; font-size: var(--fs-lead); }
 .site-mark sup { font-size: 0.55em; }
 .site-nav { display: flex; gap: clamp(16px, 3vw, 40px); }
-.site-nav a { transition: color var(--dur-fast); }
+.site-nav a { transition: color var(--dur-fast); padding-block: 9px; margin-block: -9px; } /* 44px hit area, same look */
 .site-nav a:hover, .site-nav a:focus-visible { color: var(--accent); }
 .site-meta { display: flex; gap: 8px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .nav-toggle { display: none; background: none; border: 0; color: inherit; font: inherit; font-weight: 500; min-height: 44px; padding: 0 4px; cursor: pointer; }
@@ -118,7 +118,7 @@ a { color: inherit; text-decoration: none; }
 .closing { background: var(--ink); color: var(--paper); padding-block: clamp(96px, 12vw, 200px) 32px; }
 .closing-title { font-size: var(--fs-xl); letter-spacing: -0.06em; line-height: 0.88; margin-bottom: 48px; }
 .closing-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: clamp(80px, 10vw, 160px); color: var(--muted); }
-.closing-row a { transition: color var(--dur-fast); }
+.closing-row a { transition: color var(--dur-fast); padding-block: 9px; margin-block: -9px; }
 .closing-row a:hover, .closing-row a:focus-visible, .closing-row .px-toggle:hover, .closing-row .px-toggle:focus-visible { color: var(--paper); }
 
 /* ---------- Media + case studies ---------- */
