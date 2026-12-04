@@ -71,7 +71,10 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
     <section id="work" class="section" data-view="carousel">
       <div class="wrap">
         <div class="section-head">
-          <h2 class="reveal">Work</h2>
+          <div class="work-head">
+            <h2 class="reveal">Work</h2>
+            <p class="work-sub reveal" style="--d:40ms">What’s behind the pixels</p>
+          </div>
           <a class="other-link reveal" style="--d:40ms" href={url('/other-work')}>Other work, photos and animations →</a>
           <div class="view-toggle reveal" style="--d:80ms" role="group" aria-label="Work view">
             <button type="button" data-set="carousel" aria-pressed="true">Carousel</button>

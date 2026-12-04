@@ -120,3 +120,6 @@
 
 .other-link { margin-left: auto; font-weight: 500; min-height: 44px; display: inline-flex; align-items: center; transition: color var(--dur-fast); }
 .other-link:hover, .other-link:focus-visible { color: var(--accent); }
+
+.work-head { display: grid; gap: 6px; }
+.work-sub { font-size: var(--fs-lead); font-weight: 500; letter-spacing: -0.02em; color: var(--ink-soft); }

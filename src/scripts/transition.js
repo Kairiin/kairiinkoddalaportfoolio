@@ -9,7 +9,7 @@ const build = () => {
   cover = document.createElement('div');
   cover.className = 'px-cover';
   document.body.appendChild(cover);
-  const cols = window.innerWidth < 760 ? 10 : 20;
+  const cols = window.innerWidth < 760 ? 22 : 48;
   const size = window.innerWidth / cols;
   const rows = Math.ceil(window.innerHeight / size);
   cover.style.setProperty('--cols', cols);
