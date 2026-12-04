@@ -6,7 +6,7 @@
 .case-hook { font-size: var(--fs-lead); line-height: 1.25; max-width: 34ch; margin-top: 16px; font-weight: 500; letter-spacing: -0.02em; }
 .case-intro { padding-block: clamp(40px, 5vw, 80px); }
 .case-sec { display: grid; grid-template-columns: 1fr; gap: 20px var(--gap); padding-block: clamp(64px, 8vw, 130px); }
-.case-main h2 { font-size: var(--fs-heading); letter-spacing: -0.045em; margin-bottom: 16px; max-width: 18ch; }
+.case-main h2 { font-size: var(--fs-section); letter-spacing: -0.04em; line-height: 1.04; margin-bottom: 16px; max-width: 22ch; text-wrap: balance; }
 .case-main .case-label { margin-bottom: 32px; }
 .case-label { font-weight: 500; color: var(--ink-soft); font-size: var(--fs-lead); line-height: 1.3; max-width: 40ch; }
 @keyframes rise { from { opacity: 0; transform: translateY(32px); } }
@@ -21,7 +21,7 @@
 .case-body h3 { font-size: var(--fs-statement); letter-spacing: -0.02em; }
 .case-body figure { margin: 0; }
 .case-body img, .case-body video { width: 100%; height: auto; background: var(--paper-alt); }
-.case-body figcaption { color: var(--ink-soft); margin-top: 10px; }
+.case-body figcaption { color: var(--ink-soft); margin-top: 10px; font-size: var(--fs-small); line-height: 1.4; max-width: 70ch; }
 .case-body .case-pic img { max-height: 80vh; object-fit: contain; }
 .case-body .wide { max-width: 100%; }
 .case-body .figs, .case-body .ba { display: grid; gap: var(--gap); }
@@ -44,7 +44,7 @@
 .case-body .facts { margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
 .case-body .facts div { border-top: 1px solid var(--ink); padding-top: 14px; }
 .case-body .facts dd { margin: 0; }
-.case-body .how { font-size: var(--fs-heading); margin-top: clamp(32px, 5vw, 80px); }
+.case-body .how { font-size: var(--fs-section); line-height: 1.04; margin-top: clamp(32px, 5vw, 80px); }
 .case-body .trace { list-style: none; padding: 0; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
 .case-body .trace li { border-top: 1px solid var(--ink); padding-top: 14px; }
 .case-body .trace small { display: block; }
@@ -114,3 +114,7 @@
 .case-body .rec-tr { margin-top: 14px; color: var(--ink-soft); line-height: 1.45; }
 .case-body .rec-tr small { display: block; margin-bottom: 2px; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); opacity: .7; }
 .case-body .rec-by { margin-top: 12px; font-size: var(--fs-small); color: var(--ink-soft); }
+
+/* Text blocks: a list or paragraph that follows another gets breathing room (they were stacking with no gap) */
+.case-body .body > * + * { margin-top: 1em; }
+.case-body .body > ul + p, .case-body .body > ol + p { margin-top: 1.25em; }
