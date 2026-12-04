@@ -3,7 +3,7 @@
 .board { columns: 3 260px; column-gap: var(--gap); list-style: none; padding: 0; margin: 0; }
 .tile { break-inside: avoid; margin-bottom: var(--gap); }
 .tile figure { margin: 0; display: grid; gap: 10px; }
-.tile img, .tile video { width: 100%; height: auto; display: block; border-radius: var(--radius-s); background: transparent; }
+.tile img, .tile video { width: auto; max-width: 100%; max-height: min(82vh, 760px); margin-inline: auto; height: auto; display: block; border-radius: var(--radius-s); background: transparent; }
 .tile figcaption { display: grid; gap: 2px; font-size: var(--fs-body); }
 .tile figcaption b { font-weight: 600; letter-spacing: -0.02em; }
 .tile figcaption span { color: var(--ink-soft); }
