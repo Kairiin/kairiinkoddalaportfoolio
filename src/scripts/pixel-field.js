@@ -49,6 +49,7 @@ if (!reduce.matches && fine.matches) {
 
   addEventListener('pointermove', (e) => {
     if (!on || e.pointerType === 'touch') return;
+    if (e.target.closest && e.target.closest('[data-no-pixels]')) return;
     const cx = Math.floor(e.clientX / size), cy = Math.floor(e.clientY / size);
     for (let dy = -3; dy <= 3; dy++) for (let dx = -3; dx <= 3; dx++) {
       const x = cx + dx, y = cy + dy;
