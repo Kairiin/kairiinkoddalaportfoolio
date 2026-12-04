@@ -222,7 +222,7 @@
    {
     "label": "What I did",
     "title": "Designing it myself, inside their system",
-    "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a working Figma prototype of the mobile view. The desktop prototype was already with the developer; mine was a reference for the mobile layout.</p>\n          <p>I learned the design system’s rules quickly while designing the UI. Since it had no mobile components, I built the view in one frame from components with their states, instead of a separate frame for each state.</p>\n          <figure class=\"\"><img src=\"/img/mta.jpg\" alt=\"Customs Duty Calculator mobile view prototype\" loading=\"lazy\"><figcaption>The mobile view prototype.</figcaption></figure>\n        </div>",
+    "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a working Figma prototype of the mobile view. The desktop prototype was already with the developer; mine was a reference for the mobile layout.</p>\n          <p>I learned the design system’s rules quickly while designing the UI. Since it had no mobile components, I built the view in one frame from components with their states, instead of a separate frame for each state.</p>\n        </div>",
     "more": false
    },
    {
