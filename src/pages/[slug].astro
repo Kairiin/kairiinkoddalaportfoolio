@@ -14,7 +14,7 @@ const rest = project.sections.slice(1);
 
 <Base title={`${project.name} — Kairiin Koddala`} description={project.desc}>
   <main id="main" class="case" style={`--case:${project.color || 'var(--paper)'};--case-ink:${project.ink || 'var(--ink)'}`}>
-    <header class="case-hero">
+    <header class="case-hero" data-pixels>
       <div class="wrap">
         <h1 class="case-title">{project.name}</h1>
         <p class="case-kind">{project.kind}</p>
