@@ -203,14 +203,20 @@
     "slug": "mta",
     "name": "Tax and Customs Board",
     "kind": "Internship · 2024",
-    "desc": "Tested and fixed the design documentation MTA’s teams work from.",
+    "desc": "Worked inside a design system someone else built: tokens in code, a Figma library from another designer.",
     "color": "#0b2540",
     "ink": "#f4f4f2",
     "sections": [
       {
         "label": "Overview",
-        "title": "Tested and fixed the design documentation MTA’s teams work from.",
-        "html": "<p class=\"lead\">A summer internship in the development department of the Estonian Tax and Customs Board (MTA). My main project: testing and fixing the design documentation that MTA’s teams use in their internal Confluence.</p>\n\n<figure class=\"case-pic\"><img src=\"/img/mockups/web/mta.jpg\" alt=\"The UX page of the Teenusedisain MTA-s space in Confluence\"></figure>\n\n<dl class=\"facts\"><div><dt>Organisation</dt><dd>MTA, development department</dd></div>\n        <div><dt>My role</dt><dd>Service design intern</dd></div>\n        <div><dt>Mentors</dt><dd>Alvar Pihlapuu, Kalle Lasting</dd></div>\n        <div><dt>Time</dt><dd>June – August 2024</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>I checked the Confluence style guide against MTA’s live services, example by example.</p></li><li><small>Finding</small><p>Many examples were out of date, and the same element looked different in different applications.</p></li><li><small>Decision</small><p>Rewrite the mobile view page and rebuild the page tree and menu.</p></li><li><small>Result</small><p>A reorganised space and navigation, made with Kalle Lasting, that teams can find their way in.</p></li></ol>",
+        "title": "Worked inside a design system someone else built.",
+        "html": "<p class=\"lead\">A summer internship in the development department of the Estonian Tax and Customs Board (MTA). MTA already had a design system: tokens in code and a Figma library built by someone else. I worked inside it, and my main project was testing and fixing the design documentation that MTA’s teams use in their internal Confluence.</p>\n\n<figure class=\"case-pic\"><img src=\"/img/mockups/web/mta.jpg\" alt=\"The UX page of the Teenusedisain MTA-s space in Confluence\"></figure>\n\n<dl class=\"facts\"><div><dt>Organisation</dt><dd>MTA, development department</dd></div>\n        <div><dt>My role</dt><dd>Service design intern</dd></div>\n        <div><dt>Mentors</dt><dd>Alvar Pihlapuu, Kalle Lasting</dd></div>\n        <div><dt>Time</dt><dd>June – August 2024</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>I checked the Confluence style guide against MTA’s live services, example by example.</p></li><li><small>Finding</small><p>Many examples were out of date, and the same element looked different in different applications.</p></li><li><small>Decision</small><p>Rewrite the mobile view page and rebuild the page tree and menu.</p></li><li><small>Result</small><p>A reorganised space and navigation, made with Kalle Lasting, that teams can find their way in.</p></li></ol>",
+        "more": false
+      },
+      {
+        "label": "The system",
+        "title": "Building with a system someone else made",
+        "html": "<div class=\"body\">\n          <p>I did not start from a blank file. The system was already there and other people owned it.</p>\n          <ul>\n            <li><b>Tokens in code:</b> MTA’s design tokens lived in the codebase, so what the live services looked like was defined there.</li>\n            <li><b>A Figma system by someone else:</b> the Figma library had been built by another designer, with its own structure and naming.</li>\n            <li><b>My part:</b> read both, work within them and keep the documentation true to what is live.</li>\n          </ul>\n          <p>It showed me that a lot of design work is joining a system that already exists. I can build with systems other people made, not only my own.</p>\n        </div>",
         "more": false
       },
       {
