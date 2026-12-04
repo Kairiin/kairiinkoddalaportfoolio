@@ -16,9 +16,10 @@ const media = {
 const projects = projectData.map((p) => ({ href: url(`/${p.slug}`), name: p.name, meta: p.kind, img: url(media[p.slug].img), video: media[p.slug].video ? url(media[p.slug].video) : undefined }));
 
 const specialties = [
-  { title: 'UX research', text: 'Interviews, testing and the synthesis after.' },
+  { title: 'UX research', text: 'Interviews, usability testing and the synthesis after.' },
   { title: 'UI & interaction', text: 'Screens and prototypes made to be used.' },
-  { title: 'Service design', text: 'People, laws and tools as one system.' },
+  { title: 'Design systems', text: 'Tokens and components, and building inside systems others made.' },
+  { title: 'Workflow & information design', text: 'Complex processes, rules and content made easy to follow.' },
   { title: 'AI-assisted flow', text: 'Faster process, human decisions.' },
 ];
 const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
@@ -126,7 +127,7 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
       </div>
       <div class="spec-grid">
         {specialties.map((s, i) => (
-          <div class="spec-card reveal" style={`--d:${(i % 2) * 90}ms`}>
+          <div class="spec-row reveal" style={`--d:${i * 60}ms`}>
             <h3>{s.title}</h3>
             <p>{s.text}</p>
           </div>
