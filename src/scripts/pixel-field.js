@@ -15,7 +15,7 @@ if (!reduce.matches && fine.matches) {
   document.body.appendChild(cv);
   const ctx = cv.getContext('2d');
   let cols = 0, rows = 0, size = 0, dpr = 1, a = new Float32Array(0), raf = 0, last = 0;
-  const color = getComputedStyle(document.documentElement).getPropertyValue('--lilac').trim() || '#b9a7ff';
+  const color = getComputedStyle(document.documentElement).getPropertyValue('--accent-on-dark').trim() || '#b9a7ff';
 
   const fit = () => {
     const w = window.innerWidth, h = window.innerHeight;
