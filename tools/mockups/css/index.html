@@ -48,19 +48,13 @@
   .tablet .bezel { width: 100%; border-radius: 3em; background: #060607; padding: 1.5em; }
   .tablet .scr { width: 100%; border-radius: 1.4em; }
 
-  /* ---------- laptop (16:10 lid + wedge base with thumb notch) ---------- */
-  .laptop { width: 72em; position: relative; }
-  .laptop .lid { width: 72em; border-radius: 2em 2em .5em .5em; padding: .5em .5em 0;
-    background: linear-gradient(160deg, #b8bac0, #85878d 50%, #a2a4aa);
-    box-shadow: inset 0 0 0 .1em rgba(255,255,255,.4), 0 1.5em 4em rgba(0,0,0,.18); }
-  .laptop .bezel { background: #050506; border-radius: 1.6em 1.6em 0 0; padding: 1.1em 1.1em 0; position: relative; }
-  .laptop .scr { width: 100%; aspect-ratio: 16 / 10; border-radius: .6em .6em 0 0; }
-  .laptop .cam { position: absolute; top: .45em; left: 50%; width: .5em; height: .5em; margin-left: -.25em; border-radius: 50%; background: #1d1f26; box-shadow: 0 0 0 .12em #0c0c0e; z-index: 3; }
-  .laptop .base { width: 82em; height: 2.3em; margin: 0 0 0 -5em; position: relative;
-    background: linear-gradient(180deg, #e3e4e7 0%, #b4b6bb 55%, #8f9197 100%); border-radius: .2em .2em 3em 3em / .2em .2em 1.6em 1.6em;
-    box-shadow: inset 0 .12em 0 rgba(255,255,255,.8), inset 0 -.2em .3em rgba(0,0,0,.25), var(--sh); }
-  .laptop .base::before { content: ""; position: absolute; top: 0; left: 50%; width: 13em; height: .75em; margin-left: -6.5em;
-    border-radius: 0 0 1em 1em; background: linear-gradient(180deg, #8c8e94, #b9bbc0); }
+  /* ---------- laptop (MacBook Pro 2021 from Figma: body svg, screen image, notch/camera svg on top) ---------- */
+  .laptop { width: 82em; position: relative; aspect-ratio: 1349 / 724; filter: drop-shadow(0 2.5em 3em rgba(0,0,0,.22)); }
+  .laptop > img { position: absolute; display: block; }
+  .laptop .body, .laptop .top { left: 0; top: 0; width: 100%; height: 100%; }
+  .laptop .scr { position: absolute; left: 10.2%; top: 2.47%; width: 79.5%; height: 85.4%; overflow: hidden;
+    border-radius: .5em .5em 0 0; background: #fff; }
+  .laptop .scr img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 
   /* ---------- flat tile (social post) ---------- */
   .tile { border-radius: 1.4em; overflow: hidden; background: #fff; box-shadow: var(--sh); }
@@ -81,7 +75,7 @@ function device(d, floor) {
   const img = `<img src="${d.img}" alt="">`;
   if (d.type === 'phone') w.innerHTML = `<div class="phone"><i class="btn l1"></i><i class="btn l2"></i><i class="btn l3"></i><i class="btn r1"></i>${d.notch === false ? '' : '<i class="island"></i>'}<div class="bezel"><div class="scr">${img}</div></div></div>`;
   if (d.type === 'tablet') w.innerHTML = `<div class="tablet ${d.portrait ? 'port' : 'land'}"><div class="bezel"><div class="scr" style="aspect-ratio:${d.ar ?? 1.45}">${img}</div></div></div>`;
-  if (d.type === 'laptop') w.innerHTML = `<div class="laptop"><div class="lid"><div class="bezel"><i class="cam"></i><div class="scr">${img}</div></div></div><div class="base"></div></div>`;
+  if (d.type === 'laptop') w.innerHTML = `<div class="laptop"><img class="body" src="macbook-body.svg" alt=""><div class="scr">${img}</div><img class="top" src="macbook-top.svg" alt=""></div>`;
   if (d.type === 'tile') w.innerHTML = `<div class="tile" style="width:${d.w ?? 32}em">${img}</div>`;
   if (d.type === 'print') w.innerHTML = `<div class="print"><div class="mat">${img}</div></div>`;
   if (floor) w.append(el('i', 'floor'));
