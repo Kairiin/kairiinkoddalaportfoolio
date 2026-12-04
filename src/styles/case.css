@@ -23,14 +23,13 @@
 .case-body img, .case-body video { width: 100%; height: auto; background: var(--paper-alt); }
 .case-body figcaption { color: var(--ink-soft); margin-top: 10px; }
 .case-body .case-pic img { max-height: 80vh; object-fit: contain; }
-.case-body .case-pic img[src*="/mockups/"] { max-height: none; } /* 16:10 mockup renders show in full */
 .case-body .wide { max-width: 100%; }
 .case-body .figs, .case-body .ba { display: grid; gap: var(--gap); }
 .case-body .figs.two, .case-body .ba { grid-template-columns: repeat(2, 1fr); align-items: start; }
 .case-body .figs.three { grid-template-columns: repeat(3, 1fr); }
 .case-body .figs.phones img { background: none; }
 /* tall images and videos: never taller than the viewport, so a whole picture is visible without scrolling */
-.case-body img:not([src*="/mockups/"]), .case-body video { width: auto; max-width: 100%; max-height: min(82vh, 760px); margin-inline: auto; display: block; }
+.case-body img, .case-body video { width: auto; max-width: 100%; max-height: min(82vh, 760px); margin-inline: auto; display: block; }
 .case-body .quote { margin: 0; font-size: var(--fs-statement); font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; max-width: 28ch; }
 .case-body .quote cite { display: block; margin-top: 12px; font-style: normal; font-weight: 400; color: var(--ink-soft); }
 .case-body blockquote { margin: 0; }
