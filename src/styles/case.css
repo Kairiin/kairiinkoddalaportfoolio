@@ -92,8 +92,11 @@
 
 /* Findings: text beside the screenshot it is about */
 .case-body .findings { display: grid; gap: clamp(28px, 4vw, 56px); margin-block: clamp(24px, 3vw, 40px); }
-.case-body .finding { display: grid; grid-template-columns: 1fr 1.25fr; gap: var(--gap); align-items: start; }
+.case-body .finding { display: grid; grid-template-columns: 1fr; gap: 16px; }
 .case-body .finding h3 { font-size: var(--fs-lead); letter-spacing: -0.02em; margin-bottom: 8px; }
-.case-body .finding p { max-width: 38ch; }
+.case-body .finding p { max-width: 62ch; }
 .case-body .finding figure { margin: 0; }
 @media (max-width: 760px) { .case-body .finding { grid-template-columns: 1fr; } }
+.case-body .finding .now { margin-top: 12px; color: var(--ink-soft); }
+.case-body .finding .pair { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gap); align-items: start; }
+@media (max-width: 760px) { .case-body .finding .pair { grid-template-columns: 1fr; } }
