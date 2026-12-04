@@ -29,6 +29,8 @@
 .case-body .figs.two, .case-body .ba { grid-template-columns: repeat(2, 1fr); align-items: start; }
 .case-body .figs.three { grid-template-columns: repeat(3, 1fr); }
 .case-body .figs.phones img { background: none; }
+/* tall phone screenshots: cap the height so a whole screen fits in the viewport */
+.case-body .ba img, .case-body .figs.phones img { width: auto; max-width: 100%; max-height: min(72vh, 680px); margin-inline: auto; display: block; }
 .case-body .quote { margin: 0; font-size: var(--fs-statement); font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; max-width: 28ch; }
 .case-body .quote cite { display: block; margin-top: 12px; font-style: normal; font-weight: 400; color: var(--ink-soft); }
 .case-body blockquote { margin: 0; }
