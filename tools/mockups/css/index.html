@@ -25,6 +25,7 @@
     background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,.38), rgba(0,0,0,.14) 45%, rgba(0,0,0,0) 70%); filter: blur(.7em); }
   .scr { position: relative; overflow: hidden; background: #fff; }
   .scr img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+  .scr img.b { opacity: var(--mix, 0); }
   /* faint glass glare over every screen */
   .scr::after { content: ""; position: absolute; inset: 0; pointer-events: none;
     background: linear-gradient(115deg, rgba(255,255,255,0) 32%, rgba(255,255,255,.13) 46%, rgba(255,255,255,0) 60%); }
@@ -78,7 +79,7 @@ const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls)
 function device(d, floor) {
   const w = el('div', 'dev'); w.style.setProperty('--s', d.s ?? 1); w.style.setProperty('--x', d.x ?? 0); w.style.setProperty('--y', d.y ?? 0);
   if (d.t) w.style.setProperty('--t', d.t);
-  const img = `<img src="${d.img}" alt="">`;
+  const img = `<img src="${d.img}" alt="">` + (d.img2 ? `<img class="b" src="${d.img2}" alt="">` : '');
   if (d.type === 'phone') w.innerHTML = `<div class="phone"><i class="btn l1"></i><i class="btn l2"></i><i class="btn l3"></i><i class="btn r1"></i>${d.notch === false ? '' : '<i class="island"></i>'}<div class="bezel"><div class="scr">${img}</div></div></div>`;
   if (d.type === 'tablet') w.innerHTML = `<div class="tablet ${d.portrait ? 'port' : 'land'}"><div class="bezel"><div class="scr" style="aspect-ratio:${d.ar ?? 1.45}">${img}</div></div></div>`;
   if (d.type === 'laptop') w.innerHTML = `<div class="laptop"><div class="lid"><div class="bezel"><i class="cam"></i><div class="scr">${img}</div></div></div><div class="base"></div></div>`;
@@ -98,6 +99,13 @@ function build(name) {
   } else c.devices.forEach(d => world.append(device(d, true)));
   return stage;
 }
+// Motion: window.setP(p) poses the scene at progress p (0..1, seamless loop). Used by render-video.mjs.
+const ss = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
+window.setP = (p) => {
+  const w = document.querySelector('.world'), a = p * 2 * Math.PI;
+  w.style.transform = `rotateY(${(Math.sin(a) * 11).toFixed(3)}deg) rotateX(${(Math.cos(a) * 1.6).toFixed(3)}deg) translateY(${(Math.sin(a * 2) * 6).toFixed(2)}px)`;
+  document.getElementById('stage').style.setProperty('--mix', (ss(.18, .32, p) - ss(.68, .82, p)).toFixed(4));
+};
 const q = new URLSearchParams(location.search), app = document.getElementById('app');
 if (q.has('scene')) {
   app.append(build(q.get('scene')));

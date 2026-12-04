@@ -14,6 +14,9 @@ const SCENES = {
   'transparent': { color: '#2f5d63', tint: 0.62, layout: 'stack', devices: [
     { type: 'laptop', img: S + 'tr-landing.jpg', x: -170, y: -30, s: 1.28, t: 'rotateY(14deg) rotateX(3deg)' },
     { type: 'tablet', img: S + 'tr-tool.jpg', ar: 1.6, x: 540, y: 200, s: 1.05, t: 'rotateY(-12deg) translateZ(80px)' }] },
+  // motion scene (see render-video.mjs): one laptop, orbiting camera, screens crossfade
+  'transparent-motion': { color: '#2f5d63', tint: 0.62, layout: 'stack', devices: [
+    { type: 'laptop', img: R + 'tr/kit.jpg', img2: R + 'tr/tool.jpg', x: 0, y: -20, s: 1.5, t: 'rotateX(3deg)' }] },
   'olly': { color: '#f2c14e', tint: 0.5, layout: 'stack', devices: [
     { type: 'laptop', img: S + 'olly-home-d.jpg', x: -40, y: -60, s: 1.3, t: 'rotateY(-10deg) rotateX(3deg)' },
     { type: 'tablet', img: S + 'olly-tooted-d.jpg', ar: 1.6, x: -640, y: 250, s: 1.0, t: 'rotateY(14deg) translateZ(80px)' },

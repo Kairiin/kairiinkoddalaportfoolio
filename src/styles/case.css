@@ -76,3 +76,4 @@
 @keyframes stone-pulse { from { opacity: .7; transform: scale(1); } to { opacity: 0; transform: scale(1.35); } }
 @media (max-width: 760px) { .circuit { grid-template-columns: 1fr; } .stone { max-width: 240px; } }
 @media (prefers-reduced-motion: reduce) { .stone.on .pulse { animation: none; opacity: .5; } }
+.case-body .case-vid video { background: none; }
