@@ -33,17 +33,17 @@
 .case-body .quote cite { display: block; margin-top: 12px; font-style: normal; font-weight: 400; color: var(--ink-soft); }
 .case-body blockquote { margin: 0; }
 .case-body .outcome { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
-.case-body .outcome > div { background: var(--paper-alt); padding: var(--tile-pad); }
+.case-body .outcome > div { border-top: 1px solid var(--ink); padding-top: 16px; }
 .case-body .outcome b { display: block; font-size: var(--fs-stat); letter-spacing: -0.05em; line-height: 1; font-weight: 600; margin-bottom: 8px; }
 .case-body .outcome span { color: var(--ink-soft); }
 .case-body .facts { margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
-.case-body .facts div { background: var(--paper-alt); padding: var(--tile-pad); }
-.case-body .facts dt { font-weight: 600; margin-bottom: 4px; }
+.case-body .facts div { border-top: 1px solid var(--ink); padding-top: 14px; }
+.case-body .facts dt { font-size: .8rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 8px; }
 .case-body .facts dd { margin: 0; }
 .case-body .how { font-size: var(--fs-heading); margin-top: clamp(32px, 5vw, 80px); }
 .case-body .trace { list-style: none; padding: 0; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
-.case-body .trace li { background: var(--ink); color: var(--paper); padding: var(--tile-pad); }
-.case-body .trace small { display: block; font-size: var(--fs-body); font-weight: 600; color: var(--lilac); margin-bottom: 8px; }
+.case-body .trace li { border-top: 1px solid var(--ink); padding-top: 14px; }
+.case-body .trace small { display: block; font-size: .8rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 8px; }
 .case-body .trace q { quotes: none; font-weight: 600; }
 .case-body .more-grid, .more-grid { grid-template-columns: repeat(2, 1fr); gap: var(--gap); align-items: start; }
 .more-grid article { display: grid; gap: 10px; align-content: start; }
