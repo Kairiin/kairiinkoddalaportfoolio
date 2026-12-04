@@ -63,7 +63,7 @@
       {
         "label": "What happened next",
         "title": "Testing, and where it went",
-        "html": "<div class=\"body\">\n          <p>I tested the final prototype with eight people in a qualitative test, and it went well.</p>\n          <ul>\n            <li><b>Naiskodukaitse</b> wanted to work together on taking the redesign further. We reached a rough agreement, and it is now stuck on funding.</li>\n            <li><b>A developer</b> I got in touch through the project tried to recruit me to their company.</li>\n            <li><b>My lecturer</b> praised the project, and the Estonian Academy of Arts featured it in an article on its website.</li>\n          </ul>\n        </div>",
+        "html": "<div class=\"body\">\n          <p>I tested the final prototype with eight people in a qualitative test. The feedback was positive, and every note from the tests went into the design. Eight people is a small sample, so the next step would be more testing, with a wider mix of people and a measure such as how many finish the Starter Kit. The project ended before that stage.</p>\n          <ul>\n            <li><b>Naiskodukaitse</b> wanted to work together on taking the redesign further. We reached a rough agreement, and it is now stuck on funding.</li>\n            <li><b>A developer</b> I got in touch through the project tried to recruit me to their company.</li>\n            <li><b>My lecturer</b> praised the project, and the Estonian Academy of Arts featured it in an article on its website.</li>\n          </ul>\n        </div>",
         "more": false
       }
     ],
