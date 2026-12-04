@@ -203,38 +203,38 @@
   "slug": "mta",
   "name": "Tax and Customs Board",
   "kind": "Internship · 2024",
-  "desc": "Tested and fixed the design documentation MTA’s teams work from.",
+  "desc": "Designed the mobile view the Customs Duty Calculator didn’t have, as a working Figma prototype.",
   "color": "#0b2540",
   "ink": "#f4f4f2",
   "sections": [
    {
     "label": "Overview",
-    "title": "Tested and fixed the design documentation MTA’s teams work from.",
-    "html": "<p class=\"lead\">A summer internship in the development department of the Estonian Tax and Customs Board (MTA). My main project: testing and fixing the design documentation that MTA’s teams use in their internal Confluence.</p>\n\n<figure class=\"case-pic\"><img src=\"/img/mockups/web/mta.jpg\" alt=\"MTA duty calculator on a phone: intro, filled form and the calculated taxes\"></figure>\n\n<dl class=\"facts\"><div><dt>Organisation</dt><dd>MTA, development department</dd></div>\n        <div><dt>My role</dt><dd>Service design intern</dd></div>\n        <div><dt>Mentors</dt><dd>Alvar Pihlapuu, Kalle Lasting</dd></div>\n        <div><dt>Time</dt><dd>June – August 2024</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>I checked the Confluence style guide against MTA’s live services, example by example.</p></li><li><small>Finding</small><p>Many examples were out of date, and the same element looked different in different applications.</p></li><li><small>Decision</small><p>Rewrite the mobile view page and rebuild the page tree and menu.</p></li><li><small>Result</small><p>A reorganised space and navigation, made with Kalle Lasting, that teams can find their way in.</p></li></ol>",
+    "title": "Designed the mobile view the Customs Duty Calculator didn’t have.",
+    "html": "<p class=\"lead\">A summer internship in the development department of the Estonian Tax and Customs Board (MTA). Next to my service design work, I designed the mobile view of the Customs Duty Calculator, which had none, and built it as a working Figma prototype.</p>\n\n<figure class=\"case-pic\"><img src=\"/img/mockups/web/mta.jpg\" alt=\"MTA duty calculator on a phone: intro, filled form and the calculated taxes\"></figure>\n\n<dl class=\"facts\"><div><dt>Organisation</dt><dd>MTA, development department</dd></div>\n        <div><dt>My role</dt><dd>Service design intern, UI design</dd></div>\n        <div><dt>Mentors</dt><dd>Alvar Pihlapuu, Kalle Lasting</dd></div>\n        <div><dt>Time</dt><dd>June – August 2024</dd></div></dl>\n<h3 class=\"how\">How I got there</h3><ol class=\"trace\" aria-label=\"The thinking, in four steps\"><li><small>Evidence</small><p>The calculator had no mobile view, and commissioning one from outside is expensive.</p></li><li><small>Finding</small><p>MTA already had a Figma design system, and developers built from ready tokens. A mobile view could follow its rules instead of starting from scratch.</p></li><li><small>Decision</small><p>Design it myself next to my internship tasks. I know Figma well, and I learned the system’s rules quickly while working on the UI.</p></li><li><small>Result</small><p>A working prototype of the mobile view, built to MTA’s design system, as a reference for the mobile layout.</p></li></ol>",
     "more": false
    },
    {
     "label": "The problem",
-    "title": "Documentation that had fallen behind",
-    "html": "<div class=\"body\">\n          <p>The “Teenusedisain MTA-s” space in Confluence is where MTA’s teams look up the style guide and its elements. I read it through and checked it against MTA’s live services.</p>\n          <ul>\n            <li>Many examples and screenshots were out of date.</li>\n            <li>The mobile view page was the least finished.</li>\n            <li>The same element looked different in different MTA applications, so it was hard to tell which example was current.</li>\n            <li>The page tree and menu made things hard to find.</li>\n          </ul>\n        </div>",
+    "title": "A calculator with no mobile view",
+    "html": "<div class=\"body\">\n          <p>The Customs Duty Calculator is the tool people use to find out the import taxes on goods they order. It had a desktop design but no mobile view, and having one made from outside would have been expensive.</p>\n          <p>The department already had a Figma design system, and the developers were building from ready tokens. What it lacked was mobile components.</p>\n        </div>",
     "more": false
    },
    {
     "label": "What I did",
-    "title": "Rewriting and restructuring",
-    "html": "<div class=\"body\">\n          <ul>\n            <li><b>Mobile view page:</b> checked each example against the live services with the browser inspector and replaced the outdated ones.</li>\n            <li><b>Diagrams:</b> the difference between responsive and adaptive design (e-MTA and Amazon as examples), and where MTA uses mobile and tablet views.</li>\n            <li><b>Page tree and menu:</b> reorganised the structure of the space and, with Kalle Lasting, its navigation menu.</li>\n            <li><b>Story points page</b> for the team’s sprint planning.</li>\n          </ul>\n        </div>\n        <div class=\"figs two wide\">\n          <figure class=\"\"><img src=\"/img/cs/mta-tree.jpg\" alt=\"Confluence page tree of the service design space\" loading=\"lazy\"><figcaption>The page tree, reorganised.</figcaption></figure>\n          <figure class=\"\"><img src=\"/img/cs/mta-guide.jpg\" alt=\"Desktop and mobile examples for header, footer and form button, and an inspector tutorial\" loading=\"lazy\"><figcaption>From the mobile view page: desktop vs mobile examples and how to check them with the inspector.</figcaption></figure>\n        </div>",
+    "title": "Designing it myself, inside their system",
+    "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a working Figma prototype of the mobile view. The desktop prototype was already with the developer; mine was a reference for the mobile layout.</p>\n          <p>I learned the design system’s rules quickly while designing the UI. Since it had no mobile components, I built the view in one frame from components with their states, instead of a separate frame for each state.</p>\n          <figure class=\"\"><img src=\"/img/mta.jpg\" alt=\"Customs Duty Calculator mobile view prototype\" loading=\"lazy\"><figcaption>The mobile view prototype.</figcaption></figure>\n        </div>",
+    "more": false
+   },
+   {
+    "label": "Documentation",
+    "title": "Fixing the style guide",
+    "html": "<div class=\"body\">\n          <h3 class=\"how\">The problem</h3>\n          <p>The “Teenusedisain MTA-s” space in Confluence is where MTA’s teams look up the style guide and its elements. I read it through and checked it against MTA’s live services.</p>\n          <ul>\n            <li>Many examples and screenshots were out of date.</li>\n            <li>The mobile view page was the least finished.</li>\n            <li>The same element looked different in different MTA applications, so it was hard to tell which example was current.</li>\n            <li>The page tree and menu made things hard to find.</li>\n          </ul>\n          <h3 class=\"how\">What I did</h3>\n          <ul>\n            <li><b>Mobile view page:</b> checked each example against the live services with the browser inspector and replaced the outdated ones.</li>\n            <li><b>Diagrams:</b> the difference between responsive and adaptive design (e-MTA and Amazon as examples), and where MTA uses mobile and tablet views.</li>\n            <li><b>Page tree and menu:</b> reorganised the structure of the space and, with Kalle Lasting, its navigation menu.</li>\n            <li><b>Story points page</b> for the team’s sprint planning.</li>\n          </ul>\n        </div>\n        <div class=\"figs two wide\">\n          <figure class=\"\"><img src=\"/img/cs/mta-tree.jpg\" alt=\"Confluence page tree of the service design space\" loading=\"lazy\"><figcaption>The page tree, reorganised.</figcaption></figure>\n          <figure class=\"\"><img src=\"/img/cs/mta-guide.jpg\" alt=\"Desktop and mobile examples for header, footer and form button, and an inspector tutorial\" loading=\"lazy\"><figcaption>From the mobile view page: desktop vs mobile examples and how to check them with the inspector.</figcaption></figure>\n        </div>",
     "more": false
    },
    {
     "label": "Alongside",
     "title": "Smaller tasks",
     "html": "<div class=\"body\">\n          <ul>\n            <li><b>Jira:</b> reviewed each team member’s backlog and gave written feedback, suggesting one task structure: short description, acceptance criteria, Confluence link.</li>\n            <li><b>Management clock:</b> turned the department’s annual management calendar into a readable visual in Confluence.</li>\n            <li><b>Slides:</b> simplified the department’s presentation slides and made a new overview of its processes.</li>\n            <li><b>Hiring:</b> sat in on job interviews for an analyst-designer role.</li>\n          </ul>\n        </div>",
-    "more": false
-   },
-   {
-    "label": "Side task",
-    "title": "Calculator mobile view",
-    "html": "<div class=\"body\">\n          <p>With the service owner and analyst-designer Kalle Lasting, I made a Figma prototype of the mobile view of the Customs Duty Calculator. The desktop prototype was already with the developer; mine was a reference for the mobile layout.</p>\n          <p>MTA’s Figma style guide had no mobile components, so I built it in one frame from components with their states, instead of a separate frame for each state.</p>\n          <figure class=\"\"><img src=\"/img/mta.jpg\" alt=\"Customs Duty Calculator mobile view prototype\" loading=\"lazy\"><figcaption>The mobile view prototype.</figcaption></figure>\n        </div>",
     "more": false
    }
   ],
