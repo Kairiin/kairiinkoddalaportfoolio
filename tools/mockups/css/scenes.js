@@ -26,9 +26,11 @@ const SCENES = {
   'sheldcube-social': { color: '#c9dcc0', tint: 0.3, layout: 'plane', plane: 'translateY(0px) rotateX(48deg) rotateZ(-30deg) scale(1.3)', devices: [
     { type: 'tile', img: S + 'sp-1.jpg', x: -380, y: -190, w: 32 }, { type: 'tile', img: S + 'sp-2.jpg', x: 0, y: -190, w: 32 }, { type: 'tile', img: S + 'sp-3.jpg', x: 380, y: -190, w: 32 },
     { type: 'tile', img: S + 'sp-4.jpg', x: -380, y: 190, w: 32 }, { type: 'tile', img: S + 'sp-5.jpg', x: 0, y: 190, w: 32 }, { type: 'tile', img: S + 'sp-6.jpg', x: 380, y: 190, w: 32 }] },
+  // MTA duty calculator: three phones in a fan (mobile screens of the live calculator)
   'mta': { color: '#0b2540', tint: 0.72, layout: 'stack', devices: [
-    { type: 'laptop', img: R + 'cs/mta-home.jpg', x: -170, y: -30, s: 1.28, t: 'rotateY(14deg) rotateX(3deg)' },
-    { type: 'tablet', img: R + 'cs/mta-tree.jpg', ar: 1.7, x: 540, y: 200, s: 1.05, t: 'rotateY(-12deg) translateZ(80px)' }] },
+    { type: 'phone', img: S + 'mta-m-0.png', x: -420, y: 40, s: 1.2, t: 'rotateY(26deg)' },
+    { type: 'phone', img: S + 'mta-m-1.png', x: 0, y: 0, s: 1.35, t: 'translateZ(90px)' },
+    { type: 'phone', img: S + 'mta-m-2.png', x: 420, y: 40, s: 1.2, t: 'rotateY(-26deg)' }] },
   // photo project: framed print + two phone screens, softly fanned
   'mullast': { color: '#c9ad62', tint: 0.5, layout: 'stack', devices: [
     { type: 'print', img: R + 'mullast.jpg', x: -250, y: -20, s: 1.5, t: 'rotateY(12deg)' },
