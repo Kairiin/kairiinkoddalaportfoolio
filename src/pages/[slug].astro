@@ -33,7 +33,7 @@ const jsonLd = {
   <main id="main" class="case" style={`--case:${project.color || 'var(--paper)'};--case-ink:${project.ink || 'var(--ink)'}`}>
     <header class="case-hero">
       <div class="wrap">
-        <h1 class="case-title">{project.name}</h1>
+        <h1 class="case-title" lang={project.lang}>{project.name}</h1>
         <p class="case-kind">{project.kind}</p>
         <a class="case-back" href={url('/#work')}>← All work</a>
         {first && <p class="case-hook">{first.title}</p>}
