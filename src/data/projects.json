@@ -84,7 +84,7 @@
       {
         "label": "Research",
         "title": "Survey, experts, maps",
-        "html": "<div class=\"body\">\n          <ul>\n            <li><b>Survey:</b> 369 responses, 292 of them from people who had applied for a job in the last five years.</li>\n            <li><b>Four expert interviews:</b> an advisor to the Gender Equality Commissioner, an investor and entrepreneur, and recruiters from the public and the private sector.</li>\n            <li><b>Field visit:</b> a Women in Tech lecture at Bolt.</li>\n            <li><b>Maps:</b> a system map, a stakeholder map, an experience map of a mother returning from leave, and recruiting journeys for both sectors.</li>\n          </ul>\n          <figure class=\"\"><img src=\"/img/tr/system-map.jpg\" alt=\"System map of products, services, laws and stakeholders around the pay gap\" loading=\"lazy\"><figcaption>System map of the people, laws and services around the pay gap.</figcaption></figure>\n        </div>",
+        "html": "<div class=\"body\">\n          <ul>\n            <li><b>Survey:</b> 369 responses, 292 of them from people who had applied for a job in the last five years.</li>\n            <li><b>Four expert interviews:</b> an advisor to the Gender Equality Commissioner, an investor and entrepreneur, and recruiters from the public and the private sector.</li>\n            <li><b>Field visit:</b> a Women in Tech lecture at Bolt.</li>\n            <li><b>Maps:</b> a system map, a stakeholder map, an experience map of a mother returning from leave, and recruiting journeys for both sectors.</li>\n          </ul>\n          <figure class=\"zoom\"><img src=\"/img/tr/system-map.jpg\" alt=\"System map of products, services, laws and stakeholders around the pay gap\" loading=\"lazy\"><figcaption>System map of the people, laws and services around the pay gap.</figcaption></figure>\n        </div>",
         "more": false
       },
       {
@@ -114,7 +114,7 @@
       {
         "label": "How it works",
         "title": "One service, two sides",
-        "html": "<div class=\"body\"><p>Employers sign up on the website. Employees download the app and answer a short question each week, anonymously. The answers are analysed and become a monthly newsletter for each company: Estonia-wide figures, advice for that team and a tool to try, which then joins the toolkit. Both sides can meet in a guided forum. It costs employees about two minutes a month and nothing to join.</p>\n          <figure class=\"\"><img src=\"/img/tr/blueprint.webp\" alt=\"Service blueprint of Transparent, from the campaign to the monthly newsletter, for business owner, employee and provider\" loading=\"lazy\"><figcaption>Service blueprint: what the owner, the employee and the provider each do, and what stays backstage.</figcaption></figure></div>",
+        "html": "<div class=\"body\"><p>Employers sign up on the website. Employees download the app and answer a short question each week, anonymously. The answers are analysed and become a monthly newsletter for each company: Estonia-wide figures, advice for that team and a tool to try, which then joins the toolkit. Both sides can meet in a guided forum. It costs employees about two minutes a month and nothing to join.</p>\n          <figure class=\"zoom\"><img src=\"/img/tr/blueprint.webp\" alt=\"Service blueprint of Transparent, from the campaign to the monthly newsletter, for business owner, employee and provider\" loading=\"lazy\"><figcaption>Service blueprint: what the owner, the employee and the provider each do, and what stays backstage.</figcaption></figure></div>",
         "more": false
       },
       {
@@ -126,7 +126,7 @@
       {
         "label": "The business case",
         "title": "Why an employer would pay attention",
-        "html": "<div class=\"body\"><p>Replacing an employee can cost 90–200% of their annual salary (Crisp, 2021), so up to €80,000 for someone earning €40,000. Good onboarding for people returning from leave is linked to much lower new-hire turnover, so the pitch to an owner is a saving, not a favour.</p>\n          <p>The business model canvas covers how it would run: free for employees, subscriptions for personalised statistics, sponsorships and grants, with the Estonian Association of Small and Medium-sized Enterprises and Startup Estonia as routes to the first companies.</p>\n          <figure class=\"\"><img src=\"/img/tr/bmc.webp\" alt=\"Business model canvas for Transparent\" loading=\"lazy\"><figcaption>Business model canvas.</figcaption></figure></div>",
+        "html": "<div class=\"body\"><p>Replacing an employee can cost 90–200% of their annual salary (Crisp, 2021), so up to €80,000 for someone earning €40,000. Good onboarding for people returning from leave is linked to much lower new-hire turnover, so the pitch to an owner is a saving, not a favour.</p>\n          <p>The business model canvas covers how it would run: free for employees, subscriptions for personalised statistics, sponsorships and grants, with the Estonian Association of Small and Medium-sized Enterprises and Startup Estonia as routes to the first companies.</p>\n          <figure class=\"zoom\"><img src=\"/img/tr/bmc.webp\" alt=\"Business model canvas for Transparent\" loading=\"lazy\"><figcaption>Business model canvas.</figcaption></figure></div>",
         "more": false
       }
     ],
