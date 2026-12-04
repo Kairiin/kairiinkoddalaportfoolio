@@ -80,7 +80,7 @@ const specialties = [
             <h2 class="reveal">Work</h2>
             <p class="work-sub reveal" style="--d:40ms">What’s behind the pixels</p>
           </div>
-          <a class="other-link reveal" style="--d:40ms" href={url('/other-work')}>Photos, animations and smaller work →</a>
+          <a class="other-link reveal" style="--d:40ms" href={url('/other-work')}>Photos, animations and smaller work →︎</a>
           <div class="view-toggle reveal" style="--d:80ms" role="group" aria-label="Work view">
             <button type="button" data-set="carousel" aria-pressed="false">Carousel</button>
             <button type="button" data-set="grid" aria-pressed="true">Grid</button>
@@ -109,8 +109,8 @@ const specialties = [
       <div class="carousel-ui">
         <div class="carousel-bar"><i id="carouselProg"></i></div>
         <div class="carousel-arrows">
-          <button type="button" id="carouselPrev" aria-label="Previous project">←</button>
-          <button type="button" id="carouselNext" aria-label="Next project">→</button>
+          <button type="button" id="carouselPrev" aria-label="Previous project">←︎</button>
+          <button type="button" id="carouselNext" aria-label="Next project">→︎</button>
         </div>
       </div>
 
@@ -120,7 +120,7 @@ const specialties = [
             <span class="index-name">{p.name}</span>
             <span class="index-meta">{p.meta}</span>
             <span class="index-year">View</span>
-            <span class="index-arrow" aria-hidden="true">↗</span>
+            <span class="index-arrow" aria-hidden="true">↗︎</span>
           </a>
         ))}
       </div>
@@ -135,7 +135,7 @@ const specialties = [
           <a class="spec-row reveal" style={`--d:${i * 60}ms`} href={s.href}>
             <h3>{s.title}</h3>
             <p>{s.text}</p>
-            <span class="spec-proof">See it in {s.proof} →</span>
+            <span class="spec-proof">See it in {s.proof} →︎</span>
           </a>
         ))}
       </div>

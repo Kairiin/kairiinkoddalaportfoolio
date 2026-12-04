@@ -18,7 +18,7 @@ const rest = project.sections.slice(1);
       <div class="wrap">
         <h1 class="case-title">{project.name}</h1>
         <p class="case-kind">{project.kind}</p>
-        <a class="case-back" href={url('/#work')}>← All work</a>
+        <a class="case-back" href={url('/#work')}>←︎ All work</a>
         {first && <p class="case-hook">{first.title}</p>}
       </div>
     </header>
@@ -41,7 +41,7 @@ const rest = project.sections.slice(1);
 
     <div class="wrap case-next">
       <a href={url(`/${project.next.slug}`)}>
-        <span class="case-next-name">{project.next.name} →</span>
+        <span class="case-next-name">{project.next.name} →︎</span>
         <p class="case-label">Next project</p>
       </a>
     </div>
