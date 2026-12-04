@@ -1,7 +1,6 @@
 ---
 import { url } from '../lib/url';
 import Base from '../layouts/Base.astro';
-import Layers from '../components/Layers.astro';
 import projectData from '../data/projects.json';
 import '../styles/home.css';
 
@@ -53,7 +52,6 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
           <p class="lead hero-sub">I’m Kairiin, a UX/UI designer in Tallinn. I find out what people need, test it with them and build the interaction myself.</p>
           <a class="btn" href="#work">See my work</a>
         </div>
-        <Layers />
       </div>
       <a class="home-banner" href={hero.href} aria-label={`${hero.name}: ${hero.meta}`}>
         <img src={hero.img} alt={`${hero.name}, ${hero.meta}`} />
@@ -158,6 +156,3 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
   </main>
 </Base>
 
-<script>
-  import '../scripts/layers.js';
-</script>
