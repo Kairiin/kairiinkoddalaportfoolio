@@ -1,13 +1,13 @@
 /* ===============================================
-   KUIA: stone paper, heavy type, one accent.
+   KUIA: white paper, heavy type, one accent.
    One typeface. Space and tone separate things,
    never lines. Accent keeps the original blue.
    Breakpoints: 900px (tablet), 760px (mobile).
    =============================================== */
 
 :root {
-  --paper: #e6e4e1;
-  --paper-alt: #d6d3cf;
+  --paper: #ffffff;
+  --paper-alt: #f1f0ee;
   --ink: #141414;
   --ink-soft: #3f3c38;
   --muted: #bdb9b3; /* text on dark grounds */
