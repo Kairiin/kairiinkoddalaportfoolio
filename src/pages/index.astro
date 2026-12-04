@@ -30,7 +30,6 @@ const specialties = [
   { title: 'Workflow & information design', text: 'Complex processes, rules and content made easy to follow.', slug: 'mta', proof: 'Tax and Customs Board' },
   { title: 'AI-assisted flow', text: 'Faster process, human decisions: Claude Code for builds and audits, my calls on every design.', slug: 'olly', proof: 'OLLY' },
 ].map((s) => ({ ...s, href: url(`/${s.slug}`) }));
-const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
 ---
 
 <Base
@@ -60,9 +59,6 @@ const hero = projects.find((p) => p.href.endsWith('/ole-valmis'));
           <a class="btn" href="#work">See my work</a>
         </div>
       </div>
-      <a class="home-banner" href={hero.href} aria-label={`${hero.name}: ${hero.meta}`}>
-        <img src={hero.img} alt={`${hero.name}, ${hero.meta}`} />
-      </a>
     </section>
 
     <section class="section premise">

@@ -7,7 +7,6 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!reduce) {
   const hosts = [
     ...[...document.querySelectorAll('.work-card .media')].map((el) => [el, 16, 10]),
-    ...[...document.querySelectorAll('.home-banner')].map((el) => [el, 24, 10]),
   ];
   const io = new IntersectionObserver((entries) => {
     entries.forEach((en) => {
