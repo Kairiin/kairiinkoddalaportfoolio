@@ -96,13 +96,37 @@
       {
         "label": "The pivot",
         "title": "From salary data to the employer",
-        "html": "<div class=\"body\">\n          <p>We started out looking at salary transparency. Then we ran a co-design workshop with an entrepreneur and two mothers: mind mapping, 5 Whys and quick ideas. The root cause they named was social bias, and on the employer’s side, fear of cost: a replacement is expensive and nobody knows if a parent will come back.</p>\n          <p>So we moved the focus to hiring and to returning from parental leave, and to owners of companies with fewer than 50 people and no HR team.</p>\n        </div>",
+        "html": "<div class=\"body\">\n          <p>We started out looking at salary transparency. Then we ran a co-design workshop with an entrepreneur and two mothers: mind mapping, 5 Whys and quick ideas. The root cause they named was social bias, and on the employer’s side, fear of cost: a replacement is expensive and nobody knows if a parent will come back.</p>\n          <p>So we moved the focus to hiring and to returning from parental leave, and to owners of companies with fewer than 50 people and no HR team.</p>\n        <p>Where this left us: how might we help parents share care responsibilities equally, and give companies a sense of reliability towards employees with children? We would know it worked when nobody is asked about family plans in an interview any more, and mothers are hired because companies feel secure with them.</p>\n        </div>",
+        "more": false
+      },
+      {
+        "label": "Who it is for",
+        "title": "Small employers and parents of children aged 0–7",
+        "html": "<div class=\"body\"><ul>\n            <li><b>Small business owners</b> with fewer than 50 people, often no HR team and a tight budget. They know little about bias but are open to learning.</li>\n            <li><b>Parents of children aged 0–7</b>, especially when returning from leave or applying for a new job.</li>\n          </ul>\n          <p>Three scenarios shaped the design: an 18-person design studio welcoming someone back from leave, the employee on the other side of that conversation, and a skeptical woodshop owner who is won over by a case study and a savings calculator.</p></div>",
         "more": false
       },
       {
         "label": "The service",
         "title": "Toolkit, questions, newsletter, forum",
         "html": "<div class=\"body\">\n          <ul>\n            <li><b>Toolkit for employers:</b> templates and guides for parental leave and the return to work, filtered by phase, tool type, time and team size.</li>\n            <li><b>App for employees:</b> short anonymous questions.</li>\n            <li><b>Monthly newsletter:</b> the company’s anonymous answers next to Estonia-wide figures, with advice and a tool to try.</li>\n            <li><b>Forum</b> where parents and employers can talk.</li>\n          </ul>\n        </div>\n        <figure class=\"case-vid\"><video src=\"/img/tr/service.mp4\" poster=\"/img/tr/service.jpg\" autoplay muted loop playsinline aria-label=\"Scrolling through the Transparent prototype on a laptop: landing page, toolkit and a tool detail page\"></video><figcaption>The toolkit and its filters, and one tool with a view for the parent and one for the employer.</figcaption></figure>",
+        "more": false
+      },
+      {
+        "label": "How it works",
+        "title": "One service, two sides",
+        "html": "<div class=\"body\"><p>Employers sign up on the website. Employees download the app and answer a short question each week, anonymously. The answers are analysed and become a monthly newsletter for each company: Estonia-wide figures, advice for that team and a tool to try, which then joins the toolkit. Both sides can meet in a guided forum. It costs employees about two minutes a month and nothing to join.</p>\n          <figure class=\"\"><img src=\"/img/tr/blueprint.webp\" alt=\"Service blueprint of Transparent, from the campaign to the monthly newsletter, for business owner, employee and provider\" loading=\"lazy\"><figcaption>Service blueprint: what the owner, the employee and the provider each do, and what stays backstage.</figcaption></figure></div>",
+        "more": false
+      },
+      {
+        "label": "Testing",
+        "title": "Three people, six things to change",
+        "html": "<div class=\"body\"><p>We tested the prototype with two parents and one manager. Seeing both perspectives side by side helped shift mindsets, and top-down messages such as the 90 days of parental leave felt supportive. What had to change:</p>\n          <ul>\n            <li>Anonymity was unclear: people did not realise the forum and accounts were anonymous, so privacy needs plain wording.</li>\n            <li>The forum needs topics (flexible hours, returning from leave, career progression) and room for open discussion, not only prompts.</li>\n            <li>Estonian context is essential, for example the local parental leave rules.</li>\n            <li>The toolkit should include re-entry training and real company examples.</li>\n            <li>A moderator keeps content current, relevant and safe.</li>\n            <li>Employers need more direct feedback to balance the insights.</li>\n          </ul>\n          <p>Three users is a small sample. It was enough to find these problems, not to measure impact.</p></div>",
+        "more": false
+      },
+      {
+        "label": "The business case",
+        "title": "Why an employer would pay attention",
+        "html": "<div class=\"body\"><p>Replacing an employee can cost 90–200% of their annual salary (Crisp, 2021), so up to €80,000 for someone earning €40,000. Good onboarding for people returning from leave is linked to much lower new-hire turnover, so the pitch to an owner is a saving, not a favour.</p>\n          <p>The business model canvas covers how it would run: free for employees, subscriptions for personalised statistics, sponsorships and grants, with the Estonian Association of Small and Medium-sized Enterprises and Startup Estonia as routes to the first companies.</p>\n          <figure class=\"\"><img src=\"/img/tr/bmc.webp\" alt=\"Business model canvas for Transparent\" loading=\"lazy\"><figcaption>Business model canvas.</figcaption></figure></div>",
         "more": false
       }
     ],
