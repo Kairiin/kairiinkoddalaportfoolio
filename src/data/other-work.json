@@ -170,5 +170,35 @@
     "meta": "",
     "alt": "Hand-drawn stick figure standing next to a ball",
     "tag": "Drawing"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/sort-game.webp",
+    "w": 660,
+    "h": 1320,
+    "title": "Waste-sorting game",
+    "meta": "EKA user research course · concept",
+    "alt": "Prototype of a waste-sorting game: a green rubbish mascot greets the player",
+    "tag": "UX/UI"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/sort-concept.webp",
+    "w": 1920,
+    "h": 1080,
+    "title": "Waste sorting at EKA",
+    "meta": "User research course, team of three · 2024",
+    "alt": "Slide with four prototype screens of a waste-sorting game and notes on teaching sorting beyond school",
+    "tag": "UX research"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/bike-order.webp",
+    "w": 1600,
+    "h": 962,
+    "title": "Bike shelter order flow",
+    "meta": "Ordering environment · web",
+    "alt": "Web ordering environment for configuring a bike shelter: colour, quantity and extras, with a 3D preview",
+    "tag": "Web design"
   }
 ]
