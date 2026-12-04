@@ -329,7 +329,7 @@
       {
         "label": "Result",
         "title": "What happened at the exhibition",
-        "html": "<div class=\"body\">\n          <p>In the end I got real plants, not fake ones, and the space was very popular. People came in to sit and chill among the ferns, and the room did what I had hoped it would: it made them slow down.</p>\n          <p>The interaction itself did not make it. As hardware tends to, it let me down: one component burned out, and by the time the exhibition opened the plant no longer answered. So what visitors got was the space, and the sound only in the browser sketch above, not from the plant itself.</p>\n        </div>"
+        "html": "<div class=\"body\">\n          <p>In the end I got real plants, not fake ones, and the space was very popular. People came in to sit and chill among the ferns, and the room did what I had hoped it would: it made them slow down.</p>\n          <p>The interaction itself did not make it. As hardware tends to, it let me down: one component burned out, and by the time the exhibition opened the plant no longer answered. So what visitors got was the space. The sound I designed can still be tried in the browser sketch above.</p>\n        </div>"
       }
     ],
     "next": {
