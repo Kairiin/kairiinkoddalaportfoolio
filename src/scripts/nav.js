@@ -26,21 +26,3 @@ if (header && toggle) {
     }
   });
 }
-
-// Local Tallinn time.
-document.querySelectorAll('[data-clock]').forEach((clock) => {
-  const tick = () => {
-    const parts = new Intl.DateTimeFormat('en-GB', {
-      timeZone: 'Europe/Tallinn',
-      hour: '2-digit',
-      minute: '2-digit',
-      hour12: false,
-      timeZoneName: 'shortOffset',
-    }).formatToParts(new Date());
-    const get = (t) => parts.find((p) => p.type === t)?.value;
-    clock.textContent = `${get('hour')}:${get('minute')} ${get('timeZoneName')}`;
-  };
-
-  tick();
-  setInterval(tick, 30000);
-});
