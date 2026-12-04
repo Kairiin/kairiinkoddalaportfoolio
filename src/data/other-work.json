@@ -73,13 +73,14 @@
     "alt": "Information page for the Põhjala rooftop garden"
   },
   {
-    "type": "image",
-    "src": "/img/poster.jpg",
-    "w": 900,
-    "h": 900,
+    "type": "video",
+    "src": "/img/other/tartu-baltic.mp4",
+    "w": 1280,
+    "h": 720,
     "title": "Tartu Baltic Film Days 2024",
-    "meta": "Poster · Estonian Film Institute internship",
-    "alt": "Tartu Baltic Film Days 2024 poster"
+    "meta": "Animated poster · Estonian Film Institute internship",
+    "alt": "Animated Tartu Baltic Film Days 2024 poster: a film projector throwing coloured squares",
+    "poster": "/img/other/tartu-baltic.jpg"
   },
   {
     "type": "image",
