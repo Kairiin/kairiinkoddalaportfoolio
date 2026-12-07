@@ -70,7 +70,7 @@ const rest = project.sections.slice(1);
         <h1 class="case-title">{project.name}</h1>
         <p class="case-kind">{project.kind}</p>
         <a class="case-back" href={lurl(lang, '/#work')}>←︎ {t(lang, 'All work')}</a>
-        {first && <p class="case-hook">{first.title}</p>}
+        {first && <p class="case-hook" set:html={first.title} />}
       </div>
     </header>
 
@@ -83,8 +83,8 @@ const rest = project.sections.slice(1);
     {rest.map((s) => (
       <section class="wrap case-sec">
         <div class="case-main">
-          {s.title && <h2>{s.title}</h2>}
-          {s.label && <p class="case-label">{s.label}</p>}
+          {s.title && <h2 set:html={s.title} />}
+          {s.label && <p class="case-label" set:html={s.label} />}
           <div class:list={['case-body', { 'more-grid': s.more }]} set:html={rebase(s.html)} />
         </div>
       </section>

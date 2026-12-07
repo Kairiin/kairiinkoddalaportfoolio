@@ -4,7 +4,7 @@
 import { url } from '../lib/url';
 import content from './et-content.json';
 import ui from './et-ui.json';
-import { localizeHtml } from './segments.mjs';
+import { localizeHtml, emphasise } from './segments.mjs';
 
 export type Lang = 'en' | 'et';
 export const LANGS: Lang[] = ['en', 'et'];
@@ -27,6 +27,9 @@ export const t = (lang: Lang, en: string): string => {
   return hit;
 };
 
+/** Like t(), for HTML contexts (set:html): design terms get italics. */
+export const th = (lang: Lang, en: string): string => (lang === 'et' ? emphasise(t(lang, en)) : en);
+
 /** Link to a page in the given language. Assets (images, PDF) use plain url(). */
 export const lurl = (lang: Lang, path: string): string => url(lang === 'et' ? '/et' + path : path);
 
@@ -48,8 +51,8 @@ export function localizeProject<T extends { name: string; kind: string; desc: st
     next: p.next && { ...p.next, name: t(lang, p.next.name) },
     sections: p.sections.map((s) => ({
       ...s,
-      label: s.label && t(lang, s.label),
-      title: s.title && t(lang, s.title),
+      label: s.label && th(lang, s.label),
+      title: s.title && th(lang, s.title),
       // The Estonian quotes come with an English translation; the Estonian page does not need it.
       html: localizeHtml(s.html.replace(/<p class="rec-tr">[\s\S]*?<\/p>/g, ''), dict, miss),
     })),

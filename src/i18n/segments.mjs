@@ -28,8 +28,20 @@ export function localizeHtml(html, dict, missing) {
     const et = pick(inner);
     return et === null ? all : open + et + close;
   });
-  return html.replace(attrRe, (all, name, v) => {
+  html = html.replace(attrRe, (all, name, v) => {
     const et = pick(v);
     return et === null ? all : `${name}="${et.replace(/"/g, '&quot;')}"`;
   });
+  return emphasise(html);
 }
+
+// Design terms that stay English in the Estonian text, shown in italics. Only text between tags is touched.
+const TERMS = [
+  'design systems?', 'developer handoff', 'handoff', 'prototypes?|prototyping', 'personas?', 'usability testing', 'usability test',
+  'user research', 'UX research', 'UX audit', 'UX notes', 'UI design', 'co-design', 'service blueprints?', 'stakeholder map', 'system map',
+  'experience map', 'mind map', '5 Whys', 'How might we', 'Crazy ?8', 'Double Diamond', 'Starter Kits?', 'onboarding', 'chips', 'tokens?',
+  'components?', 'brand book', 'brand templates?', 'workshops?', 'tree testing', 'auto layout', 'wireframes?',
+];
+const termRe = new RegExp(`(?<![\\p{L}-])((?:${TERMS.join('|')})(?:’\\p{L}+)?)(?![\\p{L}])`, 'giu');
+export const emphasise = (html) =>
+  html.split(/(<[^>]+>)/).map((part) => (part.startsWith('<') ? part : part.replace(termRe, '<em>$1</em>'))).join('');
