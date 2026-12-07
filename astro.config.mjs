@@ -7,7 +7,7 @@ import react from '@astrojs/react';
 export default defineConfig({
   site: process.env.SITE_URL || 'https://kuia.netlify.app',
   base: process.env.SITE_BASE || '/',
-  integrations: [react(), sitemap()],
+  integrations: [react(), sitemap({ lastmod: new Date() })],
   build: {
     inlineStylesheets: 'auto',
   },

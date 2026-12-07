@@ -4,7 +4,42 @@ import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 
-const { title, description, ogImage, home } = Astro.props;
+const { title, description, ogImage, home, schema, noindex } = Astro.props;
+
+const SITE_NAME = 'Kairiin Koddala';
+const ogSrc = ogImage || '/img/og.jpg';
+const ogUrl = new URL(url(ogSrc), Astro.site || 'https://kairiin.ee').href;
+const origin = (Astro.site || new URL('https://kairiin.ee')).href.replace(/\/$/, '');
+const personId = `${origin}/#kairiin`;
+
+// Site-wide structured data: who the site is about and the site itself.
+const baseGraph = [
+  {
+    '@type': 'Person',
+    '@id': personId,
+    name: 'Kairiin Koddala',
+    alternateName: 'Kairiin',
+    jobTitle: 'UX/UI designer',
+    description: 'UX/UI designer in Tallinn, Estonia: UX research, interaction and interface design, design systems and front-end.',
+    url: `${origin}/`,
+    image: new URL(url('/img/og.jpg'), origin).href,
+    email: 'mailto:kairiinkoddala@gmail.com',
+    address: { '@type': 'PostalAddress', addressLocality: 'Tallinn', addressCountry: 'EE' },
+    nationality: { '@type': 'Country', name: 'Estonia' },
+    knowsAbout: ['UX research', 'UI design', 'Interaction design', 'Design systems', 'Service design', 'Front-end development'],
+    sameAs: ['https://www.linkedin.com/in/kairiin-koddala-7a9132258/'],
+  },
+  {
+    '@type': 'WebSite',
+    '@id': `${origin}/#website`,
+    url: `${origin}/`,
+    name: SITE_NAME,
+    alternateName: ['Kairiin', 'KAIRIIN', 'kairiin.ee'],
+    inLanguage: 'en',
+    publisher: { '@id': personId },
+  },
+];
+const graph = { '@context': 'https://schema.org', '@graph': [...baseGraph, ...(schema || [])] };
 
 const canonical = Astro.site
   ? new URL(Astro.url.pathname, Astro.site).href
@@ -20,15 +55,27 @@ const canonical = Astro.site
 
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="author" content={SITE_NAME} />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
+    <meta name="theme-color" content="#f1f0ee" />
     <link rel="canonical" href={canonical} />
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="KAIRIIN" />
+    <meta property="og:type" content={home ? 'profile' : 'website'} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    {ogImage && <meta property="og:image" content={new URL(ogImage, Astro.site).href} />}
-    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta property="og:image" content={ogUrl} />
+    <meta property="og:image:alt" content={`${SITE_NAME}, UX/UI designer in Tallinn`} />
+    {home && <meta property="profile:first_name" content="Kairiin" />}
+    {home && <meta property="profile:last_name" content="Koddala" />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogUrl} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(graph)} />
 
     <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
     <link rel="sitemap" href={url('/sitemap-index.xml')} />
