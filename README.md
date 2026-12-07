@@ -3,7 +3,7 @@
 Portfolio of Kairiin Koddala, UX/UI designer in Tallinn.
 Built with [Astro](https://astro.build). The hero sphere is a small React island
 using [react-three-fiber](https://github.com/pmndrs/react-three-fiber).
-Live on GitHub Pages: https://kairiin.github.io/kairiinkoddalaportfoolio/
+Live at https://kairiin.ee (GitHub Pages, custom domain via `public/CNAME`).
 
 ## Run it
 
