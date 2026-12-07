@@ -64,7 +64,7 @@ const canonical = Astro.site
     <meta name="author" content={SITE_NAME} />
     <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
     <meta name="theme-color" content="#f1f0ee" />
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
 
     <meta property="og:type" content={home ? 'profile' : 'website'} />
     <meta property="og:site_name" content={SITE_NAME} />

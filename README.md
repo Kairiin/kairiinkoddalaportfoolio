@@ -55,4 +55,5 @@ Every push to `main` builds and deploys through `.github/workflows/pages.yml`.
 `netlify.toml` is kept for deploying on Netlify instead.
 The site is served from the domain root (`SITE_BASE=/`), so `public/CNAME` must stay.
 
+Images are WebP (except `og.jpg`, which social previews need as JPEG). Requires Node 22+.
 Link previews use `public/img/og.jpg`; regenerate it with `node tools/make-og.mjs`.

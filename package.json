@@ -10,8 +10,11 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.3.0",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/inter-tight": "^5.3.1",
-    "astro": "^5.6.1"
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
   }
 }

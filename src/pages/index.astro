@@ -6,12 +6,12 @@ import '../styles/home.css';
 
 // Card media: 16:10 mockup renders (tools/mockups). Add a `video` path to make a card autoplay a clip.
 const media = {
-  'ole-valmis': { img: '/img/mockups/web/ole-valmis.jpg' },
-  transparent: { img: '/img/mockups/web/transparent.jpg' },
-  olly: { img: '/img/mockups/web/olly.jpg' },
-  sheldcube: { img: '/img/mockups/web/sheldcube.jpg' },
-  mta: { img: '/img/mockups/web/mta.jpg' },
-  mullast: { img: '/img/mockups/web/mullast.jpg' },
+  'ole-valmis': { img: '/img/mockups/web/ole-valmis.webp' },
+  transparent: { img: '/img/mockups/web/transparent.webp' },
+  olly: { img: '/img/mockups/web/olly.webp' },
+  sheldcube: { img: '/img/mockups/web/sheldcube.webp' },
+  mta: { img: '/img/mockups/web/mta.webp' },
+  mullast: { img: '/img/mockups/web/mullast.webp' },
 };
 const tagsBySlug = {
   'ole-valmis': ['UX research', 'UI design', 'Game design'],
@@ -46,7 +46,7 @@ const specialties = [
         <span class="intro-name intro-name-b intro-part" style="--d:150ms">Koddala</span>
       </h1>
       <div class="intro-card intro-part" style="--d:0ms">
-        <img src={url('/img/kairiin.webp')} alt="Hand-drawn portrait of Kairiin, sketched in a loop" width="496" height="810" />
+        <img src={url('/img/kairiin.webp')} alt="Hand-drawn portrait of Kairiin, sketched in a loop" width="496" height="810" fetchpriority="high" decoding="async" />
       </div>
       <p class="intro-place intro-part" style="--d:250ms">Tallinn, Estonia</p>
     </section>
