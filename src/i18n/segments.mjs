@@ -4,9 +4,12 @@ const BLOCKS = 'p|li|h2|h3|h4|figcaption|dt|dd|blockquote|q|cite|small|button|su
 const norm = (s) => s.replace(/\s+/g, ' ').trim();
 const blockRe = new RegExp(`(<(${BLOCKS})\\b[^>]*>)((?:(?!<(?:${BLOCKS})\\b)[\\s\\S])*?)(</\\2>)`, 'g');
 const statRe = /(<b>)([^<]+)(<\/b>\s*<span>)([^<]+)(<\/span>)/g; // stat tiles: <b>0 of 10</b><span>…</span>
+// A quote followed by its <cite>: the blockquote itself is not a leaf, so it is handled here.
+const quoteRe = /(<blockquote\b[^>]*>\s*)“([^<]+?)”(\s*<cite>)/g;
 const attrRe = /\b(alt|aria-label|title)="([^"]+)"/g;
 
 export function* segments(html) {
+  for (const m of html.matchAll(quoteRe)) yield norm(m[2]);
   for (const m of html.matchAll(statRe)) { yield norm(m[2]); yield norm(m[4]); }
   for (const m of html.matchAll(blockRe)) if (/[A-Za-zÕÄÖÜõäöü]/.test(m[3].replace(/<[^>]+>/g, ''))) yield norm(m[3]);
   for (const m of html.matchAll(attrRe)) yield norm(m[2]);
@@ -19,6 +22,10 @@ export function localizeHtml(html, dict, missing) {
     if (hit === undefined) { missing?.add(norm(en)); return null; }
     return hit;
   };
+  html = html.replace(quoteRe, (all, a, q, c) => {
+    const et = pick(q);
+    return et === null ? all : `${a}“${et}”${c}`;
+  });
   html = html.replace(statRe, (all, a, b, c, d, e) => {
     const x = pick(b), y = pick(d);
     return a + (x ?? b) + c + (y ?? d) + e;
