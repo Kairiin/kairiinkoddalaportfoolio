@@ -1,5 +1,11 @@
 ---
 import { url } from '../lib/url';
+import '@fontsource/inter-tight/latin-400.css';
+import '@fontsource/inter-tight/latin-500.css';
+import '@fontsource/inter-tight/latin-600.css';
+import '@fontsource/inter-tight/latin-ext-400.css';
+import '@fontsource/inter-tight/latin-ext-500.css';
+import '@fontsource/inter-tight/latin-ext-600.css';
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -93,12 +99,6 @@ const canonical = Astro.site
         }
       })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
   </head>
 
   <body>

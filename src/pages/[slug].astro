@@ -1,4 +1,6 @@
 ---
+import { readFile } from 'node:fs/promises';
+import sharp from 'sharp';
 import { url, rebase } from '../lib/url';
 import Base from '../layouts/Base.astro';
 import projects from '../data/projects.json';
@@ -8,6 +10,32 @@ export function getStaticPaths() {
   return projects.map((p) => ({ params: { slug: p.slug }, props: { project: p } }));
 }
 const { project } = Astro.props;
+// Add width/height to every <img> (prevents layout shift) and keep videos from
+// downloading before they are needed.
+const sizeCache = new Map();
+async function dims(src) {
+  if (!sizeCache.has(src)) {
+    try {
+      const m = await sharp(await readFile(`public${src}`)).metadata();
+      sizeCache.set(src, [m.width, m.height]);
+    } catch { sizeCache.set(src, null); }
+  }
+  return sizeCache.get(src);
+}
+async function optimise(html, aboveFold = false) {
+  const imgs = [...html.matchAll(/<img\b[^>]*>/g)];
+  for (const [tag] of imgs) {
+    if (/\swidth=/.test(tag)) continue;
+    const src = tag.match(/src="(\/[^"]+)"/)?.[1];
+    const d = src && (await dims(src));
+    if (!d) continue;
+    let t = tag.replace('<img', `<img width="${d[0]}" height="${d[1]}"`);
+    if (!aboveFold && !/\sloading=/.test(t)) t = t.replace('<img', '<img loading="lazy" decoding="async"');
+    html = html.replace(tag, t);
+  }
+  return html.replace(/<video\b(?![^>]*\spreload=)/g, '<video preload="metadata"');
+}
+for (const [i, s] of project.sections.entries()) s.html = await optimise(s.html, i === 0);
 const first = project.sections[0];
 const origin = (Astro.site || new URL('https://kairiin.ee')).href.replace(/\/$/, '');
 const pageUrl = `${origin}/${project.slug}/`;
