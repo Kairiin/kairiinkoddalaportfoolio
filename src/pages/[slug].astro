@@ -9,10 +9,35 @@ export function getStaticPaths() {
 }
 const { project } = Astro.props;
 const first = project.sections[0];
+const origin = (Astro.site || new URL('https://kairiin.ee')).href.replace(/\/$/, '');
+const pageUrl = `${origin}/${project.slug}/`;
+const ogImage = `/img/mockups/web/${project.slug}.jpg`;
+const schema = [
+  {
+    '@type': 'CreativeWork',
+    '@id': `${pageUrl}#work`,
+    name: project.name,
+    headline: project.name,
+    description: project.desc,
+    url: pageUrl,
+    image: `${origin}${ogImage}`,
+    genre: project.kind,
+    inLanguage: 'en',
+    creator: { '@id': `${origin}/#kairiin` },
+    author: { '@id': `${origin}/#kairiin` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Kairiin Koddala', item: `${origin}/` },
+      { '@type': 'ListItem', position: 2, name: project.name, item: pageUrl },
+    ],
+  },
+];
 const rest = project.sections.slice(1);
 ---
 
-<Base title={`${project.name} — Kairiin Koddala`} description={project.desc}>
+<Base title={`${project.name} | Kairiin Koddala, UX/UI designer`} description={project.desc} ogImage={ogImage} schema={schema}>
   <main id="main" class="case" style={`--case:${project.color || 'var(--paper)'};--case-ink:${project.ink || 'var(--ink)'}`}>
     <header class="case-hero">
       <div class="wrap">

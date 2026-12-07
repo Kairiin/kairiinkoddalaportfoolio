@@ -1,0 +1,17 @@
+---
+import { url } from '../lib/url';
+import Base from '../layouts/Base.astro';
+import '../styles/case.css';
+---
+
+<Base noindex title="Page not found | Kairiin Koddala" description="This page does not exist. Go back to Kairiin Koddala's portfolio.">
+  <main id="main" class="case" style="--case:var(--paper-alt);--case-ink:var(--ink)">
+    <header class="case-hero">
+      <div class="wrap">
+        <h1 class="case-title">404</h1>
+        <p class="case-kind">This page does not exist.</p>
+        <a class="case-back" href={url('/')}>←︎ Back to the portfolio</a>
+      </div>
+    </header>
+  </main>
+</Base>
