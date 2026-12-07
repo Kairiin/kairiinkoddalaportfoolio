@@ -44,4 +44,4 @@ const TERMS = [
 ];
 const termRe = new RegExp(`(?<![\\p{L}-])((?:${TERMS.join('|')})(?:’\\p{L}+)?)(?![\\p{L}])`, 'giu');
 export const emphasise = (html) =>
-  html.split(/(<[^>]+>)/).map((part) => (part.startsWith('<') ? part : part.replace(termRe, '<em>$1</em>'))).join('');
+  html.split(/(<[^>]+>)/).map((part) => (part.startsWith('<') ? part : part.replace(termRe, '<em lang="en">$1</em>'))).join('');

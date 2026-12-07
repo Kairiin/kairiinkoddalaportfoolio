@@ -1,0 +1,28 @@
+# Kairiin Koddala
+
+> Kairiin Koddala is a UX/UI designer in Tallinn, Estonia (Kairiin Koddala on UX/UI disainer Tallinnas). Portfolio of UX research, interface and interaction design, design systems and front-end work. Studying BA Digital Product Design at the Estonian Academy of Arts (2023–2027). Languages: Estonian (native), English (C1). Contact: kairiinkoddala@gmail.com
+
+The site is available in English (https://kairiin.ee/) and Estonian (https://kairiin.ee/et/).
+
+## Case studies (English)
+- [Ole Valmis!](https://kairiin.ee/ole-valmis/): crisis-preparedness app redesigned for young adults after 10 interviews and usability tests.
+- [OLLY](https://kairiin.ee/olly/): website redesign, design system and front-end build for a steel roofing profile maker.
+- [Transparent](https://kairiin.ee/transparent/): six months of pay-gap research and a service for employers and parents; global finalist, Student Service Design Challenge 2025.
+- [sheldCUBE](https://kairiin.ee/sheldcube/): UX audit, design system and brand templates for a modular garden house maker.
+- [Mullast oled sa tulnud](https://kairiin.ee/mullast/): screenless interaction installation where touching a stone makes a living plant answer in sound.
+- [Tax and Customs Board](https://kairiin.ee/mta/): internship; customs duty calculator mobile prototype and internal design documentation.
+- [Other work](https://kairiin.ee/other-work/): photos, animations, illustrations and smaller projects.
+
+## Juhtumiuuringud (eesti keeles)
+- [Ole Valmis!](https://kairiin.ee/et/ole-valmis/)
+- [OLLY](https://kairiin.ee/et/olly/)
+- [Transparent](https://kairiin.ee/et/transparent/)
+- [sheldCUBE](https://kairiin.ee/et/sheldcube/)
+- [Mullast oled sa tulnud](https://kairiin.ee/et/mullast/)
+- [Maksu- ja Tolliamet](https://kairiin.ee/et/mta/)
+- [Muud tööd](https://kairiin.ee/et/other-work/)
+
+## CV
+- [CV (English, PDF)](https://kairiin.ee/Kairiin-Koddala-CV.pdf)
+- [CV (eesti keeles, PDF)](https://kairiin.ee/Kairiin-Koddala-CV-et.pdf)
+- [LinkedIn](https://www.linkedin.com/in/kairiin-koddala-7a9132258/)
