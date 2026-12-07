@@ -1,8 +1,8 @@
 # KAIRIIN: portfolio
 
 Portfolio of Kairiin Koddala, UX/UI designer in Tallinn.
-Built with [Astro](https://astro.build). The hero sphere is a small React island
-using [react-three-fiber](https://github.com/pmndrs/react-three-fiber).
+Built with [Astro](https://astro.build): static pages, a little vanilla JS, self-hosted
+Inter Tight (`@fontsource`), no framework runtime.
 Live at https://kairiin.ee (GitHub Pages, custom domain via `public/CNAME`).
 
 ## Run it
@@ -18,11 +18,11 @@ Live at https://kairiin.ee (GitHub Pages, custom domain via `public/CNAME`).
       pages/index.astro      home: hero, work grid, specialties, about
       pages/[slug].astro     one case study per project in projects.json
       data/projects.json     all project content (text, images, colours)
-      components/            Nav, SiteFooter, Breath.jsx (3D sphere)
+      components/            Nav, SiteFooter
       layouts/Base.astro     shared <head>, nav, footer
       styles/                global.css, home.css, case.css
       scripts/               nav.js, home.js, transition.js
-      lib/url.ts             prefixes paths with the site base (GitHub Pages)
+      lib/url.ts             prefixes paths with the site base
     public/                  static files: favicon, robots.txt, img/
 
 ## Design tokens
@@ -42,9 +42,7 @@ Breakpoints: 900px (tablet), 760px (mobile). One typeface (Inter Tight).
 Every `:hover` effect on a link or button has a matching `:focus-visible`.
 
 Class naming: components have no page prefix (`btn`, `work-card`, `spec-card`);
-page sections do (`intro-`, `hero-`, `case-`). The 3D sphere reads its colours
-from the tokens, so changing `--accent` recolours it too.
-
+page sections do (`intro-`, `hero-`, `case-`). 
 ## Adding a project
 
 Add an entry to `src/data/projects.json`, put its images in `public/img/`, and
@@ -55,3 +53,6 @@ for image paths in code. Paths in the JSON HTML are rebased automatically.
 
 Every push to `main` builds and deploys through `.github/workflows/pages.yml`.
 `netlify.toml` is kept for deploying on Netlify instead.
+The site is served from the domain root (`SITE_BASE=/`), so `public/CNAME` must stay.
+
+Link previews use `public/img/og.jpg`; regenerate it with `node tools/make-og.mjs`.
