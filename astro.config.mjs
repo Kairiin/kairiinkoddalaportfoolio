@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: process.env.SITE_URL || 'https://kuia.netlify.app',
   base: process.env.SITE_BASE || '/',
-  integrations: [sitemap({ lastmod: new Date() })],
+  integrations: [sitemap({ lastmod: new Date(), i18n: { defaultLocale: 'en', locales: { en: 'en', et: 'et' } } })],
   build: {
     inlineStylesheets: 'auto',
   },

@@ -4,13 +4,14 @@ import Base from '../layouts/Base.astro';
 import '../styles/case.css';
 ---
 
-<Base noindex title="Page not found | Kairiin Koddala" description="This page does not exist. Go back to Kairiin Koddala's portfolio.">
+<Base noindex switchable={false} title="Page not found | Seda lehte ei ole | Kairiin Koddala" description="This page does not exist. Seda lehte ei ole. Kairiin Koddala portfolio.">
   <main id="main" class="case" style="--case:var(--paper-alt);--case-ink:var(--ink)">
     <header class="case-hero">
       <div class="wrap">
         <h1 class="case-title">404</h1>
-        <p class="case-kind">This page does not exist.</p>
+        <p class="case-kind">This page does not exist. / Seda lehte ei ole.</p>
         <a class="case-back" href={url('/')}>←︎ Back to the portfolio</a>
+        <a class="case-back" href={url('/et/')} lang="et">←︎ Tagasi portfooliosse</a>
       </div>
     </header>
   </main>

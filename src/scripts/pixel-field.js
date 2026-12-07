@@ -1,3 +1,4 @@
+import { tr } from './i18n.js';
 // Pixel field: the page-transition grid lights up near the cursor and fades out in steps, on every page.
 // It sits on top of the page (multiply blend, never blocks clicks). Can be switched off in the footer; the choice is remembered.
 // Skipped for touch screens and reduced motion.
@@ -66,7 +67,7 @@ if (!reduce.matches && fine.matches) {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'px-toggle';
-    const paint = () => { b.textContent = on ? 'Pixels: on' : 'Pixels: off'; b.setAttribute('aria-pressed', String(on)); };
+    const paint = () => { b.textContent = tr(on ? 'Pixels: on' : 'Pixels: off'); b.setAttribute('aria-pressed', String(on)); };
     paint();
     b.addEventListener('click', () => {
       on = !on;

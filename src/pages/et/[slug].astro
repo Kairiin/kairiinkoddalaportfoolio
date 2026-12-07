@@ -1,0 +1,11 @@
+---
+import Case from '../../views/Case.astro';
+import projects from '../../data/projects.json';
+
+export function getStaticPaths() {
+  return projects.map((p) => ({ params: { slug: p.slug }, props: { project: p } }));
+}
+const { project } = Astro.props;
+---
+
+<Case lang="et" project={project} />

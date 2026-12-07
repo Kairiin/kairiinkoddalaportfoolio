@@ -1,22 +1,27 @@
 ---
 import { url } from '../lib/url';
+import { t, lurl, swapPath } from '../i18n';
+const { lang = 'en', switchable = true } = Astro.props;
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const links = [
-  { href: url('/#work'), label: 'Work' },
-  { href: url('/other-work'), label: 'Other work' },
-  { href: url('/#specialties'), label: 'Specialties' },
-  { href: url('/#me'), label: 'Me' },
-  { href: url('/#contact'), label: 'Contact' },
-  { href: url('/Kairiin-Koddala-CV.pdf'), label: 'CV ↓︎', download: true },
+  { href: lurl(lang, '/#work'), label: t(lang, 'Work') },
+  { href: lurl(lang, '/other-work'), label: t(lang, 'Other work') },
+  { href: lurl(lang, '/#specialties'), label: t(lang, 'Specialties') },
+  { href: lurl(lang, '/#me'), label: t(lang, 'Me') },
+  { href: lurl(lang, '/#contact'), label: t(lang, 'Contact') },
+  { href: url(lang === 'et' ? '/Kairiin-Koddala-CV-et.pdf' : '/Kairiin-Koddala-CV.pdf'), label: t(lang, 'CV ↓︎'), download: true },
 ];
+const other = lang === 'et' ? 'en' : 'et';
+const switchHref = url(swapPath(Astro.url.pathname, other));
 ---
 
 <header class="site-header" id="siteHeader">
   <div class="wrap site-header-inner">
-    <a class="site-mark" href={url('/')}>KAIRIIN<sup>®</sup></a>
-    <nav class="site-nav" id="siteNav" aria-label="Main">
+    <a class="site-mark" href={lurl(lang, '/')}>KAIRIIN<sup>®</sup></a>
+    <nav class="site-nav" id="siteNav" aria-label={t(lang, 'Main')}>
       {links.map((l) => <a href={l.href} download={l.download ? '' : undefined}>{l.label}</a>)}
+      {switchable && <a class="lang-switch" href={switchHref} hreflang={other} lang={other} aria-label={other === 'et' ? 'Eesti keeles' : 'In English'}>{other === 'et' ? 'EST' : 'ENG'}</a>}
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">{t(lang, 'Menu')}</button>
   </div>
 </header>

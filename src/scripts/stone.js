@@ -1,3 +1,4 @@
+import { tr } from './i18n.js';
 // Mullast demo: hold the stone, two slow "electrical waves" set the pitch of soft bells.
 const stone = document.getElementById('stone');
 const state = document.getElementById('circ-state');
@@ -35,13 +36,13 @@ if (stone && state) {
     try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); ctx.resume(); } catch (e) { ctx = null; }
     t0 = performance.now(); waves.forEach((w) => (w.last = -1));
     stone.classList.add('on');
-    state.textContent = 'The circuit is closed. The bells are ringing.';
+    state.textContent = tr('The circuit is closed. The bells are ringing.');
     tick(); timer = setInterval(tick, 120);
   };
   const stop = () => {
     clearInterval(timer); timer = null;
     stone.classList.remove('on');
-    state.textContent = 'The circuit is open.';
+    state.textContent = tr('The circuit is open.');
   };
 
   stone.addEventListener('pointerdown', (e) => { e.preventDefault(); start(); });

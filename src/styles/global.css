@@ -168,3 +168,6 @@ a { color: inherit; text-decoration: none; }
 .px-field { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 150; mix-blend-mode: multiply; }
 .px-toggle { font: inherit; color: inherit; background: none; border: 0; padding: 12px 0; margin: -12px 0; line-height: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .px-toggle:hover, .px-toggle:focus-visible { color: var(--accent); }
+
+/* Language switch (EST / ENG) at the end of the nav */
+.site-nav .lang-switch { text-transform: uppercase; letter-spacing: 0.04em; }

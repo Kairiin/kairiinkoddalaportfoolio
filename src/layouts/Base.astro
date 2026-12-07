@@ -1,5 +1,6 @@
 ---
 import { url } from '../lib/url';
+import { t, swapPath } from '../i18n';
 import '@fontsource/inter-tight/latin-400.css';
 import '@fontsource/inter-tight/latin-500.css';
 import '@fontsource/inter-tight/latin-600.css';
@@ -10,7 +11,7 @@ import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 
-const { title, description, ogImage, home, schema, noindex } = Astro.props;
+const { title, description, ogImage, home, schema, noindex, lang = 'en', switchable = true } = Astro.props;
 
 const SITE_NAME = 'Kairiin Koddala';
 const ogSrc = ogImage || '/img/og.jpg';
@@ -25,8 +26,8 @@ const baseGraph = [
     '@id': personId,
     name: 'Kairiin Koddala',
     alternateName: 'Kairiin',
-    jobTitle: 'UX/UI designer',
-    description: 'UX/UI designer in Tallinn, Estonia: UX research, interaction and interface design, design systems and front-end.',
+    jobTitle: t(lang, 'UX/UI designer'),
+    description: t(lang, 'UX/UI designer in Tallinn, Estonia: UX research, interaction and interface design, design systems and front-end.'),
     url: `${origin}/`,
     image: new URL(url('/img/og.jpg'), origin).href,
     email: 'mailto:kairiinkoddala@gmail.com',
@@ -41,7 +42,7 @@ const baseGraph = [
     url: `${origin}/`,
     name: SITE_NAME,
     alternateName: ['Kairiin', 'KAIRIIN', 'kairiin.ee'],
-    inLanguage: 'en',
+    inLanguage: ['en', 'et'],
     publisher: { '@id': personId },
   },
 ];
@@ -53,7 +54,7 @@ const canonical = Astro.site
 ---
 
 <!doctype html>
-<html lang="en" data-home={home ? "" : undefined}>
+<html lang={lang} data-home={home ? "" : undefined}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -65,15 +66,23 @@ const canonical = Astro.site
     <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
     <meta name="theme-color" content="#f1f0ee" />
     {!noindex && <link rel="canonical" href={canonical} />}
+    {switchable && !noindex && (
+      <>
+        <link rel="alternate" hreflang="en" href={new URL(swapPath(Astro.url.pathname, 'en'), Astro.site || 'https://kairiin.ee').href} />
+        <link rel="alternate" hreflang="et" href={new URL(swapPath(Astro.url.pathname, 'et'), Astro.site || 'https://kairiin.ee').href} />
+        <link rel="alternate" hreflang="x-default" href={new URL(swapPath(Astro.url.pathname, 'en'), Astro.site || 'https://kairiin.ee').href} />
+      </>
+    )}
 
     <meta property="og:type" content={home ? 'profile' : 'website'} />
     <meta property="og:site_name" content={SITE_NAME} />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content={lang === 'et' ? 'et_EE' : 'en_US'} />
+    <meta property="og:locale:alternate" content={lang === 'et' ? 'en_US' : 'et_EE'} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogUrl} />
-    <meta property="og:image:alt" content={`${SITE_NAME}, UX/UI designer in Tallinn`} />
+    <meta property="og:image:alt" content={`${SITE_NAME}, ${t(lang, 'UX/UI designer')} Tallinnas`.replace('Tallinnas', lang === 'et' ? 'Tallinnas' : 'in Tallinn')} />
     {home && <meta property="profile:first_name" content="Kairiin" />}
     {home && <meta property="profile:last_name" content="Koddala" />}
     <meta name="twitter:card" content="summary_large_image" />
@@ -102,10 +111,10 @@ const canonical = Astro.site
   </head>
 
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <Nav />
+    <a class="skip-link" href="#main">{t(lang, 'Skip to content')}</a>
+    <Nav lang={lang} switchable={switchable} />
     <slot />
-    <SiteFooter />
+    <SiteFooter lang={lang} />
 
     <script>
       import '../scripts/nav.js';

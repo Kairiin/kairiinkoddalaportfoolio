@@ -20,7 +20,7 @@ if (overlay && word && html.classList.contains('intro-pending')) {
   };
 
   // 1. type "Hello"
-  const hello = 'Hello';
+  const hello = html.lang === 'et' ? 'Hei' : 'Hello';
   let t = 250;
   for (let i = 1; i <= hello.length; i++) {
     later(() => { word.textContent = hello.slice(0, i); word.classList.add('typing'); }, t);

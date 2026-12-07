@@ -1,20 +1,25 @@
 ---
 import { url } from '../lib/url';
+import { t } from '../i18n';
+const { lang = 'en' } = Astro.props;
+const H = [
+  t(lang, 'Got a hard<br />problem to solve?'),
+];
 const year = new Date().getFullYear();
 const email = 'kairiinkoddala@gmail.com';
 ---
 
 <footer class="closing" id="contact">
   <div class="wrap">
-    <h2 class="closing-title reveal">Got a hard<br />problem to solve?</h2>
+    <h2 class="closing-title reveal" set:html={H[0]}></h2>
     <a class="btn btn-light" href={`mailto:${email}`}>{email}</a>
 
     <div class="closing-row">
       <span>KAIRIIN — Tallinn © {year}</span>
       <a href="https://www.linkedin.com/in/kairiin-koddala-7a9132258/" target="_blank" rel="noopener">LinkedIn ↗︎</a>
-      <a href={url('/Kairiin-Koddala-CV.pdf')} download>CV (PDF) ↓︎</a>
+      <a href={url(lang === 'et' ? '/Kairiin-Koddala-CV-et.pdf' : '/Kairiin-Koddala-CV.pdf')} download>{t(lang, 'CV (PDF) ↓︎')}</a>
       <span data-pixel-toggle></span>
-      <a href="#top" id="toTop">Back to top ↑︎</a>
+      <a href="#top" id="toTop">{t(lang, 'Back to top ↑︎')}</a>
     </div>
   </div>
 </footer>

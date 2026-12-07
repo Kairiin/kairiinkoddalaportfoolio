@@ -15,8 +15,11 @@ Live at https://kairiin.ee (GitHub Pages, custom domain via `public/CNAME`).
 ## Structure
 
     src/
-      pages/index.astro      home: hero, work grid, specialties, about
-      pages/[slug].astro     one case study per project in projects.json
+      pages/                 thin wrappers: English at /, Estonian at /et/ (same views)
+      views/                 Home, Case (one per project in projects.json), Other
+      i18n/                  English text is the key; Estonian in et-ui.json (page text)
+                             and et-content.json (case studies). A missing translation falls
+                             back to English and is listed at the end of the build
       data/projects.json     all project content (text, images, colours)
       components/            Nav, SiteFooter
       layouts/Base.astro     shared <head>, nav, footer
@@ -43,6 +46,14 @@ Every `:hover` effect on a link or button has a matching `:focus-visible`.
 
 Class naming: components have no page prefix (`btn`, `work-card`, `spec-card`);
 page sections do (`intro-`, `hero-`, `case-`). 
+## Languages
+
+English lives at `/`, Estonian at `/et/` (language switch in the nav, `hreflang` in `<head>`).
+Text in `projects.json` / `other-work.json` / the views stays English; add its Estonian to
+`src/i18n/et-content.json` (case-study text, keyed by the English paragraph) or `et-ui.json`
+(page text). Small strings written by scripts are in `src/scripts/i18n.js`.
+The Estonian CV is `tools/cv/cv-et.html`; `node tools/cv/build.cjs` builds both PDFs.
+
 ## Adding a project
 
 Add an entry to `src/data/projects.json`, put its images in `public/img/`, and
@@ -56,4 +67,5 @@ Every push to `main` builds and deploys through `.github/workflows/pages.yml`.
 The site is served from the domain root (`SITE_BASE=/`), so `public/CNAME` must stay.
 
 Images are WebP (except `og.jpg`, which social previews need as JPEG). Requires Node 22+.
+Case-study link previews use the JPEGs in `public/img/mockups/web/<slug>.jpg` (the page images are WebP).
 Link previews use `public/img/og.jpg`; regenerate it with `node tools/make-og.mjs`.

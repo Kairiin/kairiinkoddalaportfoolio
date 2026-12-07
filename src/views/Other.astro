@@ -1,0 +1,61 @@
+---
+import { url } from '../lib/url';
+import { t, lurl } from '../i18n';
+import Base from '../layouts/Base.astro';
+import rawItems from '../data/other-work.json';
+import '../styles/case.css';
+import '../styles/other.css';
+
+const { lang } = Astro.props;
+const items = rawItems.map((it) => ({
+  ...it,
+  alt: it.alt && t(lang, it.alt),
+  title: it.title && t(lang, it.title),
+  meta: it.meta && t(lang, it.meta),
+  tag: it.tag && t(lang, it.tag),
+  link: it.link && { ...it.link, label: t(lang, it.link.label) },
+}));
+---
+
+<Base lang={lang} title={`${t(lang, 'Other work')} | Kairiin Koddala, ${t(lang, 'UX/UI designer')}`} description={t(lang, 'Smaller projects, photos and animations by Kairiin Koddala, UX/UI designer in Tallinn, Estonia.')}>
+  <main id="main" class="case" style="--case:var(--paper-alt);--case-ink:var(--ink)">
+    <header class="case-hero">
+      <div class="wrap">
+        <h1 class="case-title">{t(lang, 'Other work')}</h1>
+        <p class="case-kind">{t(lang, 'Smaller projects, photos and animations')}</p>
+        <a class="case-back" href={lurl(lang, '/#work')}>←︎ {t(lang, 'All work')}</a>
+      </div>
+    </header>
+
+    <section class="wrap other">
+      <ul class="board">
+        {items.map((it) => (
+          <li class="tile">
+            <figure>
+              <div class="pic">
+              {it.type === 'video'
+                ? <video src={url(it.src)} poster={it.poster ? url(it.poster) : undefined} width={it.w} height={it.h} controls={it.sound} autoplay={!it.sound} muted={!it.sound} loop playsinline preload={it.sound ? "none" : "metadata"} aria-label={it.alt}></video>
+                : <img src={url(it.src)} alt={it.alt} width={it.w} height={it.h} loading="lazy" />}
+              {it.tag && <ul class="tags" aria-label={t(lang, 'Type of work')}><li>{it.tag}</li></ul>}
+              </div>
+              {(it.title || it.meta) && (
+                <figcaption>
+                  {it.title && <b>{it.title}</b>}
+                  {it.meta && <span>{it.meta}</span>}
+                  {it.link && <a href={it.link.href}>{it.link.label}</a>}
+                </figcaption>
+              )}
+            </figure>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <div class="wrap case-next">
+      <a href={lurl(lang, '/ole-valmis')}>
+        <span class="case-next-name">{t(lang, 'Ole Valmis!')} →︎</span>
+        <p class="case-label">{t(lang, 'First project')}</p>
+      </a>
+    </div>
+  </main>
+</Base>

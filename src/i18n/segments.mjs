@@ -1,0 +1,35 @@
+// Finds translatable text in the project HTML: the innermost text blocks (p, li, headings, captions...),
+// with their inline markup (b, a, ...) kept inside, plus alt / aria-label attributes.
+const BLOCKS = 'p|li|h2|h3|h4|figcaption|dt|dd|blockquote|q|cite|small|button|summary|td|th';
+const norm = (s) => s.replace(/\s+/g, ' ').trim();
+const blockRe = new RegExp(`(<(${BLOCKS})\\b[^>]*>)((?:(?!<(?:${BLOCKS})\\b)[\\s\\S])*?)(</\\2>)`, 'g');
+const statRe = /(<b>)([^<]+)(<\/b>\s*<span>)([^<]+)(<\/span>)/g; // stat tiles: <b>0 of 10</b><span>…</span>
+const attrRe = /\b(alt|aria-label|title)="([^"]+)"/g;
+
+export function* segments(html) {
+  for (const m of html.matchAll(statRe)) { yield norm(m[2]); yield norm(m[4]); }
+  for (const m of html.matchAll(blockRe)) if (/[A-Za-zÕÄÖÜõäöü]/.test(m[3].replace(/<[^>]+>/g, ''))) yield norm(m[3]);
+  for (const m of html.matchAll(attrRe)) yield norm(m[2]);
+}
+
+// Replace every segment found in `dict` (English -> Estonian); report the ones that are missing.
+export function localizeHtml(html, dict, missing) {
+  const pick = (en) => {
+    const hit = dict[norm(en)];
+    if (hit === undefined) { missing?.add(norm(en)); return null; }
+    return hit;
+  };
+  html = html.replace(statRe, (all, a, b, c, d, e) => {
+    const x = pick(b), y = pick(d);
+    return a + (x ?? b) + c + (y ?? d) + e;
+  });
+  html = html.replace(blockRe, (all, open, _t, inner, close) => {
+    if (!/[A-Za-zÕÄÖÜõäöü]/.test(inner.replace(/<[^>]+>/g, ''))) return all;
+    const et = pick(inner);
+    return et === null ? all : open + et + close;
+  });
+  return html.replace(attrRe, (all, name, v) => {
+    const et = pick(v);
+    return et === null ? all : `${name}="${et.replace(/"/g, '&quot;')}"`;
+  });
+}

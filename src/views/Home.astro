@@ -1,0 +1,189 @@
+---
+import { t, lurl, localizeProject } from '../i18n';
+import Base from '../layouts/Base.astro';
+import projectData from '../data/projects.json';
+import '../styles/home.css';
+import { url } from '../lib/url';
+
+const { lang } = Astro.props;
+const H = [
+  t(lang, '<strong>OLLY &amp; sheldCUBE</strong>Freelance web redesign, audit and design system.'),
+  t(lang, '<strong>Creative Director, Botik</strong>Web and social moved to automated, optimised processes. Now building a B2B sales system with email offers, and rebuilding the site for how people search today.'),
+  t(lang, 'I design for hard moments: a crisis, a customs form, a pay gap. Six years of customer service next to school taught me where people get stuck, long before a screen shows it.'),
+  t(lang, 'Years in customer service and an internship at the Tax and Customs Board taught me how to work in a team: ask early, hand over clearly and stay calm when it gets busy.'),
+  t(lang, 'I’m finishing digital product design at the Estonian Academy of Arts. I run the research, build the prototypes and handle the details myself: interviews, Figma systems, handoff. I read code and write HTML and CSS when I need to, and I use AI to move faster. The decisions stay mine.'),
+  t(lang, 'I keep choosing problems I can’t solve yet. When I get stuck I get more interested, not less, and I keep going until it works.'),
+  t(lang, 'BA Digital Product Design, EKA&nbsp;2023&#8288;–&#8288;26'),
+  t(lang, 'University of Porto, 2025'),
+  t(lang, 'Tax and Customs Board, 2024'),
+  t(lang, 'Freelance UX/UI designer, Creative Director at Botik, and home loan screener at Luminor'),
+  t(lang, 'Figma (auto layout, components, variables), FigJam, Miro, Illustrator, InDesign'),
+  t(lang, 'HTML and CSS when needed, Python, Git, Jira, Confluence, AI-assisted prototyping'),
+];
+
+// Card media: 16:10 mockup renders (tools/mockups). Add a `video` path to make a card autoplay a clip.
+const media = {
+  'ole-valmis': { img: '/img/mockups/web/ole-valmis.webp' },
+  transparent: { img: '/img/mockups/web/transparent.webp' },
+  olly: { img: '/img/mockups/web/olly.webp' },
+  sheldcube: { img: '/img/mockups/web/sheldcube.webp' },
+  mta: { img: '/img/mockups/web/mta.webp' },
+  mullast: { img: '/img/mockups/web/mullast.webp' },
+};
+const tagsBySlug = {
+  'ole-valmis': ['UX research', 'UI design', 'Game design'],
+  transparent: ['Service design', 'Research'],
+  olly: ['Web redesign', 'UX/UI'],
+  sheldcube: ['UX audit', 'Design system'],
+  mta: ['Design system', 'Internship'],
+  mullast: ['Interaction design', 'Installation'],
+};
+const projects = projectData.map((p) => localizeProject(p, lang)).map((p) => ({ tags: (tagsBySlug[p.slug] ?? []).map((x) => t(lang, x)), href: lurl(lang, `/${p.slug}`), name: p.name, meta: p.kind, img: url(media[p.slug].img), video: media[p.slug].video ? url(media[p.slug].video) : undefined }));
+
+const specialties = [
+  { title: 'UX research', text: 'Interviews, usability testing and the synthesis after.', slug: 'ole-valmis', proof: 'Ole Valmis!' },
+  { title: 'UI, interaction & front-end', text: 'Screens and prototypes made to be used, then coded: the animations and interactions too.', slug: 'olly', proof: 'OLLY' },
+  { title: 'Design systems', text: 'Tokens and components, and building inside systems others made.', slug: 'sheldcube', proof: 'sheldCUBE' },
+  { title: 'Workflow & information design', text: 'Complex processes, rules and content made easy to follow.', slug: 'mta', proof: 'Tax and Customs Board' },
+  { title: 'AI-assisted flow', text: 'Faster process, human decisions: Claude Code for builds and audits, my calls on every design.', slug: 'olly', proof: 'OLLY' },
+].map((s) => ({ ...s, title: t(lang, s.title), text: t(lang, s.text), proof: t(lang, s.proof), href: lurl(lang, `/${s.slug}`) }));
+---
+
+<Base
+  home
+  lang={lang}
+  title={t(lang, 'Kairiin Koddala | UX/UI designer in Tallinn, Estonia')}
+  description={t(lang, 'Kairiin Koddala is a UX/UI designer in Tallinn, Estonia. Portfolio of UX research, interface and interaction design, design systems and front-end work.')}
+>
+  <div class="intro-overlay" id="introOverlay" aria-hidden="true"><span id="introWord"></span></div>
+  <main id="main">
+    <section class="wrap intro" id="top">
+      <p class="intro-role intro-part" style="--d:250ms">{t(lang, 'UX/UI designer')}</p>
+      <h1 class="intro-names">
+        <span class="intro-name intro-name-a intro-part" style="--d:150ms">Kairiin</span>
+        <span class="intro-name intro-name-b intro-part" style="--d:150ms">Koddala</span>
+      </h1>
+      <div class="intro-card intro-part" style="--d:0ms">
+        <img src={url('/img/kairiin.webp')} alt={t(lang, 'Hand-drawn portrait of Kairiin, sketched in a loop')} width="496" height="810" fetchpriority="high" decoding="async" />
+      </div>
+      <p class="intro-place intro-part" style="--d:250ms">{t(lang, 'Tallinn, Estonia')}</p>
+    </section>
+
+    <section class="wrap hero" id="statement">
+      <h2 class="hero-title">{t(lang, 'Clear design for complicated things.')}</h2>
+      <div class="hero-foot">
+        <div class="hero-copy">
+          <p class="lead hero-sub">{t(lang, 'I’m Kairiin, a UX/UI designer in Tallinn. I start with the people who use a service, turn where they get stuck into clear interfaces, and carry the work through to a design system and handoff.')}</p>
+          <a class="btn" href="#work">{t(lang, 'See my work')}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section premise">
+      <div class="wrap grid">
+        <div class="premise-body">
+          <h2 class="reveal">{t(lang, 'Studying, freelancing, shipping.')}</h2>
+          <div class="now-cols">
+            <p class="reveal" style="--d:80ms" set:html={H[0]}></p>
+            <p class="reveal" style="--d:160ms" set:html={H[1]}></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section" data-view="grid">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="work-head">
+            <h2 class="reveal">{t(lang, 'Work')}</h2>
+            <p class="work-sub reveal" style="--d:40ms">{t(lang, 'What’s behind the pixels')}</p>
+          </div>
+          <a class="other-link reveal" style="--d:40ms" href={lurl(lang, '/other-work')}>{t(lang, 'Photos, animations and smaller work →︎')}</a>
+          <div class="view-toggle reveal" style="--d:80ms" role="group" aria-label={t(lang, 'Work view')}>
+            <button type="button" data-set="carousel" aria-pressed="false">{t(lang, 'Carousel')}</button>
+            <button type="button" data-set="grid" aria-pressed="true">{t(lang, 'Grid')}</button>
+            <button type="button" data-set="list" aria-pressed="false">{t(lang, 'List')}</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-grid">
+        {projects.map((p, i) => (
+          <a class="work-card reveal" style={`--d:${(i % 2) * 90}ms`} href={p.href} draggable="false">
+            <div class="media">
+              {p.video
+                ? <video src={p.video} poster={p.img} autoplay muted loop playsinline></video>
+                : <img src={p.img} alt={p.name} loading="lazy" />}
+              <ul class="tags" aria-label={t(lang, 'Type of work')}>{p.tags.map((t) => <li>{t}</li>)}</ul>
+            </div>
+            <div class="work-info">
+              <span class="work-name">{p.name}</span>
+              <span class="work-meta">{p.meta}</span>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <div class="carousel-ui">
+        <div class="carousel-bar"><i id="carouselProg"></i></div>
+        <div class="carousel-arrows">
+          <button type="button" id="carouselPrev" aria-label={t(lang, 'Previous project')}>←︎</button>
+          <button type="button" id="carouselNext" aria-label={t(lang, 'Next project')}>→︎</button>
+        </div>
+      </div>
+
+      <div class="index-list">
+        {projects.map((p) => (
+          <a class="index-row" href={p.href}>
+            <span class="index-name">{p.name}</span>
+            <span class="index-meta">{p.meta}</span>
+            <span class="index-year">{t(lang, 'View')}</span>
+            <span class="index-arrow" aria-hidden="true">↗︎</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section id="specialties" class="wrap section">
+      <div class="section-head">
+        <h2 class="reveal">{t(lang, 'Specialties')}</h2>
+      </div>
+      <div class="spec-grid">
+        {specialties.map((s, i) => (
+          <a class="spec-row reveal" style={`--d:${i * 60}ms`} href={s.href}>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+            <span class="spec-proof">{t(lang, 'See it in')} {s.proof} →︎</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section id="me" class="wrap section">
+      <div class="me-grid">
+        <!-- Flipbook of hand-drawn portraits (transparent animated WebP, no pause) -->
+        <div class="me-photo reveal">
+          <img src={url('/img/kairiin.webp')} alt={t(lang, 'Twelve hand-drawn portraits of Kairiin, flipping through')} width="496" height="810" />
+        </div>
+        <div>
+          <p class="me-statement reveal">{t(lang, 'Pretty is the last step. The research under it is the work.')}</p>
+          <div class="me-copy reveal" style="--d:90ms">
+            <p set:html={H[2]}></p>
+            <p set:html={H[3]}></p>
+            <p set:html={H[4]}></p>
+            <p set:html={H[5]}></p>
+          </div>
+          <ul class="me-lists">
+            <li class="reveal"><span>{t(lang, 'Studying')}</span><Fragment set:html={H[6]} /></li>
+            <li class="reveal" style="--d:70ms"><span>{t(lang, 'Exchange')}</span><Fragment set:html={H[7]} /></li>
+            <li class="reveal" style="--d:140ms"><span>{t(lang, 'Intern')}</span><Fragment set:html={H[8]} /></li>
+            <li class="reveal" style="--d:210ms"><span>{t(lang, 'Now')}</span><Fragment set:html={H[9]} /></li>
+            <li class="reveal" style="--d:280ms"><span>{t(lang, 'Design')}</span><Fragment set:html={H[10]} /></li>
+            <li class="reveal" style="--d:350ms"><span>{t(lang, 'Code')}</span><Fragment set:html={H[11]} /></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>
+
