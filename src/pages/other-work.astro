@@ -1,0 +1,50 @@
+---
+import { url } from '../lib/url';
+import Base from '../layouts/Base.astro';
+import items from '../data/other-work.json';
+import '../styles/case.css';
+import '../styles/other.css';
+---
+
+<Base title="Other work — Kairiin Koddala" description="Smaller projects, photos and animations by Kairiin Koddala.">
+  <main id="main" class="case" style="--case:var(--paper-alt);--case-ink:var(--ink)">
+    <header class="case-hero">
+      <div class="wrap">
+        <h1 class="case-title">Other work</h1>
+        <p class="case-kind">Smaller projects, photos and animations</p>
+        <a class="case-back" href={url('/#work')}>←︎ All work</a>
+      </div>
+    </header>
+
+    <section class="wrap other">
+      <ul class="board">
+        {items.map((it) => (
+          <li class="tile">
+            <figure>
+              <div class="pic">
+              {it.type === 'video'
+                ? <video src={url(it.src)} poster={it.poster ? url(it.poster) : undefined} width={it.w} height={it.h} controls={it.sound} autoplay={!it.sound} muted={!it.sound} loop playsinline preload={it.sound ? "none" : "metadata"} aria-label={it.alt}></video>
+                : <img src={url(it.src)} alt={it.alt} width={it.w} height={it.h} loading="lazy" />}
+              {it.tag && <ul class="tags" aria-label="Type of work"><li>{it.tag}</li></ul>}
+              </div>
+              {(it.title || it.meta) && (
+                <figcaption>
+                  {it.title && <b>{it.title}</b>}
+                  {it.meta && <span>{it.meta}</span>}
+                  {it.link && <a href={it.link.href}>{it.link.label}</a>}
+                </figcaption>
+              )}
+            </figure>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <div class="wrap case-next">
+      <a href={url('/ole-valmis')}>
+        <span class="case-next-name">Ole Valmis! →︎</span>
+        <p class="case-label">First project</p>
+      </a>
+    </div>
+  </main>
+</Base>

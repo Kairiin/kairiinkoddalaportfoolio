@@ -1,0 +1,20 @@
+---
+import { url } from '../lib/url';
+const year = new Date().getFullYear();
+const email = 'kairiinkoddala@gmail.com';
+---
+
+<footer class="closing" id="contact">
+  <div class="wrap">
+    <h2 class="closing-title reveal">Got a hard<br />problem to solve?</h2>
+    <a class="btn btn-light" href={`mailto:${email}`}>{email}</a>
+
+    <div class="closing-row">
+      <span>KAIRIIN — Tallinn © {year}</span>
+      <a href="https://www.linkedin.com/in/kairiin-koddala-7a9132258/" target="_blank" rel="noopener">LinkedIn ↗︎</a>
+      <a href={url('/Kairiin-Koddala-CV.pdf')} download>CV (PDF) ↓︎</a>
+      <span data-pixel-toggle></span>
+      <a href="#top" id="toTop">Back to top ↑︎</a>
+    </div>
+  </div>
+</footer>

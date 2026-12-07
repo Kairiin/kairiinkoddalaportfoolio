@@ -1,0 +1,53 @@
+---
+import { url, rebase } from '../lib/url';
+import Base from '../layouts/Base.astro';
+import projects from '../data/projects.json';
+import '../styles/case.css';
+
+export function getStaticPaths() {
+  return projects.map((p) => ({ params: { slug: p.slug }, props: { project: p } }));
+}
+const { project } = Astro.props;
+const first = project.sections[0];
+const rest = project.sections.slice(1);
+---
+
+<Base title={`${project.name} — Kairiin Koddala`} description={project.desc}>
+  <main id="main" class="case" style={`--case:${project.color || 'var(--paper)'};--case-ink:${project.ink || 'var(--ink)'}`}>
+    <header class="case-hero">
+      <div class="wrap">
+        <h1 class="case-title">{project.name}</h1>
+        <p class="case-kind">{project.kind}</p>
+        <a class="case-back" href={url('/#work')}>←︎ All work</a>
+        {first && <p class="case-hook">{first.title}</p>}
+      </div>
+    </header>
+
+    {first && (
+      <section class="wrap case-intro">
+        <div class="case-body" set:html={rebase(first.html)} />
+      </section>
+    )}
+
+    {rest.map((s) => (
+      <section class="wrap case-sec">
+        <div class="case-main">
+          {s.title && <h2>{s.title}</h2>}
+          {s.label && <p class="case-label">{s.label}</p>}
+          <div class:list={['case-body', { 'more-grid': s.more }]} set:html={rebase(s.html)} />
+        </div>
+      </section>
+    ))}
+
+    <div class="wrap case-next">
+      <a href={url(`/${project.next.slug}`)}>
+        <span class="case-next-name">{project.next.name} →︎</span>
+        <p class="case-label">Next project</p>
+      </a>
+    </div>
+  </main>
+</Base>
+
+<script>
+  import '../scripts/stone.js';
+</script>

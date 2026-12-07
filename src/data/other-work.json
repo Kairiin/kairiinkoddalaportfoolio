@@ -1,0 +1,281 @@
+[
+  {
+    "type": "video",
+    "src": "/img/other/melu.mp4",
+    "poster": "/img/other/melu.jpg",
+    "w": 720,
+    "h": 1280,
+    "sound": true,
+    "alt": "Video of the (m)elu installation: a mass of roots and bare branches on a metal stand, lit from behind in a white brick room",
+    "title": "(m)elu",
+    "meta": "Sound installation with Paula Maria Mengel, Mia Saar, Aries Puusepp and Hanna Kass · Üle Heli festival, Tallinn, 2026",
+    "link": { "href": "https://kultuur.err.ee/1610192371/arvustus-hea-meelega-heli-ja-muusika-piiri-kompamas", "label": "Review in ERR Kultuur (in Estonian) ↗︎" },
+    "tag": "Sound installation"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/memories-postcard.webp",
+    "w": 1600,
+    "h": 907,
+    "title": "Map of memories",
+    "meta": "FBAUP Project 3 · interactive postcard",
+    "alt": "Hand-drawn map postcard of South Estonia and its blank back side on a wooden table",
+    "tag": "Print"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/memories-report.webp",
+    "w": 1400,
+    "h": 1328,
+    "title": "Map of memories: project report",
+    "meta": "Faculty of Fine Arts, University of Porto",
+    "alt": "Cover of the Map of memories report: white handwritten title on red with a line map of South Estonia",
+    "tag": "Editorial"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/memories-colour.webp",
+    "w": 1500,
+    "h": 987,
+    "title": "Colour it in",
+    "meta": "Postcard with watercolour and brush",
+    "alt": "The map postcard with places coloured in green watercolour, next to a paintbrush",
+    "tag": "Illustration"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/memories-zine.webp",
+    "w": 1012,
+    "h": 767,
+    "title": "Kakusoo õuemaja zine",
+    "meta": "Local tips and stories, companion to the postcard",
+    "alt": "Cover of the Kakusoo õuemaja zine with the hand-drawn map of South Estonia",
+    "tag": "Editorial"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/fishermen.jpg",
+    "w": 1125,
+    "h": 2000,
+    "title": "Fishermen on the rocks",
+    "meta": "",
+    "alt": "Two men fishing from the rocks below a cliff",
+    "tag": "Photography"
+  },
+  {
+    "type": "video",
+    "src": "/img/filter.mp4",
+    "poster": "/img/filter-poster.jpg",
+    "w": 720,
+    "h": 1248,
+    "title": "Interactive filter",
+    "meta": "TikTok Effect House · 2025",
+    "alt": "Screen recording of a camera filter: characters appear over a poster after a tap",
+    "tag": "AR filter"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/botik-poster.webp",
+    "w": 648,
+    "h": 864,
+    "title": "Aia-haldjas",
+    "meta": "Botik",
+    "alt": "Botik garden keeper recruitment poster with a yellow line drawing of a gardener",
+    "tag": "Poster"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/building-1.webp",
+    "w": 892,
+    "h": 1261,
+    "title": "Building study",
+    "meta": "",
+    "alt": "Flat illustration of a building seen from below, magenta and green",
+    "tag": "Illustration"
+  },
+  {
+    "type": "image",
+    "src": "/img/kultuurimalestised.jpg",
+    "w": 1400,
+    "h": 787,
+    "title": "Heritage Register",
+    "meta": "National Heritage Board · research and redesign",
+    "alt": "Redesigned heritage register portal",
+    "tag": "UX/UI"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/hoandja.webp",
+    "w": 1240,
+    "h": 771,
+    "title": "Hoandja",
+    "meta": "Crowdfunding platform · web",
+    "alt": "Hoandja crowdfunding platform home page on a laptop",
+    "tag": "UI design"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/still-life.jpg",
+    "w": 455,
+    "h": 569,
+    "title": "Still life",
+    "meta": "",
+    "alt": "Painted still life in blues: a bag, a bowl, a jug and a bottle",
+    "tag": "Painting"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/pohjala-katuseaed.webp",
+    "w": 1400,
+    "h": 1980,
+    "title": "Põhjala katuseaed",
+    "meta": "Botik",
+    "alt": "Information page for the Põhjala rooftop garden",
+    "tag": "Graphic design"
+  },
+  {
+    "type": "video",
+    "src": "/img/other/tartu-baltic.mp4",
+    "w": 1280,
+    "h": 720,
+    "title": "Tartu Baltic Film Days 2024",
+    "meta": "Freelance graphic design",
+    "alt": "Animated Tartu Baltic Film Days 2024 poster: a film projector throwing coloured squares",
+    "poster": "/img/other/tartu-baltic.jpg",
+    "tag": "Animation"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/surfers.jpg",
+    "w": 1125,
+    "h": 2000,
+    "title": "Surfers",
+    "meta": "",
+    "alt": "Two surfers carrying boards along a beach at dusk",
+    "tag": "Photography"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/tous.webp",
+    "w": 417,
+    "h": 651,
+    "title": "Tõus festival",
+    "meta": "",
+    "alt": "Tõus festival home page on a phone",
+    "tag": "UI design"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/building-2.webp",
+    "w": 892,
+    "h": 1262,
+    "title": "Building study",
+    "meta": "",
+    "alt": "Flat illustration of a building seen from below, orange and teal",
+    "tag": "Illustration"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/botik-brochure-1.webp",
+    "w": 1338,
+    "h": 884,
+    "title": "Botik brochure",
+    "meta": "",
+    "alt": "Open Botik brochure showing the different formats spread",
+    "tag": "Print"
+  },
+  {
+    "type": "video",
+    "src": "/img/other/circle.mp4",
+    "w": 1080,
+    "h": 1920,
+    "title": "Circle",
+    "meta": "",
+    "alt": "Hand-drawn black circle",
+    "tag": "Animation",
+    "poster": "/img/other/circle.jpg"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/building-3.webp",
+    "w": 892,
+    "h": 1261,
+    "title": "Building study",
+    "meta": "",
+    "alt": "Flat illustration of a building seen from below, blue and lilac",
+    "tag": "Illustration"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/botik-brochure-2.webp",
+    "w": 1010,
+    "h": 754,
+    "title": "Botik brochure",
+    "meta": "",
+    "alt": "Open Botik brochure with floor plans of the small hall and bar area",
+    "tag": "Print"
+  },
+  {
+    "type": "video",
+    "src": "/img/other/figure.mp4",
+    "w": 3480,
+    "h": 1080,
+    "title": "Standing figure",
+    "meta": "",
+    "alt": "Hand-drawn stick figure standing next to a ball",
+    "tag": "Animation",
+    "poster": "/img/other/figure.jpg"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/sort-game.webp",
+    "w": 660,
+    "h": 1320,
+    "title": "Waste-sorting game",
+    "meta": "EKA user research course · concept",
+    "alt": "Prototype of a waste-sorting game: a green rubbish mascot greets the player",
+    "tag": "UX/UI"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/sort-concept.webp",
+    "w": 1920,
+    "h": 1080,
+    "title": "Waste sorting at EKA",
+    "meta": "User research course, team of three · 2024",
+    "alt": "Slide with four prototype screens of a waste-sorting game and notes on teaching sorting beyond school",
+    "tag": "UX research"
+  },
+  {
+    "type": "image",
+    "src": "/img/other/bike-order.webp",
+    "w": 1600,
+    "h": 962,
+    "title": "Bike shelter order flow",
+    "meta": "Ordering environment · web",
+    "alt": "Web ordering environment for configuring a bike shelter: colour, quantity and extras, with a 3D preview",
+    "tag": "Web design"
+  },
+  {
+    "type": "video",
+    "src": "/img/other/ball-box.mp4",
+    "poster": "/img/other/ball-box.jpg",
+    "w": 1280,
+    "h": 720,
+    "title": "Bouncing ball in a box",
+    "meta": "",
+    "alt": "A hand-drawn blue ball drops and bounces between two pink lines",
+    "tag": "Animation"
+  },
+  {
+    "type": "video",
+    "src": "/img/other/ball-bounce.mp4",
+    "poster": "/img/other/ball-bounce.jpg",
+    "w": 1280,
+    "h": 720,
+    "title": "Bouncing ball",
+    "meta": "",
+    "alt": "A hand-drawn orange ball bounces above a line",
+    "tag": "Animation"
+  }
+]
