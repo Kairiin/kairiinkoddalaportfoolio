@@ -69,5 +69,10 @@
  "Now": "Praegu",
  "Design": "Disain",
  "Code": "Kood",
- "My internship at the Tax and Customs Board and my current job at Luminor taught me how to work in a team: ask early, hand over clearly and stay calm when it gets busy.": "Praktika Maksu- ja Tolliametis ja minu praegune töö Luminoris õpetasid mulle, kuidas tiimis töötada: küsida varakult, anda üle selgelt ja jääda rahulikuks, kui läheb kiireks."
+ "My internship at the Tax and Customs Board and my current job at Luminor taught me how to work in a team: ask early, hand over clearly and stay calm when it gets busy.": "Praktika Maksu- ja Tolliametis ja minu praegune töö Luminoris õpetasid mulle, kuidas tiimis töötada: küsida varakult, anda üle selgelt ja jääda rahulikuks, kui läheb kiireks.",
+ "Analytics": "Statistika",
+ "This site uses Google Analytics to count visits. It sets cookies only if you accept.": "See leht kasutab külastuste lugemiseks Google Analyticsit. Küpsiseid pannakse ainult siis, kui nõustud.",
+ "Accept": "Nõustun",
+ "Decline": "Keeldun",
+ "Analytics settings": "Statistika seaded"
 }

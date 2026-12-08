@@ -15,3 +15,4 @@ jobs:
         env:
           SITE_URL: https://kairiin.ee
           SITE_BASE: /
+          PUBLIC_GA_ID: ${{ vars.GA_MEASUREMENT_ID }}

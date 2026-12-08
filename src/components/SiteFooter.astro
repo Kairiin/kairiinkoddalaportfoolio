@@ -19,6 +19,7 @@ const email = 'kairiinkoddala@gmail.com';
       <a href="https://www.linkedin.com/in/kairiin-koddala-7a9132258/" target="_blank" rel="noopener">LinkedIn ↗︎</a>
       <a href={url(lang === 'et' ? '/Kairiin-Koddala-CV-et.pdf' : '/Kairiin-Koddala-CV.pdf')} download>{t(lang, 'CV (PDF) ↓︎')}</a>
       <span data-pixel-toggle></span>
+      {import.meta.env.PUBLIC_GA_ID && <button type="button" class="px-toggle" data-consent-reset>{t(lang, 'Analytics settings')}</button>}
       <a href="#top" id="toTop">{t(lang, 'Back to top ↑︎')}</a>
     </div>
   </div>

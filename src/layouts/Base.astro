@@ -9,6 +9,7 @@ import '@fontsource/inter-tight/latin-ext-500.css';
 import '@fontsource/inter-tight/latin-ext-600.css';
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
+import Analytics from '../components/Analytics.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 
 const { title, description, ogImage, home, schema, noindex, lang = 'en', switchable = true } = Astro.props;
@@ -117,6 +118,7 @@ const canonical = Astro.site
     <Nav lang={lang} switchable={switchable} />
     <slot />
     <SiteFooter lang={lang} />
+    <Analytics lang={lang} />
 
     <script>
       import '../scripts/nav.js';
