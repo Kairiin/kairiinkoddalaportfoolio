@@ -25,7 +25,7 @@ jobs:
           SITE_URL: https://kairiin.ee
           SITE_BASE: /
           PUBLIC_GA_ID: ${{ vars.GA_MEASUREMENT_ID }}
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
